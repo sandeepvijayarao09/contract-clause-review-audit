@@ -1,0 +1,1 @@
+{"model": "sonnet", "text": "{\"verdict\": \"partially_supported\", \"asserts\": \"affirms\", \"unsupported_claim\": \"The term being twelve months is not stated in the passages; passage 1 only mentions renewal for one additional twelve month period, not that the original term is twelve months.\"}", "cost_usd": 0.0052499999999999995, "latency_s": 2.01}

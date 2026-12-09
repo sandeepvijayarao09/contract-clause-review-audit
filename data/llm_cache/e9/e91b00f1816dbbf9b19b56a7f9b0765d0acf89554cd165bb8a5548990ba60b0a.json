@@ -1,0 +1,1 @@
+{"model": "sonnet", "text": "{\"verdict\": \"partially_supported\", \"asserts\": \"mixed\", \"unsupported_claim\": \"The claim that the consequential-damages limit does not apply to liability for indemnification or breach of confidentiality. The cited passage contains no such carve-out.\"}", "cost_usd": 0.005318, "latency_s": 2.0}

@@ -59,7 +59,13 @@ of review time. The tool therefore has to:
 - **Whole-contract prompts with windowing.** Contracts are up to 45k characters (~11k tokens), so one window per
   contract usually fits; longer contracts are split into 48k-character windows on paragraph boundaries.
   Retrieval-before-extraction was not used for extraction because a clause the retriever misses is a silent
-  false negative, which is the expensive error here. Q&A does use retrieval (BM25, top 6) to keep prompts small.
+  false negative, which is the expensive error here. Q&A does use retrieval (top 6 clause chunks) to keep prompts
+  small: BM25 over a model-rewritten query, with dense and hybrid (RRF) retrieval available, and a retrieval-support
+  gate that refuses before any model call ([ADR 0004](adr/0004-qa-retrieval-rewrite-and-gate.md)). Embeddings
+  (all-MiniLM-L6-v2 via ChromaDB's ONNX function) are cached as float16 by text hash, so evals replay offline.
+- **Faithfulness is judged by a different model** (Sonnet judging Haiku's answers), against the quotes and against
+  the full cited paragraphs, with contract-clustered bootstrap intervals on every rate. Results and the failure
+  modes they exposed: RESULTS.md and the [risk memo](risk-memo.md).
 
 ## Failure handling
 
@@ -69,6 +75,9 @@ of review time. The tool therefore has to:
 | quote not in source | finding dropped, `finding_dropped_by_guardrail` audit event with the quote and reason |
 | quote in a different paragraph | kept, re-anchored to the real paragraph, label capped at `medium` |
 | Q&A answer with no verified citation | converted to `not_supported`, dropped citation count returned and logged |
+| Q&A question with no close passage | refused by the support gate before any model call; `gated: true` in the audit event |
+| query-rewrite call fails | retrieval falls back to the raw question |
+| new text with no cached embedding and no `rag` extra installed | HTTP 503 with the install hint, nothing logged as answered |
 | concurrent reviewers | appends serialised by a process lock; `seq` is the primary key, so two processes racing would get an integrity error rather than a forked chain |
 
 ## Limits

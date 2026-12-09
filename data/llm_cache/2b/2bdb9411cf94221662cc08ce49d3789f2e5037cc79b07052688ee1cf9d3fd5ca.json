@@ -1,0 +1,1 @@
+{"model": "sonnet", "text": "{\"verdict\": \"partially_supported\", \"asserts\": \"denies\", \"unsupported_claim\": \"The answer attributes the non-exclusivity language to \\\"Paragraph 14\\\", but the quoted passage is numbered 2 (Non-exclusivity). No paragraph 14 appears in the passages.\"}", "cost_usd": 0.007126, "latency_s": 3.31}

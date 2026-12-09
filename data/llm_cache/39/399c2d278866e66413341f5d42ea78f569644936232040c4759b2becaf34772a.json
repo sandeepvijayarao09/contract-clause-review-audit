@@ -1,0 +1,1 @@
+{"model": "sonnet", "text": "{\"verdict\": \"partially_supported\", \"asserts\": \"affirms\", \"unsupported_claim\": \"The claim that the indemnity obligation survives termination is not stated in the quoted passage, and the reference to 'Section 12' is not shown in the passage.\"}", "cost_usd": 0.005522, "latency_s": 2.22}

@@ -1,0 +1,1 @@
+{"model": "sonnet", "text": "{\"verdict\": \"partially_supported\", \"asserts\": \"denies\", \"unsupported_claim\": \"The reference to an acquirer \\\"meeting the rating or capitalization conditions\\\". Passage [2] stops at \\\"sells the Company to an acquirer\\\" and says nothing about rating or capitalization conditions.\"}", "cost_usd": 0.008174, "latency_s": 3.6}

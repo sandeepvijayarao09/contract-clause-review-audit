@@ -1,0 +1,1 @@
+{"model": "sonnet", "text": "{\"verdict\":\"partially_supported\",\"asserts\":\"denies\",\"unsupported_claim\":\"The claim that the Client may assign the Agreement freely. The passages restrict only the Developer's assignment, and the successors-and-assigns clause does not give the Client an unrestricted right to assign.\"}", "cost_usd": 0.010366, "latency_s": 5.37}

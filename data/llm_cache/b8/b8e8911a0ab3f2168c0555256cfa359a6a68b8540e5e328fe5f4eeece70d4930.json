@@ -1,0 +1,1 @@
+{"model": "sonnet", "text": "{\"verdict\": \"partially_supported\", \"asserts\": \"affirms\", \"unsupported_claim\": \"The attribution to \\\"Section 9.12 (Governing Law)\\\" is not stated in the quoted passage, which only says \\\"in accordance with the laws of the State of Maryland\\\" without a section number or heading.\"}", "cost_usd": 0.00498, "latency_s": 1.96}

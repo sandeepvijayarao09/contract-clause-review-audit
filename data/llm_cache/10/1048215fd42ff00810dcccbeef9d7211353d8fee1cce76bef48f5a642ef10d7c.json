@@ -1,0 +1,1 @@
+{"model": "haiku", "text": "{\"supported\": true, \"answer\": \"The contract is valid for 5 years, but the start and end dates are blank in the excerpt. The provided paragraphs contain no automatic renewal provision, so renewal is not addressed.\", \"citations\": [{\"paragraph\": 23, \"quote\": \"The Contract is valid for 5 years\"}]}", "cost_usd": 0.0007718, "latency_s": 3.0}

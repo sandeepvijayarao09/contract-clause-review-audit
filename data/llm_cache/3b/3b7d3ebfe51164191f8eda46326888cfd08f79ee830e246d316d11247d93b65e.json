@@ -1,0 +1,1 @@
+{"model": "sonnet", "text": "{\"verdict\": \"partially_supported\", \"asserts\": \"denies\", \"unsupported_claim\": \"The claim that the Service Provider may transfer its rights and obligations without the Service Recipient's consent is not stated in the passage, which only restricts the Service Recipient's assignment rights.\"}", "cost_usd": 0.005218, "latency_s": 1.98}

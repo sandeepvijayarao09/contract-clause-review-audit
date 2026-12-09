@@ -1,0 +1,1 @@
+{"model": "haiku", "text": "{\"supported\": true, \"answer\": \"English law governs this Agreement.\", \"citations\": [{\"paragraph\": 49, \"quote\": \"22.1 This Agreement is governed by English law.\"}]}", "cost_usd": 0.0006179, "latency_s": 3.69}

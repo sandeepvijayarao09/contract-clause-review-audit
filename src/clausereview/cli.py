@@ -77,13 +77,59 @@ def cmd_eval(a) -> None:
 
 
 def cmd_qa_eval(a) -> None:
+    from .qa import Gate
     from .qa_eval import run
 
-    rep = run(a.provider, a.model, a.workers, a.split, not a.no_stem)
-    rep["summary"].update(split=a.split, retrieval="bm25" if a.no_stem else "bm25+stem")
+    gate = None
+    if a.gate:
+        g = json.loads(Path(a.gate).read_text())
+        gate = Gate(g["dense_min"], g["bm25_min"])
+    rep = run(a.provider, a.model, a.workers, a.split, not a.no_stem, retriever=a.retriever, style=a.style,
+              gate=gate, rewrite=a.rewrite)
+    rep["summary"].update(split=a.split, style=a.style, gate=gate.__dict__ if gate else None, rewrite=a.rewrite,
+                          retrieval=("bm25" if a.no_stem else "bm25+stem") if a.retriever == "bm25" else a.retriever)
+    if a.judge:
+        from .judge import judge_rows
+
+        rep["summary"]["faithfulness"] = judge_rows(rep["rows"], a.judge_provider or a.provider, a.judge,
+                                                    a.workers)
     RUNS.mkdir(exist_ok=True)
     (RUNS / f"qa-{a.name or a.provider}.json").write_text(json.dumps(rep, indent=1))
     print(json.dumps(rep["summary"], indent=1))
+
+
+def cmd_judge(a) -> None:
+    from .judge import judge_rows
+
+    for f in a.runs:
+        rep = json.loads(Path(f).read_text())
+        k = "faithfulness" if a.passages == "quotes" else f"faithfulness_{a.passages}"
+        rep["summary"][k] = judge_rows(rep["rows"], a.provider, a.model, a.workers, a.passages)
+        Path(f).write_text(json.dumps(rep, indent=1))
+        print(Path(f).name, json.dumps(rep["summary"][k]))
+
+
+def cmd_tune_gate(a) -> None:
+    from .qa_eval import tune_gate
+
+    rows = [r for f in a.runs for r in json.loads(Path(f).read_text())["rows"]]
+    g = tune_gate(rows, a.max_lost)
+    out = {**g.__dict__, "tuned_on": [Path(f).name for f in a.runs], "max_answerable_lost": a.max_lost}
+    Path(a.out).write_text(json.dumps(out, indent=1))
+    print(json.dumps(out))
+
+
+def cmd_retrieval_eval(a) -> None:
+    from .retrieval_eval import run
+    from .retrieve import Embedder
+
+    rep = run(a.split, Embedder(compute=not a.replay))
+    RUNS.mkdir(exist_ok=True)
+    (RUNS / f"retrieval-{a.split}.json").write_text(json.dumps(rep, indent=1))
+    s = rep["summary"]
+    for style in ("legal", "plain", "all"):
+        print(style, " ".join(f"{m}={s[style][m]['recall']}{s[style][m]['ci95']}" for m in s[style]
+                              if "@" in m and "minus" not in m))
 
 
 def cmd_load(a) -> None:
@@ -98,8 +144,14 @@ def cmd_serve(a) -> None:
     import uvicorn
 
     from .api import create_app
+    from .qa import Gate
 
-    uvicorn.run(create_app(a.db, provider=a.provider), host=a.host, port=a.port)
+    gate = None
+    if a.gate:
+        g = json.loads(Path(a.gate).read_text())
+        gate = Gate(g["dense_min"], g["bm25_min"])
+    uvicorn.run(create_app(a.db, provider=a.provider, retriever=a.retriever, rewrite=a.rewrite, gate=gate),
+                host=a.host, port=a.port)
 
 
 def cmd_audit(a) -> None:
@@ -138,8 +190,34 @@ def main(argv: list[str] | None = None) -> None:
     q.add_argument("--workers", type=int, default=6)
     q.add_argument("--split", default="dev", choices=["dev", "holdout"])
     q.add_argument("--no-stem", action="store_true", help="retrieval without suffix stemming (qa-v1 behaviour)")
+    q.add_argument("--retriever", default="bm25", choices=["bm25", "dense", "hybrid"])
+    q.add_argument("--style", default="legal", choices=["legal", "plain"])
+    q.add_argument("--rewrite", action="store_true", help="expand the query with a model-written clause first")
+    q.add_argument("--gate", help="JSON file with dense_min/bm25_min (from tune-gate)")
+    q.add_argument("--judge", help="judge model for faithfulness, e.g. sonnet")
+    q.add_argument("--judge-provider", help="provider for the judge (default: same as --provider)")
     q.add_argument("--name")
     q.set_defaults(fn=cmd_qa_eval)
+
+    jd = sub.add_parser("judge", help="faithfulness-judge the answered rows of qa-eval result files")
+    jd.add_argument("runs", nargs="+")
+    jd.add_argument("--provider", default="replay", choices=["claude", "openai", "replay"])
+    jd.add_argument("--model", default="sonnet")
+    jd.add_argument("--workers", type=int, default=6)
+    jd.add_argument("--passages", default="quotes", choices=["quotes", "paragraph"],
+                    help="judge against the cited quotes only, or the full cited paragraphs")
+    jd.set_defaults(fn=cmd_judge)
+
+    tg = sub.add_parser("tune-gate", help="pick retrieval-gate thresholds from dev qa-eval runs")
+    tg.add_argument("runs", nargs="+")
+    tg.add_argument("--max-lost", type=int, default=0)
+    tg.add_argument("--out", default=str(RUNS / "gate.json"))
+    tg.set_defaults(fn=cmd_tune_gate)
+
+    re_ = sub.add_parser("retrieval-eval", help="recall@k of BM25 / dense / hybrid (no model calls)")
+    re_.add_argument("--split", default="dev", choices=["dev", "holdout"])
+    re_.add_argument("--replay", action="store_true", help="use only cached embeddings (CI)")
+    re_.set_defaults(fn=cmd_retrieval_eval)
 
     lo = sub.add_parser("load", help="load contracts + extraction results into the review DB")
     lo.add_argument("--db", default="sqlite:///review.db")
@@ -152,6 +230,9 @@ def main(argv: list[str] | None = None) -> None:
     s.add_argument("--host", default="127.0.0.1")
     s.add_argument("--port", type=int, default=8791)
     s.add_argument("--provider", default="replay")
+    s.add_argument("--retriever", default="bm25", choices=["bm25", "dense", "hybrid"])
+    s.add_argument("--rewrite", action="store_true")
+    s.add_argument("--gate", help="gate thresholds JSON, e.g. results/gate.json")
     s.set_defaults(fn=cmd_serve)
 
     au = sub.add_parser("audit", help="verify the hash chain or export the audit log as JSONL")

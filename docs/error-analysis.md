@@ -111,3 +111,13 @@ auto-accepted.
   clauses CUAD did not label (holdout h024). The refusal metric is strict, not exact.
 - A false refusal is the safe failure: the reviewer is told "not supported" and reads the contract. An unsupported
   answer is the dangerous one, and every answer shown carries at least one verified citation to check.
+
+## Q&A extension (cited answers, plain-language questions)
+
+The RAG extension added a plain-language phrasing of every question, hybrid retrieval, query rewriting, a
+support gate and a faithfulness judge. Its measured failure modes (8, with counts and case ids) are written up for
+non-technical readers in [risk-memo.md](risk-memo.md); the raw numbers are in RESULTS.md, section "Cited Q&A".
+The two that most change how a reviewer should use the tool: answers often state details from the paragraph that
+are outside the highlighted quote (quote-level faithfulness 0.33-0.46 vs paragraph-level 0.72-0.82), and the model
+sometimes presents an internal chunk label (`[P113]`) as a contract section number (4/39 answers in the final
+legal-phrasing run).

@@ -1,0 +1,9 @@
+{
+ "dense_min": 0.3776,
+ "bm25_min": 21.635,
+ "tuned_on": [
+  "qa-dev-hybrid-legal-rw.json",
+  "qa-dev-hybrid-plain-rw.json"
+ ],
+ "max_answerable_lost": 0
+}

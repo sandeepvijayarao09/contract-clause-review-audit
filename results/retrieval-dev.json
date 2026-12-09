@@ -1,0 +1,3383 @@
+{
+ "summary": {
+  "split": "dev",
+  "queries": 111,
+  "legal": {
+   "bm25@1": {
+    "recall": 0.775,
+    "ci95": [
+     0.684,
+     0.858
+    ]
+   },
+   "bm25@3": {
+    "recall": 0.901,
+    "ci95": [
+     0.832,
+     0.961
+    ]
+   },
+   "bm25@6": {
+    "recall": 0.928,
+    "ci95": [
+     0.872,
+     0.976
+    ]
+   },
+   "dense@1": {
+    "recall": 0.541,
+    "ci95": [
+     0.438,
+     0.641
+    ]
+   },
+   "dense@3": {
+    "recall": 0.802,
+    "ci95": [
+     0.714,
+     0.892
+    ]
+   },
+   "dense@6": {
+    "recall": 0.874,
+    "ci95": [
+     0.807,
+     0.945
+    ]
+   },
+   "hybrid@1": {
+    "recall": 0.703,
+    "ci95": [
+     0.594,
+     0.808
+    ]
+   },
+   "hybrid@3": {
+    "recall": 0.892,
+    "ci95": [
+     0.81,
+     0.961
+    ]
+   },
+   "hybrid@6": {
+    "recall": 0.937,
+    "ci95": [
+     0.892,
+     0.981
+    ]
+   },
+   "hybrid_minus_bm25@1": {
+    "mean_diff": -0.072,
+    "ci95": [
+     -0.162,
+     0.018
+    ],
+    "share_resamples_not_better": 0.956
+   },
+   "hybrid_minus_bm25@3": {
+    "mean_diff": -0.009,
+    "ci95": [
+     -0.06,
+     0.043
+    ],
+    "share_resamples_not_better": 0.689
+   },
+   "hybrid_minus_bm25@6": {
+    "mean_diff": 0.009,
+    "ci95": [
+     -0.019,
+     0.044
+    ],
+    "share_resamples_not_better": 0.405
+   }
+  },
+  "plain": {
+   "bm25@1": {
+    "recall": 0.045,
+    "ci95": [
+     0.009,
+     0.087
+    ]
+   },
+   "bm25@3": {
+    "recall": 0.153,
+    "ci95": [
+     0.079,
+     0.244
+    ]
+   },
+   "bm25@6": {
+    "recall": 0.279,
+    "ci95": [
+     0.198,
+     0.378
+    ]
+   },
+   "dense@1": {
+    "recall": 0.315,
+    "ci95": [
+     0.237,
+     0.396
+    ]
+   },
+   "dense@3": {
+    "recall": 0.559,
+    "ci95": [
+     0.464,
+     0.66
+    ]
+   },
+   "dense@6": {
+    "recall": 0.694,
+    "ci95": [
+     0.615,
+     0.772
+    ]
+   },
+   "hybrid@1": {
+    "recall": 0.171,
+    "ci95": [
+     0.113,
+     0.235
+    ]
+   },
+   "hybrid@3": {
+    "recall": 0.396,
+    "ci95": [
+     0.319,
+     0.481
+    ]
+   },
+   "hybrid@6": {
+    "recall": 0.604,
+    "ci95": [
+     0.528,
+     0.686
+    ]
+   },
+   "hybrid_minus_bm25@1": {
+    "mean_diff": 0.126,
+    "ci95": [
+     0.065,
+     0.19
+    ],
+    "share_resamples_not_better": 0.0
+   },
+   "hybrid_minus_bm25@3": {
+    "mean_diff": 0.243,
+    "ci95": [
+     0.165,
+     0.327
+    ],
+    "share_resamples_not_better": 0.0
+   },
+   "hybrid_minus_bm25@6": {
+    "mean_diff": 0.324,
+    "ci95": [
+     0.243,
+     0.406
+    ],
+    "share_resamples_not_better": 0.0
+   }
+  },
+  "all": {
+   "bm25@1": {
+    "recall": 0.41,
+    "ci95": [
+     0.363,
+     0.458
+    ]
+   },
+   "bm25@3": {
+    "recall": 0.527,
+    "ci95": [
+     0.478,
+     0.582
+    ]
+   },
+   "bm25@6": {
+    "recall": 0.604,
+    "ci95": [
+     0.557,
+     0.661
+    ]
+   },
+   "dense@1": {
+    "recall": 0.428,
+    "ci95": [
+     0.352,
+     0.508
+    ]
+   },
+   "dense@3": {
+    "recall": 0.68,
+    "ci95": [
+     0.615,
+     0.752
+    ]
+   },
+   "dense@6": {
+    "recall": 0.784,
+    "ci95": [
+     0.729,
+     0.843
+    ]
+   },
+   "hybrid@1": {
+    "recall": 0.437,
+    "ci95": [
+     0.37,
+     0.511
+    ]
+   },
+   "hybrid@3": {
+    "recall": 0.644,
+    "ci95": [
+     0.577,
+     0.709
+    ]
+   },
+   "hybrid@6": {
+    "recall": 0.77,
+    "ci95": [
+     0.72,
+     0.823
+    ]
+   },
+   "hybrid_minus_bm25@1": {
+    "mean_diff": 0.027,
+    "ci95": [
+     -0.025,
+     0.083
+    ],
+    "share_resamples_not_better": 0.175
+   },
+   "hybrid_minus_bm25@3": {
+    "mean_diff": 0.117,
+    "ci95": [
+     0.067,
+     0.167
+    ],
+    "share_resamples_not_better": 0.0
+   },
+   "hybrid_minus_bm25@6": {
+    "mean_diff": 0.167,
+    "ci95": [
+     0.126,
+     0.209
+    ],
+    "share_resamples_not_better": 0.0
+   }
+  }
+ },
+ "rows": [
+  {
+   "contract_id": "c001",
+   "category": "Governing Law",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": null
+   },
+   "hybrid": {
+    "first_hit_rank": 2
+   }
+  },
+  {
+   "contract_id": "c001",
+   "category": "Governing Law",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": 3
+   },
+   "dense": {
+    "first_hit_rank": 4
+   },
+   "hybrid": {
+    "first_hit_rank": 2
+   }
+  },
+  {
+   "contract_id": "c001",
+   "category": "Anti-Assignment",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 3
+   },
+   "hybrid": {
+    "first_hit_rank": 2
+   }
+  },
+  {
+   "contract_id": "c001",
+   "category": "Anti-Assignment",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": 2
+   },
+   "dense": {
+    "first_hit_rank": 2
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c001",
+   "category": "Change Of Control",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c001",
+   "category": "Change Of Control",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 4
+   }
+  },
+  {
+   "contract_id": "c001",
+   "category": "Audit Rights",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": null
+   },
+   "hybrid": {
+    "first_hit_rank": 3
+   }
+  },
+  {
+   "contract_id": "c001",
+   "category": "Audit Rights",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": null
+   },
+   "hybrid": {
+    "first_hit_rank": null
+   }
+  },
+  {
+   "contract_id": "c002",
+   "category": "Governing Law",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c002",
+   "category": "Governing Law",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 5
+   }
+  },
+  {
+   "contract_id": "c002",
+   "category": "Anti-Assignment",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c002",
+   "category": "Anti-Assignment",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 5
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c002",
+   "category": "Termination For Convenience",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c002",
+   "category": "Termination For Convenience",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": null
+   }
+  },
+  {
+   "contract_id": "c003",
+   "category": "Governing Law",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c003",
+   "category": "Governing Law",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 5
+   }
+  },
+  {
+   "contract_id": "c003",
+   "category": "Anti-Assignment",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c003",
+   "category": "Anti-Assignment",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": 2
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c003",
+   "category": "Cap On Liability",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c003",
+   "category": "Cap On Liability",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 5
+   },
+   "hybrid": {
+    "first_hit_rank": null
+   }
+  },
+  {
+   "contract_id": "c003",
+   "category": "Termination For Convenience",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 5
+   },
+   "hybrid": {
+    "first_hit_rank": 4
+   }
+  },
+  {
+   "contract_id": "c003",
+   "category": "Termination For Convenience",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": null
+   },
+   "hybrid": {
+    "first_hit_rank": null
+   }
+  },
+  {
+   "contract_id": "c003",
+   "category": "Change Of Control",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 4
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c003",
+   "category": "Change Of Control",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 2
+   },
+   "hybrid": {
+    "first_hit_rank": 3
+   }
+  },
+  {
+   "contract_id": "c003",
+   "category": "Exclusivity",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 3
+   },
+   "dense": {
+    "first_hit_rank": null
+   },
+   "hybrid": {
+    "first_hit_rank": null
+   }
+  },
+  {
+   "contract_id": "c003",
+   "category": "Exclusivity",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": null
+   },
+   "hybrid": {
+    "first_hit_rank": null
+   }
+  },
+  {
+   "contract_id": "c003",
+   "category": "Audit Rights",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": null
+   },
+   "hybrid": {
+    "first_hit_rank": 2
+   }
+  },
+  {
+   "contract_id": "c003",
+   "category": "Audit Rights",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 2
+   },
+   "hybrid": {
+    "first_hit_rank": 2
+   }
+  },
+  {
+   "contract_id": "c004",
+   "category": "Governing Law",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c004",
+   "category": "Governing Law",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": null
+   }
+  },
+  {
+   "contract_id": "c004",
+   "category": "Anti-Assignment",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 4
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c004",
+   "category": "Anti-Assignment",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": 3
+   },
+   "dense": {
+    "first_hit_rank": 4
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c004",
+   "category": "Audit Rights",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c004",
+   "category": "Audit Rights",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 5
+   }
+  },
+  {
+   "contract_id": "c006",
+   "category": "Anti-Assignment",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 2
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c006",
+   "category": "Anti-Assignment",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": 6
+   },
+   "dense": {
+    "first_hit_rank": 2
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c007",
+   "category": "Governing Law",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c007",
+   "category": "Governing Law",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 2
+   }
+  },
+  {
+   "contract_id": "c007",
+   "category": "Anti-Assignment",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c007",
+   "category": "Anti-Assignment",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": null
+   },
+   "hybrid": {
+    "first_hit_rank": 5
+   }
+  },
+  {
+   "contract_id": "c007",
+   "category": "Termination For Convenience",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 3
+   },
+   "dense": {
+    "first_hit_rank": 2
+   },
+   "hybrid": {
+    "first_hit_rank": 2
+   }
+  },
+  {
+   "contract_id": "c007",
+   "category": "Termination For Convenience",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": null
+   },
+   "hybrid": {
+    "first_hit_rank": null
+   }
+  },
+  {
+   "contract_id": "c007",
+   "category": "Renewal Term",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c007",
+   "category": "Renewal Term",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 2
+   },
+   "hybrid": {
+    "first_hit_rank": 3
+   }
+  },
+  {
+   "contract_id": "c008",
+   "category": "Governing Law",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 2
+   },
+   "hybrid": {
+    "first_hit_rank": 2
+   }
+  },
+  {
+   "contract_id": "c008",
+   "category": "Governing Law",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 3
+   },
+   "hybrid": {
+    "first_hit_rank": null
+   }
+  },
+  {
+   "contract_id": "c008",
+   "category": "Anti-Assignment",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c008",
+   "category": "Anti-Assignment",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": 5
+   },
+   "dense": {
+    "first_hit_rank": null
+   },
+   "hybrid": {
+    "first_hit_rank": 5
+   }
+  },
+  {
+   "contract_id": "c008",
+   "category": "Cap On Liability",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 2
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c008",
+   "category": "Cap On Liability",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": 5
+   },
+   "dense": {
+    "first_hit_rank": null
+   },
+   "hybrid": {
+    "first_hit_rank": 3
+   }
+  },
+  {
+   "contract_id": "c008",
+   "category": "Uncapped Liability",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 2
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c008",
+   "category": "Uncapped Liability",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": null
+   },
+   "hybrid": {
+    "first_hit_rank": null
+   }
+  },
+  {
+   "contract_id": "c008",
+   "category": "Termination For Convenience",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 2
+   },
+   "hybrid": {
+    "first_hit_rank": 2
+   }
+  },
+  {
+   "contract_id": "c008",
+   "category": "Termination For Convenience",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 5
+   },
+   "hybrid": {
+    "first_hit_rank": null
+   }
+  },
+  {
+   "contract_id": "c009",
+   "category": "Governing Law",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c009",
+   "category": "Governing Law",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": 5
+   },
+   "dense": {
+    "first_hit_rank": 2
+   },
+   "hybrid": {
+    "first_hit_rank": 4
+   }
+  },
+  {
+   "contract_id": "c009",
+   "category": "Anti-Assignment",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c009",
+   "category": "Anti-Assignment",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c010",
+   "category": "Governing Law",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c010",
+   "category": "Governing Law",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 4
+   }
+  },
+  {
+   "contract_id": "c010",
+   "category": "Anti-Assignment",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 3
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c010",
+   "category": "Anti-Assignment",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": null
+   },
+   "hybrid": {
+    "first_hit_rank": null
+   }
+  },
+  {
+   "contract_id": "c010",
+   "category": "Cap On Liability",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 2
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c010",
+   "category": "Cap On Liability",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": null
+   },
+   "hybrid": {
+    "first_hit_rank": 3
+   }
+  },
+  {
+   "contract_id": "c010",
+   "category": "Termination For Convenience",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c010",
+   "category": "Termination For Convenience",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": 3
+   },
+   "dense": {
+    "first_hit_rank": 2
+   },
+   "hybrid": {
+    "first_hit_rank": 2
+   }
+  },
+  {
+   "contract_id": "c011",
+   "category": "Governing Law",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c011",
+   "category": "Governing Law",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": 6
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c011",
+   "category": "Anti-Assignment",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 2
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c011",
+   "category": "Anti-Assignment",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 3
+   },
+   "hybrid": {
+    "first_hit_rank": null
+   }
+  },
+  {
+   "contract_id": "c011",
+   "category": "Cap On Liability",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c011",
+   "category": "Cap On Liability",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 5
+   }
+  },
+  {
+   "contract_id": "c011",
+   "category": "Termination For Convenience",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 3
+   },
+   "dense": {
+    "first_hit_rank": 2
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c011",
+   "category": "Termination For Convenience",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": null
+   },
+   "hybrid": {
+    "first_hit_rank": null
+   }
+  },
+  {
+   "contract_id": "c011",
+   "category": "Change Of Control",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c011",
+   "category": "Change Of Control",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": null
+   }
+  },
+  {
+   "contract_id": "c011",
+   "category": "Renewal Term",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c011",
+   "category": "Renewal Term",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c012",
+   "category": "Governing Law",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c012",
+   "category": "Governing Law",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 4
+   }
+  },
+  {
+   "contract_id": "c012",
+   "category": "Anti-Assignment",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c012",
+   "category": "Anti-Assignment",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 2
+   },
+   "hybrid": {
+    "first_hit_rank": 4
+   }
+  },
+  {
+   "contract_id": "c012",
+   "category": "Cap On Liability",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 2
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c012",
+   "category": "Cap On Liability",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": 6
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c013",
+   "category": "Governing Law",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c013",
+   "category": "Governing Law",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c013",
+   "category": "Anti-Assignment",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 2
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c013",
+   "category": "Anti-Assignment",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 4
+   }
+  },
+  {
+   "contract_id": "c013",
+   "category": "Termination For Convenience",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 2
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c013",
+   "category": "Termination For Convenience",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": null
+   },
+   "hybrid": {
+    "first_hit_rank": 3
+   }
+  },
+  {
+   "contract_id": "c013",
+   "category": "Change Of Control",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 6
+   },
+   "dense": {
+    "first_hit_rank": 2
+   },
+   "hybrid": {
+    "first_hit_rank": 2
+   }
+  },
+  {
+   "contract_id": "c013",
+   "category": "Change Of Control",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 2
+   },
+   "hybrid": {
+    "first_hit_rank": null
+   }
+  },
+  {
+   "contract_id": "c013",
+   "category": "Renewal Term",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c013",
+   "category": "Renewal Term",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 2
+   },
+   "hybrid": {
+    "first_hit_rank": 6
+   }
+  },
+  {
+   "contract_id": "c014",
+   "category": "Governing Law",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c014",
+   "category": "Governing Law",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": 2
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c014",
+   "category": "Anti-Assignment",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 4
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c014",
+   "category": "Anti-Assignment",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": null
+   },
+   "hybrid": {
+    "first_hit_rank": 2
+   }
+  },
+  {
+   "contract_id": "c014",
+   "category": "Cap On Liability",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c014",
+   "category": "Cap On Liability",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": 3
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 2
+   }
+  },
+  {
+   "contract_id": "c014",
+   "category": "Uncapped Liability",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c014",
+   "category": "Uncapped Liability",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": 2
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c014",
+   "category": "Termination For Convenience",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c014",
+   "category": "Termination For Convenience",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 3
+   },
+   "hybrid": {
+    "first_hit_rank": 5
+   }
+  },
+  {
+   "contract_id": "c016",
+   "category": "Cap On Liability",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c016",
+   "category": "Cap On Liability",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": null
+   },
+   "hybrid": {
+    "first_hit_rank": null
+   }
+  },
+  {
+   "contract_id": "c016",
+   "category": "Uncapped Liability",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 2
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c016",
+   "category": "Uncapped Liability",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": 4
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c017",
+   "category": "Governing Law",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 4
+   },
+   "dense": {
+    "first_hit_rank": 5
+   },
+   "hybrid": {
+    "first_hit_rank": 2
+   }
+  },
+  {
+   "contract_id": "c017",
+   "category": "Governing Law",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": 4
+   },
+   "dense": {
+    "first_hit_rank": 5
+   },
+   "hybrid": {
+    "first_hit_rank": 2
+   }
+  },
+  {
+   "contract_id": "c017",
+   "category": "Renewal Term",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c017",
+   "category": "Renewal Term",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": null
+   }
+  },
+  {
+   "contract_id": "c017",
+   "category": "Audit Rights",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": null
+   },
+   "hybrid": {
+    "first_hit_rank": null
+   }
+  },
+  {
+   "contract_id": "c017",
+   "category": "Audit Rights",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": 2
+   },
+   "dense": {
+    "first_hit_rank": null
+   },
+   "hybrid": {
+    "first_hit_rank": 5
+   }
+  },
+  {
+   "contract_id": "c019",
+   "category": "Governing Law",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c019",
+   "category": "Governing Law",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 2
+   },
+   "hybrid": {
+    "first_hit_rank": 2
+   }
+  },
+  {
+   "contract_id": "c019",
+   "category": "Anti-Assignment",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 3
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c019",
+   "category": "Anti-Assignment",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 4
+   },
+   "hybrid": {
+    "first_hit_rank": 5
+   }
+  },
+  {
+   "contract_id": "c020",
+   "category": "Governing Law",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 3
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c020",
+   "category": "Governing Law",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 2
+   }
+  },
+  {
+   "contract_id": "c020",
+   "category": "Anti-Assignment",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 3
+   },
+   "dense": {
+    "first_hit_rank": 3
+   },
+   "hybrid": {
+    "first_hit_rank": 3
+   }
+  },
+  {
+   "contract_id": "c020",
+   "category": "Anti-Assignment",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": null
+   },
+   "hybrid": {
+    "first_hit_rank": null
+   }
+  },
+  {
+   "contract_id": "c021",
+   "category": "Governing Law",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 2
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c021",
+   "category": "Governing Law",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": null
+   },
+   "hybrid": {
+    "first_hit_rank": null
+   }
+  },
+  {
+   "contract_id": "c021",
+   "category": "Anti-Assignment",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c021",
+   "category": "Anti-Assignment",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": 4
+   },
+   "dense": {
+    "first_hit_rank": null
+   },
+   "hybrid": {
+    "first_hit_rank": 3
+   }
+  },
+  {
+   "contract_id": "c022",
+   "category": "Governing Law",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 2
+   },
+   "dense": {
+    "first_hit_rank": 2
+   },
+   "hybrid": {
+    "first_hit_rank": 2
+   }
+  },
+  {
+   "contract_id": "c022",
+   "category": "Governing Law",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": 4
+   },
+   "dense": {
+    "first_hit_rank": 2
+   },
+   "hybrid": {
+    "first_hit_rank": 2
+   }
+  },
+  {
+   "contract_id": "c022",
+   "category": "Anti-Assignment",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 2
+   },
+   "dense": {
+    "first_hit_rank": 3
+   },
+   "hybrid": {
+    "first_hit_rank": 2
+   }
+  },
+  {
+   "contract_id": "c022",
+   "category": "Anti-Assignment",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 2
+   },
+   "hybrid": {
+    "first_hit_rank": 6
+   }
+  },
+  {
+   "contract_id": "c023",
+   "category": "Governing Law",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c023",
+   "category": "Governing Law",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 3
+   },
+   "hybrid": {
+    "first_hit_rank": 3
+   }
+  },
+  {
+   "contract_id": "c023",
+   "category": "Anti-Assignment",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c023",
+   "category": "Anti-Assignment",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": 3
+   },
+   "dense": {
+    "first_hit_rank": 2
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c024",
+   "category": "Governing Law",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c024",
+   "category": "Governing Law",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": 5
+   },
+   "dense": {
+    "first_hit_rank": 3
+   },
+   "hybrid": {
+    "first_hit_rank": 3
+   }
+  },
+  {
+   "contract_id": "c025",
+   "category": "Governing Law",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": null
+   },
+   "hybrid": {
+    "first_hit_rank": 3
+   }
+  },
+  {
+   "contract_id": "c025",
+   "category": "Governing Law",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 3
+   },
+   "hybrid": {
+    "first_hit_rank": null
+   }
+  },
+  {
+   "contract_id": "c025",
+   "category": "Non-Compete",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 2
+   },
+   "hybrid": {
+    "first_hit_rank": 4
+   }
+  },
+  {
+   "contract_id": "c025",
+   "category": "Non-Compete",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 2
+   },
+   "hybrid": {
+    "first_hit_rank": 2
+   }
+  },
+  {
+   "contract_id": "c027",
+   "category": "Governing Law",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 2
+   },
+   "hybrid": {
+    "first_hit_rank": 2
+   }
+  },
+  {
+   "contract_id": "c027",
+   "category": "Governing Law",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": 4
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 2
+   }
+  },
+  {
+   "contract_id": "c028",
+   "category": "Governing Law",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c028",
+   "category": "Governing Law",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c029",
+   "category": "Governing Law",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 2
+   },
+   "hybrid": {
+    "first_hit_rank": null
+   }
+  },
+  {
+   "contract_id": "c029",
+   "category": "Governing Law",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": null
+   },
+   "hybrid": {
+    "first_hit_rank": null
+   }
+  },
+  {
+   "contract_id": "c029",
+   "category": "Anti-Assignment",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c029",
+   "category": "Anti-Assignment",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 4
+   },
+   "hybrid": {
+    "first_hit_rank": null
+   }
+  },
+  {
+   "contract_id": "c029",
+   "category": "Cap On Liability",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c029",
+   "category": "Cap On Liability",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": 4
+   },
+   "dense": {
+    "first_hit_rank": null
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c030",
+   "category": "Governing Law",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c030",
+   "category": "Governing Law",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": null
+   }
+  },
+  {
+   "contract_id": "c030",
+   "category": "Anti-Assignment",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 2
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c030",
+   "category": "Anti-Assignment",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": null
+   },
+   "hybrid": {
+    "first_hit_rank": null
+   }
+  },
+  {
+   "contract_id": "c030",
+   "category": "Exclusivity",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 5
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c030",
+   "category": "Exclusivity",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": null
+   },
+   "hybrid": {
+    "first_hit_rank": null
+   }
+  },
+  {
+   "contract_id": "c030",
+   "category": "Audit Rights",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c030",
+   "category": "Audit Rights",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 4
+   },
+   "hybrid": {
+    "first_hit_rank": 4
+   }
+  },
+  {
+   "contract_id": "c031",
+   "category": "Governing Law",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c031",
+   "category": "Governing Law",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 5
+   },
+   "hybrid": {
+    "first_hit_rank": null
+   }
+  },
+  {
+   "contract_id": "c031",
+   "category": "Anti-Assignment",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c031",
+   "category": "Anti-Assignment",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": null
+   },
+   "hybrid": {
+    "first_hit_rank": null
+   }
+  },
+  {
+   "contract_id": "c031",
+   "category": "Change Of Control",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 2
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c031",
+   "category": "Change Of Control",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": null
+   },
+   "hybrid": {
+    "first_hit_rank": null
+   }
+  },
+  {
+   "contract_id": "c031",
+   "category": "Audit Rights",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 3
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 2
+   }
+  },
+  {
+   "contract_id": "c031",
+   "category": "Audit Rights",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 2
+   }
+  },
+  {
+   "contract_id": "c032",
+   "category": "Governing Law",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 2
+   },
+   "dense": {
+    "first_hit_rank": null
+   },
+   "hybrid": {
+    "first_hit_rank": 4
+   }
+  },
+  {
+   "contract_id": "c032",
+   "category": "Governing Law",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": 3
+   },
+   "dense": {
+    "first_hit_rank": null
+   },
+   "hybrid": {
+    "first_hit_rank": 6
+   }
+  },
+  {
+   "contract_id": "c032",
+   "category": "Anti-Assignment",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 2
+   },
+   "dense": {
+    "first_hit_rank": null
+   },
+   "hybrid": {
+    "first_hit_rank": null
+   }
+  },
+  {
+   "contract_id": "c032",
+   "category": "Anti-Assignment",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": null
+   },
+   "hybrid": {
+    "first_hit_rank": null
+   }
+  },
+  {
+   "contract_id": "c032",
+   "category": "Change Of Control",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": null
+   },
+   "hybrid": {
+    "first_hit_rank": null
+   }
+  },
+  {
+   "contract_id": "c032",
+   "category": "Change Of Control",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 6
+   },
+   "hybrid": {
+    "first_hit_rank": null
+   }
+  },
+  {
+   "contract_id": "c032",
+   "category": "Non-Compete",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 2
+   },
+   "hybrid": {
+    "first_hit_rank": 5
+   }
+  },
+  {
+   "contract_id": "c032",
+   "category": "Non-Compete",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 2
+   },
+   "hybrid": {
+    "first_hit_rank": null
+   }
+  },
+  {
+   "contract_id": "c032",
+   "category": "Exclusivity",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 3
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c032",
+   "category": "Exclusivity",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 6
+   }
+  },
+  {
+   "contract_id": "c033",
+   "category": "Governing Law",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": null
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c033",
+   "category": "Governing Law",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": null
+   },
+   "hybrid": {
+    "first_hit_rank": null
+   }
+  },
+  {
+   "contract_id": "c033",
+   "category": "Termination For Convenience",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 2
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c033",
+   "category": "Termination For Convenience",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 6
+   },
+   "hybrid": {
+    "first_hit_rank": null
+   }
+  },
+  {
+   "contract_id": "c033",
+   "category": "Exclusivity",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 3
+   },
+   "hybrid": {
+    "first_hit_rank": 2
+   }
+  },
+  {
+   "contract_id": "c033",
+   "category": "Exclusivity",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 3
+   },
+   "hybrid": {
+    "first_hit_rank": 4
+   }
+  },
+  {
+   "contract_id": "c033",
+   "category": "Renewal Term",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c033",
+   "category": "Renewal Term",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 5
+   },
+   "hybrid": {
+    "first_hit_rank": 6
+   }
+  },
+  {
+   "contract_id": "c034",
+   "category": "Governing Law",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c034",
+   "category": "Governing Law",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": null
+   }
+  },
+  {
+   "contract_id": "c034",
+   "category": "Anti-Assignment",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c034",
+   "category": "Anti-Assignment",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 2
+   }
+  },
+  {
+   "contract_id": "c034",
+   "category": "Exclusivity",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": null
+   },
+   "hybrid": {
+    "first_hit_rank": 3
+   }
+  },
+  {
+   "contract_id": "c034",
+   "category": "Exclusivity",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": null
+   },
+   "hybrid": {
+    "first_hit_rank": null
+   }
+  },
+  {
+   "contract_id": "c034",
+   "category": "Audit Rights",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c034",
+   "category": "Audit Rights",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": 3
+   },
+   "dense": {
+    "first_hit_rank": 5
+   },
+   "hybrid": {
+    "first_hit_rank": 2
+   }
+  },
+  {
+   "contract_id": "c035",
+   "category": "Termination For Convenience",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 2
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c035",
+   "category": "Termination For Convenience",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 2
+   },
+   "hybrid": {
+    "first_hit_rank": null
+   }
+  },
+  {
+   "contract_id": "c035",
+   "category": "Audit Rights",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c035",
+   "category": "Audit Rights",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 6
+   },
+   "hybrid": {
+    "first_hit_rank": null
+   }
+  },
+  {
+   "contract_id": "c037",
+   "category": "Governing Law",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": null
+   },
+   "hybrid": {
+    "first_hit_rank": 2
+   }
+  },
+  {
+   "contract_id": "c037",
+   "category": "Governing Law",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": null
+   },
+   "hybrid": {
+    "first_hit_rank": null
+   }
+  },
+  {
+   "contract_id": "c037",
+   "category": "Anti-Assignment",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 5
+   },
+   "hybrid": {
+    "first_hit_rank": 3
+   }
+  },
+  {
+   "contract_id": "c037",
+   "category": "Anti-Assignment",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": null
+   },
+   "hybrid": {
+    "first_hit_rank": null
+   }
+  },
+  {
+   "contract_id": "c037",
+   "category": "Change Of Control",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 3
+   }
+  },
+  {
+   "contract_id": "c037",
+   "category": "Change Of Control",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 4
+   }
+  },
+  {
+   "contract_id": "c037",
+   "category": "Exclusivity",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": null
+   }
+  },
+  {
+   "contract_id": "c037",
+   "category": "Exclusivity",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": 4
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c039",
+   "category": "Governing Law",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 4
+   },
+   "dense": {
+    "first_hit_rank": 5
+   },
+   "hybrid": {
+    "first_hit_rank": 4
+   }
+  },
+  {
+   "contract_id": "c039",
+   "category": "Governing Law",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 3
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c039",
+   "category": "Anti-Assignment",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 2
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c039",
+   "category": "Anti-Assignment",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 3
+   },
+   "hybrid": {
+    "first_hit_rank": null
+   }
+  },
+  {
+   "contract_id": "c039",
+   "category": "Renewal Term",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c039",
+   "category": "Renewal Term",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": null
+   }
+  },
+  {
+   "contract_id": "c040",
+   "category": "Governing Law",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c040",
+   "category": "Governing Law",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 2
+   },
+   "hybrid": {
+    "first_hit_rank": 3
+   }
+  },
+  {
+   "contract_id": "c040",
+   "category": "Anti-Assignment",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": null
+   },
+   "hybrid": {
+    "first_hit_rank": 3
+   }
+  },
+  {
+   "contract_id": "c040",
+   "category": "Anti-Assignment",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": null
+   },
+   "hybrid": {
+    "first_hit_rank": null
+   }
+  },
+  {
+   "contract_id": "c040",
+   "category": "Cap On Liability",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c040",
+   "category": "Cap On Liability",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": null
+   },
+   "hybrid": {
+    "first_hit_rank": null
+   }
+  },
+  {
+   "contract_id": "c040",
+   "category": "Termination For Convenience",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c040",
+   "category": "Termination For Convenience",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": null
+   },
+   "hybrid": {
+    "first_hit_rank": null
+   }
+  },
+  {
+   "contract_id": "c040",
+   "category": "Renewal Term",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 1
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c040",
+   "category": "Renewal Term",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": 1
+   },
+   "hybrid": {
+    "first_hit_rank": 1
+   }
+  },
+  {
+   "contract_id": "c040",
+   "category": "Audit Rights",
+   "style": "legal",
+   "bm25": {
+    "first_hit_rank": 2
+   },
+   "dense": {
+    "first_hit_rank": null
+   },
+   "hybrid": {
+    "first_hit_rank": null
+   }
+  },
+  {
+   "contract_id": "c040",
+   "category": "Audit Rights",
+   "style": "plain",
+   "bm25": {
+    "first_hit_rank": null
+   },
+   "dense": {
+    "first_hit_rank": null
+   },
+   "hybrid": {
+    "first_hit_rank": 3
+   }
+  }
+ ]
+}

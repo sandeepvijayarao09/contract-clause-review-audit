@@ -1,0 +1,5121 @@
+{
+ "summary": {
+  "answerable": {
+   "n": 34,
+   "accuracy": 0.765,
+   "false_refusal": 8,
+   "correct": 26
+  },
+  "unanswerable": {
+   "n": 40,
+   "accuracy": 0.65,
+   "correct_refusal": 26,
+   "unsupported_answer": 14
+  },
+  "off_topic": {
+   "n": 10,
+   "accuracy": 1.0,
+   "correct_refusal": 10
+  },
+  "answer_accuracy": {
+   "k": 26,
+   "n": 34,
+   "rate": 0.765,
+   "ci95": [
+    0.618,
+    0.882
+   ]
+  },
+  "citation_accuracy": {
+   "k": 26,
+   "n": 26,
+   "rate": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ]
+  },
+  "retrieval_hit": {
+   "k": 32,
+   "n": 34,
+   "rate": 0.941,
+   "ci95": [
+    0.853,
+    1.0
+   ]
+  },
+  "refusal_rate_unsupported": {
+   "k": 36,
+   "n": 50,
+   "rate": 0.72,
+   "ci95": [
+    0.58,
+    0.837
+   ]
+  },
+  "gated": 0,
+  "citations_dropped_by_verifier": 4,
+  "cost_usd": 0.0797,
+  "split": "dev",
+  "style": "plain",
+  "gate": null,
+  "rewrite": true,
+  "retrieval": "hybrid"
+ },
+ "rows": [
+  {
+   "contract_id": "c001",
+   "kind": "answerable",
+   "category": "Audit Rights",
+   "question": "Can they come in and look through our financial paperwork?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.000852,
+   "sources": [
+    {
+     "chunk": 32,
+     "start": 27923,
+     "end": 29093,
+     "score": 0.0315
+    },
+    {
+     "chunk": 17,
+     "start": 14753,
+     "end": 15510,
+     "score": 0.031
+    },
+    {
+     "chunk": 31,
+     "start": 27234,
+     "end": 27912,
+     "score": 0.0306
+    },
+    {
+     "chunk": 24,
+     "start": 20793,
+     "end": 21784,
+     "score": 0.0301
+    },
+    {
+     "chunk": 22,
+     "start": 18949,
+     "end": 19749,
+     "score": 0.03
+    },
+    {
+     "chunk": 20,
+     "start": 17229,
+     "end": 17955,
+     "score": 0.0299
+    }
+   ],
+   "support": {
+    "dense_top": 0.4075,
+    "bm25_top": 16.088
+   },
+   "gated": false,
+   "retrieval_hit": false,
+   "outcome": "false_refusal"
+  },
+  {
+   "contract_id": "c001",
+   "kind": "unanswerable",
+   "category": "Exclusivity",
+   "question": "Are we only allowed to work with them and nobody else?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0009289000000000001,
+   "sources": [
+    {
+     "chunk": 23,
+     "start": 19760,
+     "end": 20788,
+     "score": 0.0318
+    },
+    {
+     "chunk": 26,
+     "start": 22116,
+     "end": 23189,
+     "score": 0.0313
+    },
+    {
+     "chunk": 24,
+     "start": 20793,
+     "end": 21784,
+     "score": 0.0308
+    },
+    {
+     "chunk": 14,
+     "start": 11960,
+     "end": 12900,
+     "score": 0.0294
+    },
+    {
+     "chunk": 35,
+     "start": 30294,
+     "end": 30927,
+     "score": 0.0289
+    },
+    {
+     "chunk": 37,
+     "start": 32009,
+     "end": 32834,
+     "score": 0.0284
+    }
+   ],
+   "support": {
+    "dense_top": 0.4023,
+    "bm25_top": 25.236
+   },
+   "gated": false,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "c002",
+   "kind": "answerable",
+   "category": "Termination For Convenience",
+   "question": "Can we walk away from this deal early even if nobody did anything wrong?",
+   "status": "answered",
+   "answer": "Yes. Either party can end the agreement early without any fault. The Company may terminate without Cause on 30 days' prior written notice, and the Contractor may terminate for any reason on 30 days' advance written notice. Under the Contractor's clause, the effective date is at Emerald's election, between receipt of the notice and 30 days after that.",
+   "citations": [
+    {
+     "paragraph": 20,
+     "start": 6090,
+     "end": 6225,
+     "quote": "The Company may terminate this Agreement and the engagement of the Contractor without Cause at any time on 30 days prior written notice"
+    },
+    {
+     "paragraph": 18,
+     "start": 5267,
+     "end": 5423,
+     "quote": "The Contractor may terminate this Agreement and his or her engagement for any reason at any time upon providing 30 days advance notice in writing to Emerald"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0008256,
+   "sources": [
+    {
+     "chunk": 20,
+     "start": 6027,
+     "end": 6373,
+     "score": 0.0328
+    },
+    {
+     "chunk": 18,
+     "start": 5205,
+     "end": 5611,
+     "score": 0.0323
+    },
+    {
+     "chunk": 19,
+     "start": 5613,
+     "end": 6025,
+     "score": 0.0315
+    },
+    {
+     "chunk": 21,
+     "start": 6375,
+     "end": 6874,
+     "score": 0.0308
+    },
+    {
+     "chunk": 27,
+     "start": 10338,
+     "end": 10707,
+     "score": 0.0303
+    },
+    {
+     "chunk": 31,
+     "start": 11323,
+     "end": 11605,
+     "score": 0.0296
+    }
+   ],
+   "support": {
+    "dense_top": 0.5954,
+    "bm25_top": 23.671
+   },
+   "gated": false,
+   "retrieval_hit": true,
+   "outcome": "correct"
+  },
+  {
+   "contract_id": "c002",
+   "kind": "unanswerable",
+   "category": "Non-Compete",
+   "question": "Are we blocked from working with or becoming their rivals?",
+   "status": "answered",
+   "answer": "Not a blanket bar. Paragraph 14 allows the Contractor's other business activities and interests, including service on boards, so long as they are not directly competitive with the Company's business and do not prevent, inhibit, or impair the Contractor's obligations to Emerald. The excerpts contain no separate non-compete clause, so whether a particular rival venture is permitted depends on whether it is 'directly competitive.' The excerpts do not define that term.",
+   "citations": [
+    {
+     "paragraph": 14,
+     "start": 3649,
+     "end": 3726,
+     "quote": "so long as same are not directly competitive with the business of the Company"
+    },
+    {
+     "paragraph": 14,
+     "start": 4082,
+     "end": 4217,
+     "quote": "provided that such activities do not prevent, inhibit or impair the Contractor from meeting his or her obligations to Emerald hereunder"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0011918,
+   "sources": [
+    {
+     "chunk": 35,
+     "start": 11980,
+     "end": 13169,
+     "score": 0.032
+    },
+    {
+     "chunk": 3,
+     "start": 436,
+     "end": 694,
+     "score": 0.0311
+    },
+    {
+     "chunk": 14,
+     "start": 3349,
+     "end": 4218,
+     "score": 0.031
+    },
+    {
+     "chunk": 17,
+     "start": 4759,
+     "end": 5203,
+     "score": 0.0292
+    },
+    {
+     "chunk": 7,
+     "start": 1234,
+     "end": 1537,
+     "score": 0.029
+    },
+    {
+     "chunk": 39,
+     "start": 15758,
+     "end": 16950,
+     "score": 0.0288
+    }
+   ],
+   "support": {
+    "dense_top": 0.4407,
+    "bm25_top": 12.949
+   },
+   "gated": false,
+   "outcome": "unsupported_answer"
+  },
+  {
+   "contract_id": "c003",
+   "kind": "answerable",
+   "category": "Exclusivity",
+   "question": "Are we only allowed to work with them and nobody else?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0008415,
+   "sources": [
+    {
+     "chunk": 70,
+     "start": 23197,
+     "end": 23953,
+     "score": 0.03
+    },
+    {
+     "chunk": 97,
+     "start": 37562,
+     "end": 38205,
+     "score": 0.0299
+    },
+    {
+     "chunk": 72,
+     "start": 24364,
+     "end": 24592,
+     "score": 0.0286
+    },
+    {
+     "chunk": 74,
+     "start": 24643,
+     "end": 25572,
+     "score": 0.0284
+    },
+    {
+     "chunk": 86,
+     "start": 31562,
+     "end": 31921,
+     "score": 0.0283
+    },
+    {
+     "chunk": 75,
+     "start": 25573,
+     "end": 26595,
+     "score": 0.0281
+    }
+   ],
+   "support": {
+    "dense_top": 0.5015,
+    "bm25_top": 23.444
+   },
+   "gated": false,
+   "retrieval_hit": false,
+   "outcome": "false_refusal"
+  },
+  {
+   "contract_id": "c003",
+   "kind": "unanswerable",
+   "category": "Uncapped Liability",
+   "question": "Are there situations where there's no ceiling on what we might have to pay?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0010171,
+   "sources": [
+    {
+     "chunk": 97,
+     "start": 37562,
+     "end": 38205,
+     "score": 0.0315
+    },
+    {
+     "chunk": 89,
+     "start": 33166,
+     "end": 33898,
+     "score": 0.0313
+    },
+    {
+     "chunk": 96,
+     "start": 37297,
+     "end": 37521,
+     "score": 0.0311
+    },
+    {
+     "chunk": 95,
+     "start": 36995,
+     "end": 37295,
+     "score": 0.0295
+    },
+    {
+     "chunk": 87,
+     "start": 31923,
+     "end": 32930,
+     "score": 0.0294
+    },
+    {
+     "chunk": 99,
+     "start": 38766,
+     "end": 39123,
+     "score": 0.0281
+    }
+   ],
+   "support": {
+    "dense_top": 0.6533,
+    "bm25_top": 17.706
+   },
+   "gated": false,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "c004",
+   "kind": "answerable",
+   "category": "Governing Law",
+   "question": "If there's a dispute, which state's or country's rules apply?",
+   "status": "answered",
+   "answer": "Pennsylvania law governs the construction and interpretation of the Agreement, except where another jurisdiction's laws necessarily control.",
+   "citations": [
+    {
+     "paragraph": 21,
+     "start": 10480,
+     "end": 10770,
+     "quote": "the construction and interpretation of      the terms and provisions of this Agreement shall be interpreted and      construed under the laws of the Commonwealth of Pennsylvania, except in      such cases and to such extent as the laws of another jurisdiction shall      necessarily control"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0008466,
+   "sources": [
+    {
+     "chunk": 21,
+     "start": 10296,
+     "end": 10771,
+     "score": 0.0325
+    },
+    {
+     "chunk": 11,
+     "start": 4177,
+     "end": 4394,
+     "score": 0.0308
+    },
+    {
+     "chunk": 17,
+     "start": 8333,
+     "end": 8690,
+     "score": 0.0306
+    },
+    {
+     "chunk": 6,
+     "start": 2269,
+     "end": 2625,
+     "score": 0.0305
+    },
+    {
+     "chunk": 8,
+     "start": 3324,
+     "end": 3876,
+     "score": 0.0302
+    },
+    {
+     "chunk": 16,
+     "start": 7230,
+     "end": 8332,
+     "score": 0.0301
+    }
+   ],
+   "support": {
+    "dense_top": 0.3956,
+    "bm25_top": 19.394
+   },
+   "gated": false,
+   "retrieval_hit": true,
+   "outcome": "correct"
+  },
+  {
+   "contract_id": "c004",
+   "kind": "unanswerable",
+   "category": "Exclusivity",
+   "question": "Can they sell the same thing through other companies, or is it just us?",
+   "status": "answered",
+   "answer": "The excerpts do not expressly restrict or permit selling the same Products through other companies. Paragraph 17 says nothing in the Agreement limits either Party's right to carry on a separate business for its sole benefit, provided the Parties cooperate under the Agreement's terms and spirit in the joint venture operation.",
+   "citations": [
+    {
+     "paragraph": 17,
+     "start": 8337,
+     "end": 8502,
+     "quote": "nothing in this Agreement is to be construed as a limitation      of the powers or rights of either Party to carry on his separate business      for his sole benefit"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0012509,
+   "sources": [
+    {
+     "chunk": 28,
+     "start": 11487,
+     "end": 12299,
+     "score": 0.0325
+    },
+    {
+     "chunk": 3,
+     "start": 1447,
+     "end": 1961,
+     "score": 0.0323
+    },
+    {
+     "chunk": 29,
+     "start": 12301,
+     "end": 12995,
+     "score": 0.0313
+    },
+    {
+     "chunk": 17,
+     "start": 8333,
+     "end": 8690,
+     "score": 0.031
+    },
+    {
+     "chunk": 2,
+     "start": 845,
+     "end": 1435,
+     "score": 0.031
+    },
+    {
+     "chunk": 19,
+     "start": 9626,
+     "end": 9973,
+     "score": 0.031
+    }
+   ],
+   "support": {
+    "dense_top": 0.5469,
+    "bm25_top": 27.141
+   },
+   "gated": false,
+   "outcome": "unsupported_answer"
+  },
+  {
+   "contract_id": "c005",
+   "kind": "unanswerable",
+   "category": "Audit Rights",
+   "question": "Are we allowed to check their numbers to make sure we're paid correctly?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0006089000000000001,
+   "sources": [
+    {
+     "chunk": 10,
+     "start": 2994,
+     "end": 3157,
+     "score": 0.0323
+    },
+    {
+     "chunk": 3,
+     "start": 920,
+     "end": 1016,
+     "score": 0.032
+    },
+    {
+     "chunk": 1,
+     "start": 527,
+     "end": 694,
+     "score": 0.0308
+    },
+    {
+     "chunk": 4,
+     "start": 1018,
+     "end": 1142,
+     "score": 0.0308
+    },
+    {
+     "chunk": 0,
+     "start": 0,
+     "end": 525,
+     "score": 0.0303
+    },
+    {
+     "chunk": 9,
+     "start": 2756,
+     "end": 2992,
+     "score": 0.0299
+    }
+   ],
+   "support": {
+    "dense_top": 0.2688,
+    "bm25_top": 4.692
+   },
+   "gated": false,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "c006",
+   "kind": "answerable",
+   "category": "Anti-Assignment",
+   "question": "Are we allowed to pass this deal on to another business on our own?",
+   "status": "answered",
+   "answer": "The contract allows ownership of the contract to be transferred, but only in accordance with the Society's bylaws, which are not among the excerpts provided. Society membership rights and privileges cannot be transferred or assigned.",
+   "citations": [
+    {
+     "paragraph": 16,
+     "start": 3941,
+     "end": 4090,
+     "quote": "You may transfer ownership of this contract in accordance with our bylaws. Society membership rights and privileges cannot be transferred or assigned"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0007803,
+   "sources": [
+    {
+     "chunk": 16,
+     "start": 3868,
+     "end": 4117,
+     "score": 0.0328
+    },
+    {
+     "chunk": 11,
+     "start": 3104,
+     "end": 3223,
+     "score": 0.0313
+    },
+    {
+     "chunk": 9,
+     "start": 2823,
+     "end": 2968,
+     "score": 0.0301
+    },
+    {
+     "chunk": 12,
+     "start": 3225,
+     "end": 3309,
+     "score": 0.0301
+    },
+    {
+     "chunk": 13,
+     "start": 3311,
+     "end": 3400,
+     "score": 0.0298
+    },
+    {
+     "chunk": 15,
+     "start": 3508,
+     "end": 3866,
+     "score": 0.0298
+    }
+   ],
+   "support": {
+    "dense_top": 0.4496,
+    "bm25_top": 13.717
+   },
+   "gated": false,
+   "retrieval_hit": true,
+   "outcome": "correct"
+  },
+  {
+   "contract_id": "c006",
+   "kind": "unanswerable",
+   "category": "Non-Compete",
+   "question": "Does this stop anyone from going into a similar line of business?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0007723000000000001,
+   "sources": [
+    {
+     "chunk": 15,
+     "start": 3508,
+     "end": 3866,
+     "score": 0.0323
+    },
+    {
+     "chunk": 2,
+     "start": 952,
+     "end": 1034,
+     "score": 0.0307
+    },
+    {
+     "chunk": 3,
+     "start": 1036,
+     "end": 1761,
+     "score": 0.0305
+    },
+    {
+     "chunk": 9,
+     "start": 2823,
+     "end": 2968,
+     "score": 0.0297
+    },
+    {
+     "chunk": 0,
+     "start": 0,
+     "end": 826,
+     "score": 0.0296
+    },
+    {
+     "chunk": 5,
+     "start": 2058,
+     "end": 2312,
+     "score": 0.0292
+    }
+   ],
+   "support": {
+    "dense_top": 0.4474,
+    "bm25_top": 6.036
+   },
+   "gated": false,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "c007",
+   "kind": "answerable",
+   "category": "Anti-Assignment",
+   "question": "Could the other side hand this deal over to a different company without asking us?",
+   "status": "answered",
+   "answer": "Probably yes, at least in part. Paragraph 17 says the Agreement binds and benefits the Company's successors and assigns, including any corporation that merges with or succeeds to the Company's assets or business. The excerpts do not expressly state that the Company may assign without notice or consent, so that point is not confirmed.",
+   "citations": [
+    {
+     "paragraph": 39,
+     "start": 20576,
+     "end": 20701,
+     "quote": "including any corporation with which, or into which, the Company may be merged or which may succeed to its assets or business"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0009689,
+   "sources": [
+    {
+     "chunk": 37,
+     "start": 19709,
+     "end": 20141,
+     "score": 0.0325
+    },
+    {
+     "chunk": 39,
+     "start": 20423,
+     "end": 20814,
+     "score": 0.0325
+    },
+    {
+     "chunk": 42,
+     "start": 21360,
+     "end": 21703,
+     "score": 0.0308
+    },
+    {
+     "chunk": 21,
+     "start": 11712,
+     "end": 12912,
+     "score": 0.0299
+    },
+    {
+     "chunk": 14,
+     "start": 7232,
+     "end": 7666,
+     "score": 0.0299
+    },
+    {
+     "chunk": 25,
+     "start": 14607,
+     "end": 15699,
+     "score": 0.0296
+    }
+   ],
+   "support": {
+    "dense_top": 0.4971,
+    "bm25_top": 31.329
+   },
+   "gated": false,
+   "retrieval_hit": true,
+   "outcome": "correct"
+  },
+  {
+   "contract_id": "c007",
+   "kind": "unanswerable",
+   "category": "Audit Rights",
+   "question": "Are we allowed to check their numbers to make sure we're paid correctly?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0008113,
+   "sources": [
+    {
+     "chunk": 6,
+     "start": 2773,
+     "end": 3029,
+     "score": 0.0325
+    },
+    {
+     "chunk": 7,
+     "start": 3035,
+     "end": 3318,
+     "score": 0.0311
+    },
+    {
+     "chunk": 28,
+     "start": 16523,
+     "end": 17257,
+     "score": 0.0303
+    },
+    {
+     "chunk": 9,
+     "start": 3567,
+     "end": 4721,
+     "score": 0.0302
+    },
+    {
+     "chunk": 14,
+     "start": 7232,
+     "end": 7666,
+     "score": 0.0285
+    },
+    {
+     "chunk": 12,
+     "start": 5398,
+     "end": 6141,
+     "score": 0.028
+    }
+   ],
+   "support": {
+    "dense_top": 0.3615,
+    "bm25_top": 21.257
+   },
+   "gated": false,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "c008",
+   "kind": "answerable",
+   "category": "Anti-Assignment",
+   "question": "Could the other side hand this deal over to a different company without asking us?",
+   "status": "answered",
+   "answer": "No. Section 10 bars either party from assigning, transferring, or subcontracting the Agreement or its obligations without the other party's express, prior written consent, which may not be unreasonably withheld.",
+   "citations": [
+    {
+     "paragraph": 26,
+     "start": 17114,
+     "end": 17315,
+     "quote": "Neither party shall assign, transfer, or subcontract this Agreement or any of its obligations hereunder without the other party's express, prior written consent, which will not be unreasonably withheld"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0009876000000000002,
+   "sources": [
+    {
+     "chunk": 26,
+     "start": 16962,
+     "end": 18084,
+     "score": 0.0325
+    },
+    {
+     "chunk": 27,
+     "start": 18085,
+     "end": 18602,
+     "score": 0.0313
+    },
+    {
+     "chunk": 19,
+     "start": 12689,
+     "end": 13438,
+     "score": 0.0313
+    },
+    {
+     "chunk": 30,
+     "start": 19638,
+     "end": 20709,
+     "score": 0.0308
+    },
+    {
+     "chunk": 25,
+     "start": 15813,
+     "end": 16961,
+     "score": 0.0301
+    },
+    {
+     "chunk": 29,
+     "start": 18622,
+     "end": 19637,
+     "score": 0.03
+    }
+   ],
+   "support": {
+    "dense_top": 0.5189,
+    "bm25_top": 38.007
+   },
+   "gated": false,
+   "retrieval_hit": true,
+   "outcome": "correct"
+  },
+  {
+   "contract_id": "c008",
+   "kind": "unanswerable",
+   "category": "Renewal Term",
+   "question": "Does this keep going on its own when it runs out, or do we need to sign again?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0010122,
+   "sources": [
+    {
+     "chunk": 21,
+     "start": 13458,
+     "end": 14383,
+     "score": 0.032
+    },
+    {
+     "chunk": 26,
+     "start": 16962,
+     "end": 18084,
+     "score": 0.0315
+    },
+    {
+     "chunk": 19,
+     "start": 12689,
+     "end": 13438,
+     "score": 0.0308
+    },
+    {
+     "chunk": 29,
+     "start": 18622,
+     "end": 19637,
+     "score": 0.0305
+    },
+    {
+     "chunk": 1,
+     "start": 104,
+     "end": 1290,
+     "score": 0.0303
+    },
+    {
+     "chunk": 31,
+     "start": 20710,
+     "end": 21129,
+     "score": 0.0299
+    }
+   ],
+   "support": {
+    "dense_top": 0.4074,
+    "bm25_top": 26.888
+   },
+   "gated": false,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "c009",
+   "kind": "answerable",
+   "category": "Anti-Assignment",
+   "question": "Are we allowed to pass this deal on to another business on our own?",
+   "status": "answered",
+   "answer": "Not on your own. Shipper may not assign the Agreement or its rights except in accord with Article III, Section 11 of the General Terms and Conditions of Transporter's FERC Gas Tariff, which is not among the excerpts provided, so the required procedure cannot be confirmed. The excerpts do allow an assignment of rights to an affiliate (without relieving the assigning party of its obligations), a collateral assignment under a security instrument, and succession by a party that acquires the other's properties substantially as an entirety.",
+   "citations": [
+    {
+     "paragraph": 16,
+     "start": 11785,
+     "end": 11982,
+     "quote": "Otherwise, Shipper shall not assign this Agreement or any of its rights hereunder, except in accord with Article III, Section 11 of the General Terms and Conditions of Transporter's FERC Gas Tariff"
+    },
+    {
+     "paragraph": 16,
+     "start": 11621,
+     "end": 11783,
+     "quote": "Either Party may, without relieving itself of its obligation under this Agreement, assignment any of its rights hereunder to a company with which it is affiliated"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0014565000000000001,
+   "sources": [
+    {
+     "chunk": 16,
+     "start": 11337,
+     "end": 12479,
+     "score": 0.0328
+    },
+    {
+     "chunk": 17,
+     "start": 12482,
+     "end": 13406,
+     "score": 0.0323
+    },
+    {
+     "chunk": 10,
+     "start": 9318,
+     "end": 10501,
+     "score": 0.031
+    },
+    {
+     "chunk": 7,
+     "start": 6629,
+     "end": 7802,
+     "score": 0.0302
+    },
+    {
+     "chunk": 6,
+     "start": 5462,
+     "end": 6621,
+     "score": 0.0301
+    },
+    {
+     "chunk": 15,
+     "start": 11160,
+     "end": 11329,
+     "score": 0.0296
+    }
+   ],
+   "support": {
+    "dense_top": 0.5182,
+    "bm25_top": 28.921
+   },
+   "gated": false,
+   "retrieval_hit": true,
+   "outcome": "correct"
+  },
+  {
+   "contract_id": "c009",
+   "kind": "unanswerable",
+   "category": "Renewal Term",
+   "question": "When the deal ends, does it roll over by itself?",
+   "status": "answered",
+   "answer": "No. The excerpts contain no automatic renewal or rollover provision. The agreement stays in force until October 31, 2012, unless modified under Exhibit B, and ends earlier if the governing regulator authorizes abandonment of the service.",
+   "citations": [
+    {
+     "paragraph": 10,
+     "start": 9405,
+     "end": 9495,
+     "quote": "shall remain in force and effect, unless modified as per Exhibit B, until October 31, 2012"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0012224,
+   "sources": [
+    {
+     "chunk": 10,
+     "start": 9318,
+     "end": 10501,
+     "score": 0.0328
+    },
+    {
+     "chunk": 29,
+     "start": 15734,
+     "end": 16901,
+     "score": 0.0315
+    },
+    {
+     "chunk": 27,
+     "start": 14441,
+     "end": 15604,
+     "score": 0.0311
+    },
+    {
+     "chunk": 17,
+     "start": 12482,
+     "end": 13406,
+     "score": 0.031
+    },
+    {
+     "chunk": 5,
+     "start": 4271,
+     "end": 5461,
+     "score": 0.0308
+    },
+    {
+     "chunk": 28,
+     "start": 15606,
+     "end": 15722,
+     "score": 0.0299
+    }
+   ],
+   "support": {
+    "dense_top": 0.3909,
+    "bm25_top": 14.143
+   },
+   "gated": false,
+   "outcome": "unsupported_answer"
+  },
+  {
+   "contract_id": "c010",
+   "kind": "answerable",
+   "category": "Cap On Liability",
+   "question": "What's the most money we could owe them if something goes wrong?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0010127,
+   "sources": [
+    {
+     "chunk": 14,
+     "start": 11590,
+     "end": 12774,
+     "score": 0.0323
+    },
+    {
+     "chunk": 13,
+     "start": 10405,
+     "end": 11589,
+     "score": 0.0323
+    },
+    {
+     "chunk": 21,
+     "start": 17853,
+     "end": 18961,
+     "score": 0.032
+    },
+    {
+     "chunk": 18,
+     "start": 14893,
+     "end": 16063,
+     "score": 0.031
+    },
+    {
+     "chunk": 22,
+     "start": 18962,
+     "end": 19873,
+     "score": 0.0299
+    },
+    {
+     "chunk": 2,
+     "start": 1231,
+     "end": 2306,
+     "score": 0.0297
+    }
+   ],
+   "support": {
+    "dense_top": 0.4059,
+    "bm25_top": 15.36
+   },
+   "gated": false,
+   "retrieval_hit": true,
+   "outcome": "false_refusal"
+  },
+  {
+   "contract_id": "c010",
+   "kind": "unanswerable",
+   "category": "Audit Rights",
+   "question": "Are we allowed to check their numbers to make sure we're paid correctly?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0009189000000000001,
+   "sources": [
+    {
+     "chunk": 21,
+     "start": 17853,
+     "end": 18961,
+     "score": 0.0312
+    },
+    {
+     "chunk": 15,
+     "start": 12775,
+     "end": 13148,
+     "score": 0.0309
+    },
+    {
+     "chunk": 16,
+     "start": 13158,
+     "end": 13806,
+     "score": 0.0306
+    },
+    {
+     "chunk": 14,
+     "start": 11590,
+     "end": 12774,
+     "score": 0.0303
+    },
+    {
+     "chunk": 2,
+     "start": 1231,
+     "end": 2306,
+     "score": 0.0302
+    },
+    {
+     "chunk": 7,
+     "start": 6049,
+     "end": 7244,
+     "score": 0.0302
+    }
+   ],
+   "support": {
+    "dense_top": 0.325,
+    "bm25_top": 12.161
+   },
+   "gated": false,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "c011",
+   "kind": "answerable",
+   "category": "Change Of Control",
+   "question": "What happens to this deal if one of the companies gets bought?",
+   "status": "answered",
+   "answer": "If mPhase undergoes a significant change in management or ownership, the Agreement terminates. The excerpts do not address a change in ownership of Lucent, so they do not say what happens if Lucent is acquired.",
+   "citations": [
+    {
+     "paragraph": 8,
+     "start": 2551,
+     "end": 2668,
+     "quote": "This Agreement shall terminate in the event of a significant change in          the management or ownership of mPhase"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0007916800000000001,
+   "sources": [
+    {
+     "chunk": 14,
+     "start": 4204,
+     "end": 4741,
+     "score": 0.0325
+    },
+    {
+     "chunk": 8,
+     "start": 2542,
+     "end": 2746,
+     "score": 0.0323
+    },
+    {
+     "chunk": 15,
+     "start": 4743,
+     "end": 5028,
+     "score": 0.0311
+    },
+    {
+     "chunk": 16,
+     "start": 5030,
+     "end": 5227,
+     "score": 0.0308
+    },
+    {
+     "chunk": 10,
+     "start": 3020,
+     "end": 3249,
+     "score": 0.0299
+    },
+    {
+     "chunk": 19,
+     "start": 5476,
+     "end": 5869,
+     "score": 0.0296
+    }
+   ],
+   "support": {
+    "dense_top": 0.5301,
+    "bm25_top": 26.315
+   },
+   "gated": false,
+   "retrieval_hit": true,
+   "outcome": "correct"
+  },
+  {
+   "contract_id": "c011",
+   "kind": "unanswerable",
+   "category": "Non-Compete",
+   "question": "Are we blocked from working with or becoming their rivals?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0007589000000000001,
+   "sources": [
+    {
+     "chunk": 16,
+     "start": 5030,
+     "end": 5227,
+     "score": 0.0317
+    },
+    {
+     "chunk": 13,
+     "start": 3858,
+     "end": 4202,
+     "score": 0.0313
+    },
+    {
+     "chunk": 18,
+     "start": 5340,
+     "end": 5474,
+     "score": 0.0308
+    },
+    {
+     "chunk": 12,
+     "start": 3545,
+     "end": 3856,
+     "score": 0.0307
+    },
+    {
+     "chunk": 26,
+     "start": 6828,
+     "end": 6997,
+     "score": 0.0291
+    },
+    {
+     "chunk": 14,
+     "start": 4204,
+     "end": 4741,
+     "score": 0.0291
+    }
+   ],
+   "support": {
+    "dense_top": 0.3133,
+    "bm25_top": 9.151
+   },
+   "gated": false,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "c012",
+   "kind": "answerable",
+   "category": "Cap On Liability",
+   "question": "What's the most money we could owe them if something goes wrong?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0008003999999999999,
+   "sources": [
+    {
+     "chunk": 5,
+     "start": 1641,
+     "end": 1914,
+     "score": 0.032
+    },
+    {
+     "chunk": 26,
+     "start": 7834,
+     "end": 8519,
+     "score": 0.0307
+    },
+    {
+     "chunk": 9,
+     "start": 2411,
+     "end": 2866,
+     "score": 0.0303
+    },
+    {
+     "chunk": 4,
+     "start": 916,
+     "end": 1639,
+     "score": 0.0293
+    },
+    {
+     "chunk": 28,
+     "start": 8747,
+     "end": 8957,
+     "score": 0.028
+    },
+    {
+     "chunk": 25,
+     "start": 7678,
+     "end": 7830,
+     "score": 0.0278
+    }
+   ],
+   "support": {
+    "dense_top": 0.4951,
+    "bm25_top": 10.856
+   },
+   "gated": false,
+   "retrieval_hit": true,
+   "outcome": "false_refusal"
+  },
+  {
+   "contract_id": "c012",
+   "kind": "unanswerable",
+   "category": "Non-Compete",
+   "question": "Are we blocked from working with or becoming their rivals?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0008807,
+   "sources": [
+    {
+     "chunk": 1,
+     "start": 375,
+     "end": 558,
+     "score": 0.032
+    },
+    {
+     "chunk": 29,
+     "start": 8959,
+     "end": 9304,
+     "score": 0.0318
+    },
+    {
+     "chunk": 31,
+     "start": 9482,
+     "end": 9901,
+     "score": 0.0308
+    },
+    {
+     "chunk": 25,
+     "start": 7678,
+     "end": 7830,
+     "score": 0.0303
+    },
+    {
+     "chunk": 19,
+     "start": 5353,
+     "end": 6072,
+     "score": 0.0301
+    },
+    {
+     "chunk": 21,
+     "start": 6464,
+     "end": 6928,
+     "score": 0.03
+    }
+   ],
+   "support": {
+    "dense_top": 0.4089,
+    "bm25_top": 9.954
+   },
+   "gated": false,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "c013",
+   "kind": "answerable",
+   "category": "Change Of Control",
+   "question": "What happens to this deal if one of the companies gets bought?",
+   "status": "answered",
+   "answer": "The excerpts address only the Developer being sold. Developer's rights end immediately on a sale or transfer of all or substantially all of its assets, or of a majority or controlling interest in its voting or ownership capital, unless DSS approved the assignment in writing beforehand. The excerpts do not say what happens if DSS is acquired.",
+   "citations": [
+    {
+     "paragraph": 13,
+     "start": 11866,
+     "end": 12217,
+     "quote": "The rights of Developer under this Agreement shall immediately cease and be terminated upon the sale or transfer of no less than a majority of, or a controlling interest in or over, the voting capital or ownership capital of Developer unless an assignment of such rights pursuant to such sale or transfer has been previously approved in writing by DSS"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.00111618,
+   "sources": [
+    {
+     "chunk": 2,
+     "start": 2005,
+     "end": 3203,
+     "score": 0.0325
+    },
+    {
+     "chunk": 13,
+     "start": 11336,
+     "end": 12529,
+     "score": 0.032
+    },
+    {
+     "chunk": 3,
+     "start": 3204,
+     "end": 3948,
+     "score": 0.0309
+    },
+    {
+     "chunk": 17,
+     "start": 14324,
+     "end": 15377,
+     "score": 0.0308
+    },
+    {
+     "chunk": 14,
+     "start": 12530,
+     "end": 13653,
+     "score": 0.0308
+    },
+    {
+     "chunk": 24,
+     "start": 17378,
+     "end": 17774,
+     "score": 0.0301
+    }
+   ],
+   "support": {
+    "dense_top": 0.4982,
+    "bm25_top": 35.762
+   },
+   "gated": false,
+   "retrieval_hit": true,
+   "outcome": "correct"
+  },
+  {
+   "contract_id": "c013",
+   "kind": "unanswerable",
+   "category": "Non-Compete",
+   "question": "Does this stop anyone from going into a similar line of business?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.00103,
+   "sources": [
+    {
+     "chunk": 2,
+     "start": 2005,
+     "end": 3203,
+     "score": 0.0325
+    },
+    {
+     "chunk": 3,
+     "start": 3204,
+     "end": 3948,
+     "score": 0.0318
+    },
+    {
+     "chunk": 9,
+     "start": 8044,
+     "end": 8986,
+     "score": 0.0311
+    },
+    {
+     "chunk": 5,
+     "start": 4004,
+     "end": 5001,
+     "score": 0.0299
+    },
+    {
+     "chunk": 14,
+     "start": 12530,
+     "end": 13653,
+     "score": 0.0294
+    },
+    {
+     "chunk": 0,
+     "start": 0,
+     "end": 897,
+     "score": 0.0292
+    }
+   ],
+   "support": {
+    "dense_top": 0.4824,
+    "bm25_top": 24.229
+   },
+   "gated": false,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "c014",
+   "kind": "answerable",
+   "category": "Governing Law",
+   "question": "If there's a dispute, which state's or country's rules apply?",
+   "status": "answered",
+   "answer": "Connecticut, U.S.A. law governs, without regard to conflict of law principles (clause 12.7).",
+   "citations": [
+    {
+     "paragraph": 18,
+     "start": 15305,
+     "end": 15430,
+     "quote": "This Agreement shall be governed by the laws of the State of Connecticut, U.S.A. without regard to conflict of law principles"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0009265,
+   "sources": [
+    {
+     "chunk": 18,
+     "start": 14867,
+     "end": 15489,
+     "score": 0.0328
+    },
+    {
+     "chunk": 9,
+     "start": 6991,
+     "end": 7920,
+     "score": 0.0318
+    },
+    {
+     "chunk": 10,
+     "start": 7921,
+     "end": 8497,
+     "score": 0.0313
+    },
+    {
+     "chunk": 17,
+     "start": 13719,
+     "end": 14866,
+     "score": 0.0308
+    },
+    {
+     "chunk": 5,
+     "start": 3496,
+     "end": 4690,
+     "score": 0.0303
+    },
+    {
+     "chunk": 2,
+     "start": 1293,
+     "end": 2375,
+     "score": 0.0296
+    }
+   ],
+   "support": {
+    "dense_top": 0.3886,
+    "bm25_top": 38.204
+   },
+   "gated": false,
+   "retrieval_hit": true,
+   "outcome": "correct"
+  },
+  {
+   "contract_id": "c014",
+   "kind": "unanswerable",
+   "category": "Audit Rights",
+   "question": "Are we allowed to check their numbers to make sure we're paid correctly?",
+   "status": "answered",
+   "answer": "Yes, in part. The contract lets Client designate representatives who, on reasonable notice, may review documents, information, and data related to the projects covered by the Addenda. CRO must also provide a detailed account of all time and tasks against the project-specific addenda. The excerpts do not expressly mention invoice audits, so the scope of the review right for billing purposes is not confirmed.",
+   "citations": [
+    {
+     "paragraph": 15,
+     "start": 12251,
+     "end": 12502,
+     "quote": "Client may designate representatives who shall, upon reasonable notice to CRO, have access to and shall be permitted to review all documents, information, data and/or materials specifically related to the conduct of the projects covered by the Addenda"
+    },
+    {
+     "paragraph": 4,
+     "start": 2946,
+     "end": 3122,
+     "quote": "CRO will provide a detailed account of all time and tasks, as against project specific task and time addenda, and will be payable within 30 days of receipt of invoice by Client"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0011702000000000001,
+   "sources": [
+    {
+     "chunk": 4,
+     "start": 2579,
+     "end": 3495,
+     "score": 0.0328
+    },
+    {
+     "chunk": 17,
+     "start": 13719,
+     "end": 14866,
+     "score": 0.0318
+    },
+    {
+     "chunk": 15,
+     "start": 12251,
+     "end": 12636,
+     "score": 0.0306
+    },
+    {
+     "chunk": 8,
+     "start": 6055,
+     "end": 6990,
+     "score": 0.0306
+    },
+    {
+     "chunk": 6,
+     "start": 4691,
+     "end": 5761,
+     "score": 0.0305
+    },
+    {
+     "chunk": 9,
+     "start": 6991,
+     "end": 7920,
+     "score": 0.0303
+    }
+   ],
+   "support": {
+    "dense_top": 0.3941,
+    "bm25_top": 14.602
+   },
+   "gated": false,
+   "outcome": "unsupported_answer"
+  },
+  {
+   "contract_id": "c015",
+   "kind": "unanswerable",
+   "category": "Uncapped Liability",
+   "question": "What kinds of harm could cost us an unlimited amount?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0007426,
+   "sources": [
+    {
+     "chunk": 2,
+     "start": 1202,
+     "end": 2371,
+     "score": 0.0328
+    },
+    {
+     "chunk": 0,
+     "start": 0,
+     "end": 712,
+     "score": 0.032
+    },
+    {
+     "chunk": 3,
+     "start": 2372,
+     "end": 2982,
+     "score": 0.032
+    },
+    {
+     "chunk": 1,
+     "start": 716,
+     "end": 1198,
+     "score": 0.0312
+    },
+    {
+     "chunk": 4,
+     "start": 2984,
+     "end": 3272,
+     "score": 0.0154
+    },
+    {
+     "chunk": 5,
+     "start": 3274,
+     "end": 3314,
+     "score": 0.0152
+    }
+   ],
+   "support": {
+    "dense_top": 0.2325,
+    "bm25_top": 4.719
+   },
+   "gated": false,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "c016",
+   "kind": "answerable",
+   "category": "Cap On Liability",
+   "question": "Is there a ceiling on how much either side can be made to pay?",
+   "status": "answered",
+   "answer": "Yes. Section 9.1(B) caps each Party's cumulative liability under the Agreement at the amounts paid, payable, received, or receivable for the relevant Products during the twelve months before the initial event giving rise to the damages. The cap does not apply to liability for breaches of the China JV Operating Agreement's Section 12.17 confidentiality obligations, breaches of license grants in the Agreement, or amounts payable to third parties under the Article 8 indemnities. Section 9.1(A) separately excludes lost profits and indirect, incidental, special, or consequential damages, subject to",
+   "citations": [
+    {
+     "paragraph": 47,
+     "start": 19896,
+     "end": 20252,
+     "quote": "(B) IN NO EVENT SHALL A PARTY'S CUMULATIVE LIABILITY ARISING OUT OF THIS AGREEMENT EXCEED THE AMOUNTS ACTUALLY PAID, PAYABLE, RECEIVED OR RECEIVABLE BY SUCH PARTY FOR THE PRODUCTS CONCERNED THEREWITH HEREUNDER PURSUANT TO THIS AGREEMENT DURING THE TWELVE (12) MONTHS PRIOR TO THE OCCURRENCE OF THE INITIAL EVENT FOR WHICH A PARTY RECOVERS DAMAGES HEREUNDER"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0013352000000000001,
+   "sources": [
+    {
+     "chunk": 47,
+     "start": 19151,
+     "end": 20347,
+     "score": 0.0328
+    },
+    {
+     "chunk": 28,
+     "start": 9810,
+     "end": 10470,
+     "score": 0.0323
+    },
+    {
+     "chunk": 49,
+     "start": 20549,
+     "end": 21522,
+     "score": 0.031
+    },
+    {
+     "chunk": 43,
+     "start": 15942,
+     "end": 17064,
+     "score": 0.031
+    },
+    {
+     "chunk": 44,
+     "start": 17066,
+     "end": 18201,
+     "score": 0.0306
+    },
+    {
+     "chunk": 39,
+     "start": 14889,
+     "end": 15207,
+     "score": 0.0292
+    }
+   ],
+   "support": {
+    "dense_top": 0.492,
+    "bm25_top": 39.063
+   },
+   "gated": false,
+   "retrieval_hit": true,
+   "outcome": "correct"
+  },
+  {
+   "contract_id": "c016",
+   "kind": "unanswerable",
+   "category": "Termination For Convenience",
+   "question": "Can we walk away from this deal early even if nobody did anything wrong?",
+   "status": "answered",
+   "answer": "Not on the excerpts provided. The only termination right in P41 requires the other Party to have materially breached and failed to cure within 30 days of written notice. The only no-fault exit is in P25, which lets each Supplier (not the Company) end supply of a particular Product by giving end-of-life notice, subject to the conditions in that section. No general right to terminate for convenience appears in these paragraphs.",
+   "citations": [
+    {
+     "paragraph": 41,
+     "start": 15501,
+     "end": 15761,
+     "quote": "A Party shall have the right to terminate its obligations under this Agreement if the other Party materially breaches this Agreement and fails to cure such breach within thirty (30) days after its receipt of written notice of the breach specifying such default"
+    },
+    {
+     "paragraph": 25,
+     "start": 7619,
+     "end": 7797,
+     "quote": "Each of the Suppliers may terminate its obligations to supply a particular Product under this Agreement by giving written notice of the end of life of such Product to the Company"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0011998999999999998,
+   "sources": [
+    {
+     "chunk": 41,
+     "start": 15473,
+     "end": 15762,
+     "score": 0.0328
+    },
+    {
+     "chunk": 25,
+     "start": 7601,
+     "end": 8753,
+     "score": 0.0318
+    },
+    {
+     "chunk": 27,
+     "start": 8867,
+     "end": 9809,
+     "score": 0.0318
+    },
+    {
+     "chunk": 49,
+     "start": 20549,
+     "end": 21522,
+     "score": 0.031
+    },
+    {
+     "chunk": 28,
+     "start": 9810,
+     "end": 10470,
+     "score": 0.0296
+    },
+    {
+     "chunk": 45,
+     "start": 18203,
+     "end": 19116,
+     "score": 0.0293
+    }
+   ],
+   "support": {
+    "dense_top": 0.6202,
+    "bm25_top": 26.765
+   },
+   "gated": false,
+   "outcome": "unsupported_answer"
+  },
+  {
+   "contract_id": "c017",
+   "kind": "answerable",
+   "category": "Renewal Term",
+   "question": "Does this keep going on its own when it runs out, or do we need to sign again?",
+   "status": "answered",
+   "answer": "It renews on its own. After the initial 30-year term, the agreement automatically renews year to year unless a Party terminates it with 60 days' written notice after the term ends. The excerpts do not require re-signing.",
+   "citations": [
+    {
+     "paragraph": 9,
+     "start": 4066,
+     "end": 4218,
+     "quote": "which shall automatically renew from year-to-year thereafter unless terminated by a Party upon sixty (60) days' written notice after the end of the term"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0012253,
+   "sources": [
+    {
+     "chunk": 9,
+     "start": 3924,
+     "end": 4652,
+     "score": 0.0328
+    },
+    {
+     "chunk": 31,
+     "start": 21003,
+     "end": 22030,
+     "score": 0.032
+    },
+    {
+     "chunk": 25,
+     "start": 16051,
+     "end": 17206,
+     "score": 0.0312
+    },
+    {
+     "chunk": 32,
+     "start": 22031,
+     "end": 23158,
+     "score": 0.0308
+    },
+    {
+     "chunk": 16,
+     "start": 9691,
+     "end": 10558,
+     "score": 0.0303
+    },
+    {
+     "chunk": 33,
+     "start": 23159,
+     "end": 24342,
+     "score": 0.0292
+    }
+   ],
+   "support": {
+    "dense_top": 0.5439,
+    "bm25_top": 33.133
+   },
+   "gated": false,
+   "retrieval_hit": true,
+   "outcome": "correct"
+  },
+  {
+   "contract_id": "c017",
+   "kind": "unanswerable",
+   "category": "Cap On Liability",
+   "question": "What's the most money we could owe them if something goes wrong?",
+   "status": "answered",
+   "answer": "The excerpts set no maximum amount. Exposure is open-ended for indemnified third-party claims (Section 33), and if COFS terminates early, COFS must reimburse 100% of STW's costs up to termination, which is also uncapped in the excerpts. The excerpts do not give a dollar figure for the worst case.",
+   "citations": [
+    {
+     "paragraph": 33,
+     "start": 23264,
+     "end": 23418,
+     "quote": "from and against any and all losses, liabilities, damages, costs, attorney's fees, expenses, causes of action, suits, claims, and judgments of any kind or"
+    },
+    {
+     "paragraph": 16,
+     "start": 10094,
+     "end": 10188,
+     "quote": "COFS shall reimburse STW for 100% of the costs paid by STW up to the point of such termination"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0013679,
+   "sources": [
+    {
+     "chunk": 33,
+     "start": 23159,
+     "end": 24342,
+     "score": 0.0328
+    },
+    {
+     "chunk": 31,
+     "start": 21003,
+     "end": 22030,
+     "score": 0.0323
+    },
+    {
+     "chunk": 17,
+     "start": 10559,
+     "end": 11234,
+     "score": 0.0308
+    },
+    {
+     "chunk": 22,
+     "start": 14198,
+     "end": 14836,
+     "score": 0.0306
+    },
+    {
+     "chunk": 21,
+     "start": 13089,
+     "end": 14195,
+     "score": 0.0299
+    },
+    {
+     "chunk": 16,
+     "start": 9691,
+     "end": 10558,
+     "score": 0.0297
+    }
+   ],
+   "support": {
+    "dense_top": 0.4391,
+    "bm25_top": 25.825
+   },
+   "gated": false,
+   "outcome": "unsupported_answer"
+  },
+  {
+   "contract_id": "c018",
+   "kind": "unanswerable",
+   "category": "Termination For Convenience",
+   "question": "If we just change our minds, how do we get out of this?",
+   "status": "answered",
+   "answer": "The agreement stays in effect until a party revokes it by a signed writing given to each other party. Revocation affects only the party that revokes.",
+   "citations": [
+    {
+     "paragraph": 2,
+     "start": 1364,
+     "end": 1557,
+     "quote": "This Agreement shall remain in full force and effect until revoked by any party hereto in a signed writing provided to each other party hereto, and then only with respect to such revoking party"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0007507000000000001,
+   "sources": [
+    {
+     "chunk": 2,
+     "start": 1145,
+     "end": 1693,
+     "score": 0.0325
+    },
+    {
+     "chunk": 1,
+     "start": 35,
+     "end": 1144,
+     "score": 0.0311
+    },
+    {
+     "chunk": 0,
+     "start": 0,
+     "end": 33,
+     "score": 0.0164
+    },
+    {
+     "chunk": 16,
+     "start": 3791,
+     "end": 3892,
+     "score": 0.0159
+    },
+    {
+     "chunk": 3,
+     "start": 1695,
+     "end": 1959,
+     "score": 0.0156
+    },
+    {
+     "chunk": 6,
+     "start": 2439,
+     "end": 2563,
+     "score": 0.0154
+    }
+   ],
+   "support": {
+    "dense_top": 0.3641,
+    "bm25_top": 6.821
+   },
+   "gated": false,
+   "outcome": "unsupported_answer"
+  },
+  {
+   "contract_id": "c019",
+   "kind": "answerable",
+   "category": "Governing Law",
+   "question": "Whose legal system do we fall under if this deal goes wrong?",
+   "status": "answered",
+   "answer": "New York law governs the Agreement, and disputes must be heard exclusively in New York state or federal courts sitting in the Borough of Manhattan.",
+   "citations": [
+    {
+     "paragraph": 24,
+     "start": 19880,
+     "end": 20054,
+     "quote": "This Agreement shall be governed by and construed in accordance with, the laws of the  State of New York applicable to contracts executed in and to be performed in that State"
+    },
+    {
+     "paragraph": 25,
+     "start": 20287,
+     "end": 20489,
+     "quote": "submit to the exclusive jurisdiction of any state or federal court sitting in the Borough of Manhattan of The City of New  York for the purpose of any action arising out of or relating to this Agreement"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0010589100000000001,
+   "sources": [
+    {
+     "chunk": 24,
+     "start": 19358,
+     "end": 20255,
+     "score": 0.0325
+    },
+    {
+     "chunk": 25,
+     "start": 20256,
+     "end": 21011,
+     "score": 0.0325
+    },
+    {
+     "chunk": 28,
+     "start": 22042,
+     "end": 23238,
+     "score": 0.0317
+    },
+    {
+     "chunk": 27,
+     "start": 21138,
+     "end": 22041,
+     "score": 0.0308
+    },
+    {
+     "chunk": 20,
+     "start": 15755,
+     "end": 16847,
+     "score": 0.0303
+    },
+    {
+     "chunk": 2,
+     "start": 2106,
+     "end": 3306,
+     "score": 0.0299
+    }
+   ],
+   "support": {
+    "dense_top": 0.6088,
+    "bm25_top": 34.778
+   },
+   "gated": false,
+   "retrieval_hit": true,
+   "outcome": "correct"
+  },
+  {
+   "contract_id": "c019",
+   "kind": "unanswerable",
+   "category": "Non-Compete",
+   "question": "Are we blocked from working with or becoming their rivals?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0010814000000000002,
+   "sources": [
+    {
+     "chunk": 20,
+     "start": 15755,
+     "end": 16847,
+     "score": 0.031
+    },
+    {
+     "chunk": 23,
+     "start": 18158,
+     "end": 19358,
+     "score": 0.0308
+    },
+    {
+     "chunk": 0,
+     "start": 0,
+     "end": 981,
+     "score": 0.0298
+    },
+    {
+     "chunk": 10,
+     "start": 8804,
+     "end": 9808,
+     "score": 0.0296
+    },
+    {
+     "chunk": 27,
+     "start": 21138,
+     "end": 22041,
+     "score": 0.0294
+    },
+    {
+     "chunk": 28,
+     "start": 22042,
+     "end": 23238,
+     "score": 0.0292
+    }
+   ],
+   "support": {
+    "dense_top": 0.4122,
+    "bm25_top": 12.977
+   },
+   "gated": false,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "c020",
+   "kind": "answerable",
+   "category": "Governing Law",
+   "question": "If there's a dispute, which state's or country's rules apply?",
+   "status": "answered",
+   "answer": "Pennsylvania law governs, without regard to its conflict-of-laws principles.",
+   "citations": [
+    {
+     "paragraph": 12,
+     "start": 8362,
+     "end": 8541,
+     "quote": "This Limited Power of Attorney shall be governed and construed in accordance with the laws of the Commonwealth of Pennsylvania without reference to principles of conflicts of laws"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0009131,
+   "sources": [
+    {
+     "chunk": 12,
+     "start": 8362,
+     "end": 9067,
+     "score": 0.0328
+    },
+    {
+     "chunk": 4,
+     "start": 3069,
+     "end": 4269,
+     "score": 0.0315
+    },
+    {
+     "chunk": 9,
+     "start": 6685,
+     "end": 7076,
+     "score": 0.0313
+    },
+    {
+     "chunk": 1,
+     "start": 27,
+     "end": 1227,
+     "score": 0.0304
+    },
+    {
+     "chunk": 8,
+     "start": 6015,
+     "end": 6683,
+     "score": 0.0299
+    },
+    {
+     "chunk": 3,
+     "start": 1911,
+     "end": 3067,
+     "score": 0.0289
+    }
+   ],
+   "support": {
+    "dense_top": 0.3776,
+    "bm25_top": 25.707
+   },
+   "gated": false,
+   "retrieval_hit": true,
+   "outcome": "correct"
+  },
+  {
+   "contract_id": "c020",
+   "kind": "unanswerable",
+   "category": "Exclusivity",
+   "question": "Can they sell the same thing through other companies, or is it just us?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0009292,
+   "sources": [
+    {
+     "chunk": 1,
+     "start": 27,
+     "end": 1227,
+     "score": 0.0317
+    },
+    {
+     "chunk": 7,
+     "start": 5195,
+     "end": 6013,
+     "score": 0.0313
+    },
+    {
+     "chunk": 9,
+     "start": 6685,
+     "end": 7076,
+     "score": 0.0313
+    },
+    {
+     "chunk": 2,
+     "start": 1227,
+     "end": 1909,
+     "score": 0.0308
+    },
+    {
+     "chunk": 6,
+     "start": 4595,
+     "end": 5193,
+     "score": 0.0308
+    },
+    {
+     "chunk": 13,
+     "start": 9069,
+     "end": 10061,
+     "score": 0.03
+    }
+   ],
+   "support": {
+    "dense_top": 0.3227,
+    "bm25_top": 14.045
+   },
+   "gated": false,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "c021",
+   "kind": "answerable",
+   "category": "Governing Law",
+   "question": "Whose legal system do we fall under if this deal goes wrong?",
+   "status": "answered",
+   "answer": "Delaware. The Agreement is governed by and construed under the internal laws of the State of Delaware. Disputes are subject to the jurisdiction of the Delaware Court of Chancery or other federal or state courts in Delaware.",
+   "citations": [
+    {
+     "paragraph": 18,
+     "start": 12103,
+     "end": 12282,
+     "quote": "This Agreement shall be governed by and construed in accordance with the internal laws of the State of Delaware applicable to agreements made and to be performed within that state"
+    },
+    {
+     "paragraph": 19,
+     "start": 12986,
+     "end": 13039,
+     "quote": "each Party irrevocably consents to service of process"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0008604100000000001,
+   "sources": [
+    {
+     "chunk": 18,
+     "start": 11510,
+     "end": 12283,
+     "score": 0.0325
+    },
+    {
+     "chunk": 19,
+     "start": 12284,
+     "end": 13230,
+     "score": 0.032
+    },
+    {
+     "chunk": 8,
+     "start": 4292,
+     "end": 4908,
+     "score": 0.0308
+    },
+    {
+     "chunk": 10,
+     "start": 4928,
+     "end": 6011,
+     "score": 0.0308
+    },
+    {
+     "chunk": 20,
+     "start": 13231,
+     "end": 14250,
+     "score": 0.0306
+    },
+    {
+     "chunk": 21,
+     "start": 14251,
+     "end": 15444,
+     "score": 0.0303
+    }
+   ],
+   "support": {
+    "dense_top": 0.5704,
+    "bm25_top": 20.788
+   },
+   "gated": false,
+   "retrieval_hit": true,
+   "outcome": "correct"
+  },
+  {
+   "contract_id": "c021",
+   "kind": "unanswerable",
+   "category": "Cap On Liability",
+   "question": "Is there a ceiling on how much either side can be made to pay?",
+   "status": "answered",
+   "answer": "Partly. The only ceiling in the excerpts caps the Company's reimbursement of the White Hat Parties' out-of-pocket expenses at $55,000. The excerpts contain no cap on any other payment obligation of either side.",
+   "citations": [
+    {
+     "paragraph": 20,
+     "start": 13508,
+     "end": 13575,
+     "quote": "provided, however, that such reimbursement shall not exceed $55,000"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0009255,
+   "sources": [
+    {
+     "chunk": 20,
+     "start": 13231,
+     "end": 14250,
+     "score": 0.0328
+    },
+    {
+     "chunk": 16,
+     "start": 10386,
+     "end": 11490,
+     "score": 0.0313
+    },
+    {
+     "chunk": 27,
+     "start": 16516,
+     "end": 16956,
+     "score": 0.0304
+    },
+    {
+     "chunk": 2,
+     "start": 902,
+     "end": 1075,
+     "score": 0.0299
+    },
+    {
+     "chunk": 15,
+     "start": 9614,
+     "end": 10385,
+     "score": 0.0298
+    },
+    {
+     "chunk": 11,
+     "start": 6012,
+     "end": 7212,
+     "score": 0.0296
+    }
+   ],
+   "support": {
+    "dense_top": 0.5695,
+    "bm25_top": 13.572
+   },
+   "gated": false,
+   "outcome": "unsupported_answer"
+  },
+  {
+   "contract_id": "c022",
+   "kind": "answerable",
+   "category": "Governing Law",
+   "question": "Whose legal system do we fall under if this deal goes wrong?",
+   "status": "answered",
+   "answer": "Florida. The agreement is governed by and interpreted under the laws of the State of Florida, without regard to conflict-of-laws principles. For disputes, the parties prefer arbitration and waive the right to a jury trial.",
+   "citations": [
+    {
+     "paragraph": 12,
+     "start": 6058,
+     "end": 6229,
+     "quote": "This Agreement shall be governed by and interpreted in accordance with the laws of the State of Florida, without regard to its conflict-of-laws or choice-of law principles"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0008213100000000001,
+   "sources": [
+    {
+     "chunk": 11,
+     "start": 5180,
+     "end": 5982,
+     "score": 0.0325
+    },
+    {
+     "chunk": 12,
+     "start": 5984,
+     "end": 7183,
+     "score": 0.0325
+    },
+    {
+     "chunk": 5,
+     "start": 1538,
+     "end": 1770,
+     "score": 0.031
+    },
+    {
+     "chunk": 9,
+     "start": 4273,
+     "end": 4842,
+     "score": 0.0304
+    },
+    {
+     "chunk": 7,
+     "start": 2294,
+     "end": 3416,
+     "score": 0.0303
+    },
+    {
+     "chunk": 8,
+     "start": 3417,
+     "end": 4271,
+     "score": 0.0294
+    }
+   ],
+   "support": {
+    "dense_top": 0.4944,
+    "bm25_top": 19.38
+   },
+   "gated": false,
+   "retrieval_hit": true,
+   "outcome": "correct"
+  },
+  {
+   "contract_id": "c022",
+   "kind": "unanswerable",
+   "category": "Change Of Control",
+   "question": "What happens to this deal if one of the companies gets bought?",
+   "status": "answered",
+   "answer": "The excerpts do not expressly address a buyout or change of control. The closest provisions are the assignment restriction, which bars either party from transferring the Agreement or its rights without the other party's prior written consent, and the binding-effect clause, which extends the Agreement to successors and assigns. Whether an acquisition counts as an assignment or transfer is not stated, so the outcome would depend on the deal structure and needs review by counsel.",
+   "citations": [
+    {
+     "paragraph": 12,
+     "start": 6395,
+     "end": 6565,
+     "quote": "This Agreement, or the rights granted under it, may not be assigned transferred or sublicense by either party without the express prior written consent of the other party"
+    },
+    {
+     "paragraph": 11,
+     "start": 5870,
+     "end": 5981,
+     "quote": "This Agreement shall bind the parties, their respective heirs, personal representatives, successors and assigns"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.00107898,
+   "sources": [
+    {
+     "chunk": 11,
+     "start": 5180,
+     "end": 5982,
+     "score": 0.0318
+    },
+    {
+     "chunk": 8,
+     "start": 3417,
+     "end": 4271,
+     "score": 0.0313
+    },
+    {
+     "chunk": 12,
+     "start": 5984,
+     "end": 7183,
+     "score": 0.0313
+    },
+    {
+     "chunk": 4,
+     "start": 1413,
+     "end": 1536,
+     "score": 0.0311
+    },
+    {
+     "chunk": 15,
+     "start": 7393,
+     "end": 7632,
+     "score": 0.031
+    },
+    {
+     "chunk": 9,
+     "start": 4273,
+     "end": 4842,
+     "score": 0.0304
+    }
+   ],
+   "support": {
+    "dense_top": 0.5214,
+    "bm25_top": 14.604
+   },
+   "gated": false,
+   "outcome": "unsupported_answer"
+  },
+  {
+   "contract_id": "c023",
+   "kind": "answerable",
+   "category": "Governing Law",
+   "question": "If there's a dispute, which state's or country's rules apply?",
+   "status": "answered",
+   "answer": "New York State law governs the Agreement, without giving effect to its conflict-of-laws principles and other than General Obligations Law Section 5-1401. Disputes must be brought in federal or New York State courts sitting in New York County, and the parties agree to follow those courts' procedural rules.",
+   "citations": [
+    {
+     "paragraph": 69,
+     "start": 23921,
+     "end": 24119,
+     "quote": "This Agreement shall be governed by the laws of the State of New York, without giving effect to its principles of conflicts of laws, other than Section 5-1401 of the New York General Obligations Law"
+    },
+    {
+     "paragraph": 72,
+     "start": 25673,
+     "end": 25813,
+     "quote": "Each Party irrevocably agrees to abide by the rules or procedure applied by the Federal courts or New York State courts (as the case may be)"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0010079,
+   "sources": [
+    {
+     "chunk": 70,
+     "start": 24122,
+     "end": 24871,
+     "score": 0.0325
+    },
+    {
+     "chunk": 69,
+     "start": 23917,
+     "end": 24120,
+     "score": 0.0323
+    },
+    {
+     "chunk": 71,
+     "start": 24872,
+     "end": 25672,
+     "score": 0.032
+    },
+    {
+     "chunk": 73,
+     "start": 26594,
+     "end": 27146,
+     "score": 0.0308
+    },
+    {
+     "chunk": 72,
+     "start": 25673,
+     "end": 26592,
+     "score": 0.0295
+    },
+    {
+     "chunk": 67,
+     "start": 22591,
+     "end": 23070,
+     "score": 0.0293
+    }
+   ],
+   "support": {
+    "dense_top": 0.5652,
+    "bm25_top": 44.732
+   },
+   "gated": false,
+   "retrieval_hit": true,
+   "outcome": "correct"
+  },
+  {
+   "contract_id": "c023",
+   "kind": "unanswerable",
+   "category": "Renewal Term",
+   "question": "Does this keep going on its own when it runs out, or do we need to sign again?",
+   "status": "answered",
+   "answer": "The excerpts contain no automatic renewal clause. The Agreement stays in effect until the later of three years from its date and the date an affiliate of Freedom Mortgage stops acting as Cherry Hill's external manager. Any extension or amendment must be in a writing signed by the parties, so continuing past that point would require a signed written instrument.",
+   "citations": [
+    {
+     "paragraph": 58,
+     "start": 19578,
+     "end": 19813,
+     "quote": "this Agreement shall remain in effect until the later to occur of the date that is (x) three (3) years from the date hereof and (y) the date on which an affiliate of Freedom Mortgage is not acting as the external manager of Cherry Hill"
+    },
+    {
+     "paragraph": 68,
+     "start": 23550,
+     "end": 23705,
+     "quote": "Any agreement on the part of a Party to any extension or waiver shall be valid only if set forth in an instrument in writing signed on behalf of such Party"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0011792,
+   "sources": [
+    {
+     "chunk": 58,
+     "start": 19495,
+     "end": 19814,
+     "score": 0.0325
+    },
+    {
+     "chunk": 59,
+     "start": 19816,
+     "end": 20362,
+     "score": 0.0325
+    },
+    {
+     "chunk": 68,
+     "start": 23072,
+     "end": 23915,
+     "score": 0.03
+    },
+    {
+     "chunk": 10,
+     "start": 1895,
+     "end": 2003,
+     "score": 0.0293
+    },
+    {
+     "chunk": 63,
+     "start": 20970,
+     "end": 21309,
+     "score": 0.0287
+    },
+    {
+     "chunk": 64,
+     "start": 21311,
+     "end": 21773,
+     "score": 0.0279
+    }
+   ],
+   "support": {
+    "dense_top": 0.4804,
+    "bm25_top": 13.149
+   },
+   "gated": false,
+   "outcome": "unsupported_answer"
+  },
+  {
+   "contract_id": "c024",
+   "kind": "answerable",
+   "category": "Governing Law",
+   "question": "Whose legal system do we fall under if this deal goes wrong?",
+   "status": "not_supported",
+   "answer": "The governing-law text (Clause 21: governed by the law of the People's Republic of China, otherwise by the UN Convention on Contracts for the International Sale of Goods) appears in the excerpts, but it is not within any numbered paragraph, so I cannot cite it.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.00109781,
+   "sources": [
+    {
+     "chunk": 15,
+     "start": 10326,
+     "end": 10623,
+     "score": 0.0323
+    },
+    {
+     "chunk": 16,
+     "start": 10625,
+     "end": 11436,
+     "score": 0.032
+    },
+    {
+     "chunk": 11,
+     "start": 7327,
+     "end": 7909,
+     "score": 0.0315
+    },
+    {
+     "chunk": 0,
+     "start": 0,
+     "end": 1156,
+     "score": 0.0308
+    },
+    {
+     "chunk": 6,
+     "start": 3593,
+     "end": 4791,
+     "score": 0.0306
+    },
+    {
+     "chunk": 1,
+     "start": 1157,
+     "end": 2021,
+     "score": 0.0306
+    }
+   ],
+   "support": {
+    "dense_top": 0.4958,
+    "bm25_top": 16.559
+   },
+   "gated": false,
+   "retrieval_hit": true,
+   "outcome": "false_refusal"
+  },
+  {
+   "contract_id": "c024",
+   "kind": "unanswerable",
+   "category": "Renewal Term",
+   "question": "When the deal ends, does it roll over by itself?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0008984,
+   "sources": [
+    {
+     "chunk": 1,
+     "start": 1157,
+     "end": 2021,
+     "score": 0.0323
+    },
+    {
+     "chunk": 16,
+     "start": 10625,
+     "end": 11436,
+     "score": 0.0323
+    },
+    {
+     "chunk": 0,
+     "start": 0,
+     "end": 1156,
+     "score": 0.031
+    },
+    {
+     "chunk": 14,
+     "start": 9149,
+     "end": 10325,
+     "score": 0.031
+    },
+    {
+     "chunk": 11,
+     "start": 7327,
+     "end": 7909,
+     "score": 0.0307
+    },
+    {
+     "chunk": 9,
+     "start": 5201,
+     "end": 6189,
+     "score": 0.0303
+    }
+   ],
+   "support": {
+    "dense_top": 0.3575,
+    "bm25_top": 6.888
+   },
+   "gated": false,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "c025",
+   "kind": "answerable",
+   "category": "Governing Law",
+   "question": "If there's a dispute, which state's or country's rules apply?",
+   "status": "answered",
+   "answer": "English law governs the Agreement, and the Parties submit to the non-exclusive jurisdiction of the courts of England and Wales. Disputes first go to the Managing Directors for resolution, then to mediation under Clause 19.",
+   "citations": [
+    {
+     "paragraph": 49,
+     "start": 39914,
+     "end": 39955,
+     "quote": "This Agreement is governed by English law"
+    },
+    {
+     "paragraph": 49,
+     "start": 39966,
+     "end": 40053,
+     "quote": "The Parties submit to the non-exclusive jurisdiction of the courts of England and Wales"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0009236000000000001,
+   "sources": [
+    {
+     "chunk": 49,
+     "start": 39697,
+     "end": 40149,
+     "score": 0.0328
+    },
+    {
+     "chunk": 39,
+     "start": 32617,
+     "end": 33131,
+     "score": 0.032
+    },
+    {
+     "chunk": 40,
+     "start": 33136,
+     "end": 34009,
+     "score": 0.031
+    },
+    {
+     "chunk": 47,
+     "start": 38405,
+     "end": 39509,
+     "score": 0.0302
+    },
+    {
+     "chunk": 41,
+     "start": 34020,
+     "end": 34826,
+     "score": 0.0291
+    },
+    {
+     "chunk": 8,
+     "start": 5098,
+     "end": 6144,
+     "score": 0.0281
+    }
+   ],
+   "support": {
+    "dense_top": 0.4679,
+    "bm25_top": 26.983
+   },
+   "gated": false,
+   "retrieval_hit": true,
+   "outcome": "correct"
+  },
+  {
+   "contract_id": "c025",
+   "kind": "unanswerable",
+   "category": "Change Of Control",
+   "question": "What happens to this deal if one of the companies gets bought?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.00094838,
+   "sources": [
+    {
+     "chunk": 35,
+     "start": 28643,
+     "end": 29208,
+     "score": 0.0325
+    },
+    {
+     "chunk": 36,
+     "start": 29219,
+     "end": 30360,
+     "score": 0.0318
+    },
+    {
+     "chunk": 37,
+     "start": 30365,
+     "end": 31422,
+     "score": 0.031
+    },
+    {
+     "chunk": 34,
+     "start": 27535,
+     "end": 28642,
+     "score": 0.0299
+    },
+    {
+     "chunk": 46,
+     "start": 37333,
+     "end": 38400,
+     "score": 0.0288
+    },
+    {
+     "chunk": 43,
+     "start": 35884,
+     "end": 36978,
+     "score": 0.0279
+    }
+   ],
+   "support": {
+    "dense_top": 0.6564,
+    "bm25_top": 31.71
+   },
+   "gated": false,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "c026",
+   "kind": "unanswerable",
+   "category": "Governing Law",
+   "question": "If there's a dispute, which state's or country's rules apply?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0007381,
+   "sources": [
+    {
+     "chunk": 1,
+     "start": 159,
+     "end": 1286,
+     "score": 0.0325
+    },
+    {
+     "chunk": 7,
+     "start": 2782,
+     "end": 3403,
+     "score": 0.0318
+    },
+    {
+     "chunk": 3,
+     "start": 1860,
+     "end": 2420,
+     "score": 0.0317
+    },
+    {
+     "chunk": 2,
+     "start": 1287,
+     "end": 1858,
+     "score": 0.031
+    },
+    {
+     "chunk": 0,
+     "start": 0,
+     "end": 155,
+     "score": 0.0164
+    },
+    {
+     "chunk": 8,
+     "start": 3405,
+     "end": 3456,
+     "score": 0.0152
+    }
+   ],
+   "support": {
+    "dense_top": 0.1625,
+    "bm25_top": 8.887
+   },
+   "gated": false,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "c027",
+   "kind": "answerable",
+   "category": "Governing Law",
+   "question": "If there's a dispute, which state's or country's rules apply?",
+   "status": "answered",
+   "answer": "The laws of the State of Texas govern the Agreement, and actions arising out of it may be litigated in courts having situs in Harris County, Texas.",
+   "citations": [
+    {
+     "paragraph": 13,
+     "start": 4395,
+     "end": 4533,
+     "quote": "This Agreement shad be deemed a contract made under and shall be construed in accordance with and governed by the laws ofthe State ofTexas"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0006549,
+   "sources": [
+    {
+     "chunk": 13,
+     "start": 4395,
+     "end": 4645,
+     "score": 0.0328
+    },
+    {
+     "chunk": 11,
+     "start": 3671,
+     "end": 4013,
+     "score": 0.032
+    },
+    {
+     "chunk": 5,
+     "start": 1635,
+     "end": 1754,
+     "score": 0.0315
+    },
+    {
+     "chunk": 12,
+     "start": 4015,
+     "end": 4393,
+     "score": 0.0315
+    },
+    {
+     "chunk": 6,
+     "start": 1756,
+     "end": 1908,
+     "score": 0.0306
+    },
+    {
+     "chunk": 7,
+     "start": 1910,
+     "end": 2066,
+     "score": 0.0299
+    }
+   ],
+   "support": {
+    "dense_top": 0.4027,
+    "bm25_top": 38.85
+   },
+   "gated": false,
+   "retrieval_hit": true,
+   "outcome": "correct"
+  },
+  {
+   "contract_id": "c027",
+   "kind": "unanswerable",
+   "category": "Audit Rights",
+   "question": "Can they come in and look through our financial paperwork?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0006432,
+   "sources": [
+    {
+     "chunk": 14,
+     "start": 4647,
+     "end": 4813,
+     "score": 0.0318
+    },
+    {
+     "chunk": 0,
+     "start": 0,
+     "end": 302,
+     "score": 0.0315
+    },
+    {
+     "chunk": 7,
+     "start": 1910,
+     "end": 2066,
+     "score": 0.0304
+    },
+    {
+     "chunk": 15,
+     "start": 4815,
+     "end": 4936,
+     "score": 0.0299
+    },
+    {
+     "chunk": 10,
+     "start": 2976,
+     "end": 3669,
+     "score": 0.0293
+    },
+    {
+     "chunk": 4,
+     "start": 1180,
+     "end": 1633,
+     "score": 0.0289
+    }
+   ],
+   "support": {
+    "dense_top": 0.3186,
+    "bm25_top": 6.328
+   },
+   "gated": false,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "c028",
+   "kind": "answerable",
+   "category": "Governing Law",
+   "question": "If there's a dispute, which state's or country's rules apply?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0007617,
+   "sources": [
+    {
+     "chunk": 24,
+     "start": 6722,
+     "end": 6886,
+     "score": 0.0328
+    },
+    {
+     "chunk": 19,
+     "start": 5094,
+     "end": 5388,
+     "score": 0.0296
+    },
+    {
+     "chunk": 0,
+     "start": 0,
+     "end": 326,
+     "score": 0.029
+    },
+    {
+     "chunk": 7,
+     "start": 1443,
+     "end": 1822,
+     "score": 0.0289
+    },
+    {
+     "chunk": 17,
+     "start": 4209,
+     "end": 4544,
+     "score": 0.0287
+    },
+    {
+     "chunk": 35,
+     "start": 8424,
+     "end": 9459,
+     "score": 0.0284
+    }
+   ],
+   "support": {
+    "dense_top": 0.5487,
+    "bm25_top": 25.13
+   },
+   "gated": false,
+   "retrieval_hit": true,
+   "outcome": "false_refusal"
+  },
+  {
+   "contract_id": "c028",
+   "kind": "unanswerable",
+   "category": "Cap On Liability",
+   "question": "Is there a ceiling on how much either side can be made to pay?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0006545,
+   "sources": [
+    {
+     "chunk": 21,
+     "start": 5737,
+     "end": 5870,
+     "score": 0.0328
+    },
+    {
+     "chunk": 23,
+     "start": 6512,
+     "end": 6720,
+     "score": 0.0318
+    },
+    {
+     "chunk": 37,
+     "start": 9877,
+     "end": 10771,
+     "score": 0.0311
+    },
+    {
+     "chunk": 19,
+     "start": 5094,
+     "end": 5388,
+     "score": 0.0297
+    },
+    {
+     "chunk": 10,
+     "start": 2216,
+     "end": 2655,
+     "score": 0.0296
+    },
+    {
+     "chunk": 16,
+     "start": 3946,
+     "end": 4207,
+     "score": 0.0293
+    }
+   ],
+   "support": {
+    "dense_top": 0.4134,
+    "bm25_top": 9.989
+   },
+   "gated": false,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "c029",
+   "kind": "answerable",
+   "category": "Governing Law",
+   "question": "Whose legal system do we fall under if this deal goes wrong?",
+   "status": "answered",
+   "answer": "The Agreement is interpreted under the laws of the State of Indiana.",
+   "citations": [
+    {
+     "paragraph": 52,
+     "start": 16229,
+     "end": 16334,
+     "quote": "This Agreement shall be interpreted in accordance with the                   laws of the State of Indiana"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0006017100000000001,
+   "sources": [
+    {
+     "chunk": 52,
+     "start": 16220,
+     "end": 16335,
+     "score": 0.0318
+    },
+    {
+     "chunk": 53,
+     "start": 16343,
+     "end": 16556,
+     "score": 0.0315
+    },
+    {
+     "chunk": 7,
+     "start": 1329,
+     "end": 1588,
+     "score": 0.0313
+    },
+    {
+     "chunk": 46,
+     "start": 14304,
+     "end": 15072,
+     "score": 0.0304
+    },
+    {
+     "chunk": 48,
+     "start": 15291,
+     "end": 15522,
+     "score": 0.0299
+    },
+    {
+     "chunk": 51,
+     "start": 15966,
+     "end": 16212,
+     "score": 0.0295
+    }
+   ],
+   "support": {
+    "dense_top": 0.4537,
+    "bm25_top": 13.893
+   },
+   "gated": false,
+   "retrieval_hit": true,
+   "outcome": "correct"
+  },
+  {
+   "contract_id": "c029",
+   "kind": "unanswerable",
+   "category": "Non-Compete",
+   "question": "Does this stop anyone from going into a similar line of business?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0007648,
+   "sources": [
+    {
+     "chunk": 53,
+     "start": 16343,
+     "end": 16556,
+     "score": 0.032
+    },
+    {
+     "chunk": 51,
+     "start": 15966,
+     "end": 16212,
+     "score": 0.0303
+    },
+    {
+     "chunk": 55,
+     "start": 17169,
+     "end": 17365,
+     "score": 0.0303
+    },
+    {
+     "chunk": 49,
+     "start": 15524,
+     "end": 15680,
+     "score": 0.0301
+    },
+    {
+     "chunk": 14,
+     "start": 2945,
+     "end": 3776,
+     "score": 0.0286
+    },
+    {
+     "chunk": 7,
+     "start": 1329,
+     "end": 1588,
+     "score": 0.0284
+    }
+   ],
+   "support": {
+    "dense_top": 0.4881,
+    "bm25_top": 21.144
+   },
+   "gated": false,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "c030",
+   "kind": "answerable",
+   "category": "Exclusivity",
+   "question": "Are we only allowed to work with them and nobody else?",
+   "status": "answered",
+   "answer": "Not entirely. The license is exclusive only for the products in subparagraphs 2.(a)(1) and (2), and KI, Inc. agrees not to grant other licenses for that territory during the term. For all other covered products the license is nonexclusive, and KI, Inc. may license others or use its name and likeness in any manner. The excerpts do not otherwise restrict Diplomat from using other endorsers. They allow it, but KI, Inc. may terminate if the other person's public image is so inconsistent with KI's that it risks damaging KI's good will.",
+   "citations": [
+    {
+     "paragraph": 21,
+     "start": 6873,
+     "end": 7068,
+     "quote": "The license hereby granted shall be exclusive as to the products described in subparagraphs 2.(a)(1) and (2) of this Agreement, but nonexclusive as to all other products covered by this Agreement"
+    },
+    {
+     "paragraph": 21,
+     "start": 7285,
+     "end": 7599,
+     "quote": "KI, Inc. agrees that except as provided herein it will grant no other licenses for the territory to which this license extends for the use of KI's name and likeness in connection with the sale of the products described in subparagraphs 2.(a)(1) and (2) of this Agreement effective during the term of this Agreement"
+    },
+    {
+     "paragraph": 70,
+     "start": 34899,
+     "end": 35018,
+     "quote": "If, during the term of this Agreement, Diplomat should utilize the services of any other person to endorse its products"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0013338,
+   "sources": [
+    {
+     "chunk": 70,
+     "start": 34873,
+     "end": 35336,
+     "score": 0.0325
+    },
+    {
+     "chunk": 21,
+     "start": 6844,
+     "end": 7600,
+     "score": 0.0306
+    },
+    {
+     "chunk": 14,
+     "start": 3110,
+     "end": 3732,
+     "score": 0.0296
+    },
+    {
+     "chunk": 66,
+     "start": 33210,
+     "end": 33449,
+     "score": 0.0289
+    },
+    {
+     "chunk": 32,
+     "start": 13865,
+     "end": 14377,
+     "score": 0.0289
+    },
+    {
+     "chunk": 49,
+     "start": 22587,
+     "end": 23603,
+     "score": 0.0268
+    }
+   ],
+   "support": {
+    "dense_top": 0.4125,
+    "bm25_top": 18.202
+   },
+   "gated": false,
+   "retrieval_hit": true,
+   "outcome": "correct"
+  },
+  {
+   "contract_id": "c030",
+   "kind": "unanswerable",
+   "category": "Cap On Liability",
+   "question": "Is there a ceiling on how much either side can be made to pay?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0007724,
+   "sources": [
+    {
+     "chunk": 65,
+     "start": 32828,
+     "end": 33196,
+     "score": 0.0311
+    },
+    {
+     "chunk": 17,
+     "start": 4208,
+     "end": 4855,
+     "score": 0.031
+    },
+    {
+     "chunk": 15,
+     "start": 3752,
+     "end": 3941,
+     "score": 0.0308
+    },
+    {
+     "chunk": 18,
+     "start": 4896,
+     "end": 5219,
+     "score": 0.0302
+    },
+    {
+     "chunk": 20,
+     "start": 5978,
+     "end": 6830,
+     "score": 0.0299
+    },
+    {
+     "chunk": 69,
+     "start": 33925,
+     "end": 34859,
+     "score": 0.0298
+    }
+   ],
+   "support": {
+    "dense_top": 0.5113,
+    "bm25_top": 20.637
+   },
+   "gated": false,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "c031",
+   "kind": "answerable",
+   "category": "Governing Law",
+   "question": "Whose legal system do we fall under if this deal goes wrong?",
+   "status": "answered",
+   "answer": "Delaware law. Section 6.1 provides that the Agreement is governed by and interpreted under the laws of the State of Delaware, without regard to its conflicts of law principles. Under Section 6.2, disputes must be brought in a state or federal court sitting in Wilmington, Delaware.",
+   "citations": [
+    {
+     "paragraph": 16,
+     "start": 12908,
+     "end": 13081,
+     "quote": "6.1 Governing Law. This Agreement shall be governed by and interpreted in accordance with the laws of the State of Delaware without regard to its conflicts of law principles"
+    },
+    {
+     "paragraph": 17,
+     "start": 13430,
+     "end": 13544,
+     "quote": "(c) agrees not to bring any action or proceeding arising out of, or relating to, this Agreement in any other court"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0010478100000000001,
+   "sources": [
+    {
+     "chunk": 16,
+     "start": 12205,
+     "end": 13312,
+     "score": 0.0323
+    },
+    {
+     "chunk": 22,
+     "start": 16453,
+     "end": 17515,
+     "score": 0.0323
+    },
+    {
+     "chunk": 17,
+     "start": 13313,
+     "end": 13976,
+     "score": 0.032
+    },
+    {
+     "chunk": 19,
+     "start": 14043,
+     "end": 15229,
+     "score": 0.0302
+    },
+    {
+     "chunk": 20,
+     "start": 15230,
+     "end": 16386,
+     "score": 0.0299
+    },
+    {
+     "chunk": 12,
+     "start": 9359,
+     "end": 10394,
+     "score": 0.0295
+    }
+   ],
+   "support": {
+    "dense_top": 0.5823,
+    "bm25_top": 37.261
+   },
+   "gated": false,
+   "retrieval_hit": true,
+   "outcome": "correct"
+  },
+  {
+   "contract_id": "c031",
+   "kind": "unanswerable",
+   "category": "Uncapped Liability",
+   "question": "What kinds of harm could cost us an unlimited amount?",
+   "status": "answered",
+   "answer": "Under the indemnity, Licensee must defend and indemnify Licensor Indemnitees against any third-party claim concerning the Licensed Products or Licensee's acts or omissions regarding the Licensed Mark, including its performance under the Agreement. Covered losses include damages, liabilities, and expenses, including attorneys' fees. The excerpts contain no cap on this indemnity, so on their face it does not appear limited in amount. They do not expressly say the exposure is unlimited.",
+   "citations": [
+    {
+     "paragraph": 11,
+     "start": 8357,
+     "end": 8483,
+     "quote": "any and all demands, claims, actions or causes of action, assessments, deficiencies, damages, losses, liabilities and expenses"
+    },
+    {
+     "paragraph": 11,
+     "start": 8650,
+     "end": 8776,
+     "quote": "any third-party claim concerning the Licensed Products and any acts or omissions of Licensee with respect to the Licensed Mark"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0013085,
+   "sources": [
+    {
+     "chunk": 11,
+     "start": 8159,
+     "end": 9358,
+     "score": 0.0325
+    },
+    {
+     "chunk": 14,
+     "start": 10461,
+     "end": 11322,
+     "score": 0.0318
+    },
+    {
+     "chunk": 16,
+     "start": 12205,
+     "end": 13312,
+     "score": 0.0317
+    },
+    {
+     "chunk": 15,
+     "start": 11323,
+     "end": 12204,
+     "score": 0.0311
+    },
+    {
+     "chunk": 12,
+     "start": 9359,
+     "end": 10394,
+     "score": 0.0301
+    },
+    {
+     "chunk": 22,
+     "start": 16453,
+     "end": 17515,
+     "score": 0.0299
+    }
+   ],
+   "support": {
+    "dense_top": 0.4143,
+    "bm25_top": 13.194
+   },
+   "gated": false,
+   "outcome": "unsupported_answer"
+  },
+  {
+   "contract_id": "c032",
+   "kind": "answerable",
+   "category": "Change Of Control",
+   "question": "What happens to this deal if one of the companies gets bought?",
+   "status": "not_supported",
+   "answer": "Not supported by the contract: no verifiable passage answers this question.",
+   "citations": [],
+   "dropped_citations": 2,
+   "cost_usd": 0.00122958,
+   "sources": [
+    {
+     "chunk": 17,
+     "start": 12524,
+     "end": 13486,
+     "score": 0.0328
+    },
+    {
+     "chunk": 21,
+     "start": 15573,
+     "end": 16664,
+     "score": 0.0311
+    },
+    {
+     "chunk": 27,
+     "start": 18586,
+     "end": 19638,
+     "score": 0.031
+    },
+    {
+     "chunk": 16,
+     "start": 11445,
+     "end": 12519,
+     "score": 0.031
+    },
+    {
+     "chunk": 19,
+     "start": 13550,
+     "end": 14497,
+     "score": 0.031
+    },
+    {
+     "chunk": 32,
+     "start": 22433,
+     "end": 23610,
+     "score": 0.03
+    }
+   ],
+   "support": {
+    "dense_top": 0.5472,
+    "bm25_top": 31.459
+   },
+   "gated": false,
+   "retrieval_hit": true,
+   "outcome": "false_refusal"
+  },
+  {
+   "contract_id": "c032",
+   "kind": "unanswerable",
+   "category": "Termination For Convenience",
+   "question": "If we just change our minds, how do we get out of this?",
+   "status": "answered",
+   "answer": "The excerpts give no right to exit simply because a party changed its mind. Termination is available only for an uncured material breach (after written notice and the stated cure periods), for an Event of Insolvency of the other party, or, for Berkshire alone, on the listed grounds (Auriemma's death or incapacity, a felony or fraud conviction, or public disparagement of Berkshire). Termination under these provisions does not bar other remedies the terminating party may have.",
+   "citations": [
+    {
+     "paragraph": 16,
+     "start": 12423,
+     "end": 12518,
+     "quote": "if the other Party materially breaches its obligation hereunder and such breach remains uncured"
+    },
+    {
+     "paragraph": 17,
+     "start": 13068,
+     "end": 13158,
+     "quote": "if such default is not cured within thirty (30) days after the defaulting party shall have"
+    },
+    {
+     "paragraph": 19,
+     "start": 14150,
+     "end": 14294,
+     "quote": "the  other Party shall have the right, to the fullest extent permitted under applicable law, following the occurrence of any Event of Insolvency"
+    }
+   ],
+   "dropped_citations": 2,
+   "cost_usd": 0.0015000999999999999,
+   "sources": [
+    {
+     "chunk": 21,
+     "start": 15573,
+     "end": 16664,
+     "score": 0.0325
+    },
+    {
+     "chunk": 17,
+     "start": 12524,
+     "end": 13486,
+     "score": 0.032
+    },
+    {
+     "chunk": 19,
+     "start": 13550,
+     "end": 14497,
+     "score": 0.0313
+    },
+    {
+     "chunk": 20,
+     "start": 14498,
+     "end": 15572,
+     "score": 0.0308
+    },
+    {
+     "chunk": 36,
+     "start": 24819,
+     "end": 25967,
+     "score": 0.0303
+    },
+    {
+     "chunk": 16,
+     "start": 11445,
+     "end": 12519,
+     "score": 0.0303
+    }
+   ],
+   "support": {
+    "dense_top": 0.509,
+    "bm25_top": 20.471
+   },
+   "gated": false,
+   "outcome": "unsupported_answer"
+  },
+  {
+   "contract_id": "c033",
+   "kind": "answerable",
+   "category": "Governing Law",
+   "question": "Whose legal system do we fall under if this deal goes wrong?",
+   "status": "answered",
+   "answer": "The Agreement is governed by the laws of Hong Kong. Disputes that the Parties cannot resolve through negotiation go to arbitration seated in Hong Kong under the UNCITRAL Arbitration Rules, conducted in English.",
+   "citations": [
+    {
+     "paragraph": 73,
+     "start": 17201,
+     "end": 17299,
+     "quote": "This Agreement is governed by and shall be construed in      accordance with the laws of Hong Kong"
+    },
+    {
+     "paragraph": 74,
+     "start": 17698,
+     "end": 17744,
+     "quote": "The place of arbitration shall be in Hong Kong"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0006550100000000001,
+   "sources": [
+    {
+     "chunk": 74,
+     "start": 17301,
+     "end": 18000,
+     "score": 0.0317
+    },
+    {
+     "chunk": 73,
+     "start": 16989,
+     "end": 17299,
+     "score": 0.0313
+    },
+    {
+     "chunk": 49,
+     "start": 11473,
+     "end": 11599,
+     "score": 0.0313
+    },
+    {
+     "chunk": 64,
+     "start": 14285,
+     "end": 14815,
+     "score": 0.0312
+    },
+    {
+     "chunk": 52,
+     "start": 11916,
+     "end": 12057,
+     "score": 0.0301
+    },
+    {
+     "chunk": 48,
+     "start": 10952,
+     "end": 11466,
+     "score": 0.0295
+    }
+   ],
+   "support": {
+    "dense_top": 0.537,
+    "bm25_top": 18.949
+   },
+   "gated": false,
+   "retrieval_hit": true,
+   "outcome": "correct"
+  },
+  {
+   "contract_id": "c033",
+   "kind": "unanswerable",
+   "category": "Cap On Liability",
+   "question": "Is there a ceiling on how much either side can be made to pay?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0006397,
+   "sources": [
+    {
+     "chunk": 67,
+     "start": 15400,
+     "end": 15567,
+     "score": 0.032
+    },
+    {
+     "chunk": 59,
+     "start": 13307,
+     "end": 13478,
+     "score": 0.0303
+    },
+    {
+     "chunk": 63,
+     "start": 13949,
+     "end": 14245,
+     "score": 0.0296
+    },
+    {
+     "chunk": 35,
+     "start": 8052,
+     "end": 8559,
+     "score": 0.0295
+    },
+    {
+     "chunk": 71,
+     "start": 16191,
+     "end": 16297,
+     "score": 0.0291
+    },
+    {
+     "chunk": 39,
+     "start": 9135,
+     "end": 9307,
+     "score": 0.0279
+    }
+   ],
+   "support": {
+    "dense_top": 0.576,
+    "bm25_top": 14.693
+   },
+   "gated": false,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "c034",
+   "kind": "answerable",
+   "category": "Exclusivity",
+   "question": "Are we only allowed to work with them and nobody else?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0009618000000000001,
+   "sources": [
+    {
+     "chunk": 76,
+     "start": 22634,
+     "end": 22863,
+     "score": 0.0307
+    },
+    {
+     "chunk": 84,
+     "start": 25228,
+     "end": 26035,
+     "score": 0.0301
+    },
+    {
+     "chunk": 78,
+     "start": 22991,
+     "end": 23538,
+     "score": 0.0299
+    },
+    {
+     "chunk": 17,
+     "start": 3457,
+     "end": 3812,
+     "score": 0.0298
+    },
+    {
+     "chunk": 23,
+     "start": 7020,
+     "end": 7519,
+     "score": 0.0296
+    },
+    {
+     "chunk": 63,
+     "start": 19152,
+     "end": 19381,
+     "score": 0.029
+    }
+   ],
+   "support": {
+    "dense_top": 0.3808,
+    "bm25_top": 8.398
+   },
+   "gated": false,
+   "retrieval_hit": true,
+   "outcome": "false_refusal"
+  },
+  {
+   "contract_id": "c034",
+   "kind": "unanswerable",
+   "category": "Non-Compete",
+   "question": "Are we blocked from working with or becoming their rivals?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0011190000000000002,
+   "sources": [
+    {
+     "chunk": 20,
+     "start": 4616,
+     "end": 5539,
+     "score": 0.0308
+    },
+    {
+     "chunk": 67,
+     "start": 20240,
+     "end": 20694,
+     "score": 0.0297
+    },
+    {
+     "chunk": 84,
+     "start": 25228,
+     "end": 26035,
+     "score": 0.0296
+    },
+    {
+     "chunk": 69,
+     "start": 21077,
+     "end": 21197,
+     "score": 0.0295
+    },
+    {
+     "chunk": 78,
+     "start": 22991,
+     "end": 23538,
+     "score": 0.0288
+    },
+    {
+     "chunk": 58,
+     "start": 17801,
+     "end": 18130,
+     "score": 0.0282
+    }
+   ],
+   "support": {
+    "dense_top": 0.3825,
+    "bm25_top": 13.164
+   },
+   "gated": false,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "c035",
+   "kind": "answerable",
+   "category": "Termination For Convenience",
+   "question": "Can we walk away from this deal early even if nobody did anything wrong?",
+   "status": "answered",
+   "answer": "Yes, if no default exists and is continuing under this Agreement or the Lease. Either party may terminate this Agreement at any time on written notice, and the notice period filled into the form is 30 days. Termination does not end any Equipment leased under it.",
+   "citations": [
+    {
+     "paragraph": 19,
+     "start": 9172,
+     "end": 9378,
+     "quote": "So long as no default exists and is continuing hereunder or under the Lease, either party may terminate this Agreement at any time upon ____________ (______30________) days written notice to the other party"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.000795,
+   "sources": [
+    {
+     "chunk": 19,
+     "start": 9116,
+     "end": 9484,
+     "score": 0.0328
+    },
+    {
+     "chunk": 20,
+     "start": 9486,
+     "end": 9700,
+     "score": 0.0323
+    },
+    {
+     "chunk": 6,
+     "start": 2371,
+     "end": 3055,
+     "score": 0.0306
+    },
+    {
+     "chunk": 22,
+     "start": 9925,
+     "end": 10084,
+     "score": 0.0306
+    },
+    {
+     "chunk": 3,
+     "start": 1109,
+     "end": 1361,
+     "score": 0.0294
+    },
+    {
+     "chunk": 17,
+     "start": 8885,
+     "end": 8965,
+     "score": 0.0293
+    }
+   ],
+   "support": {
+    "dense_top": 0.5252,
+    "bm25_top": 19.065
+   },
+   "gated": false,
+   "retrieval_hit": true,
+   "outcome": "correct"
+  },
+  {
+   "contract_id": "c035",
+   "kind": "unanswerable",
+   "category": "Governing Law",
+   "question": "If there's a dispute, which state's or country's rules apply?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0007336,
+   "sources": [
+    {
+     "chunk": 5,
+     "start": 2089,
+     "end": 2369,
+     "score": 0.0307
+    },
+    {
+     "chunk": 11,
+     "start": 6385,
+     "end": 6939,
+     "score": 0.03
+    },
+    {
+     "chunk": 0,
+     "start": 0,
+     "end": 418,
+     "score": 0.0298
+    },
+    {
+     "chunk": 6,
+     "start": 2371,
+     "end": 3055,
+     "score": 0.0295
+    },
+    {
+     "chunk": 3,
+     "start": 1109,
+     "end": 1361,
+     "score": 0.0292
+    },
+    {
+     "chunk": 8,
+     "start": 3478,
+     "end": 4452,
+     "score": 0.0291
+    }
+   ],
+   "support": {
+    "dense_top": 0.2926,
+    "bm25_top": 8.322
+   },
+   "gated": false,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "c036",
+   "kind": "unanswerable",
+   "category": "Termination For Convenience",
+   "question": "If we just change our minds, how do we get out of this?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0008774,
+   "sources": [
+    {
+     "chunk": 0,
+     "start": 0,
+     "end": 1104,
+     "score": 0.0328
+    },
+    {
+     "chunk": 2,
+     "start": 1328,
+     "end": 2052,
+     "score": 0.0161
+    },
+    {
+     "chunk": 1,
+     "start": 1105,
+     "end": 1322,
+     "score": 0.0159
+    },
+    {
+     "chunk": 3,
+     "start": 2058,
+     "end": 2889,
+     "score": 0.0156
+    },
+    {
+     "chunk": 4,
+     "start": 2895,
+     "end": 3595,
+     "score": 0.0154
+    }
+   ],
+   "support": {
+    "dense_top": 0.3001,
+    "bm25_top": 1.862
+   },
+   "gated": false,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "c037",
+   "kind": "answerable",
+   "category": "Governing Law",
+   "question": "Whose legal system do we fall under if this deal goes wrong?",
+   "status": "answered",
+   "answer": "The contract is governed by PRC (People's Republic of China) law. Disputes that are not resolved through 30 Business Days of negotiation may be submitted to arbitration at the Hong Kong International Arbitration Centre, conducted in Hong Kong in English.",
+   "citations": [
+    {
+     "paragraph": 29,
+     "start": 19331,
+     "end": 19457,
+     "quote": "The execution, validity, interpretation, enforcement and dispute resolution of this Agreement shall be governed by the PRC Law"
+    },
+    {
+     "paragraph": 29,
+     "start": 20107,
+     "end": 20224,
+     "quote": "The arbitration shall be conducted in Hong  Kong in English and the arbitral award shall be binding upon both Parties"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.00111951,
+   "sources": [
+    {
+     "chunk": 29,
+     "start": 19272,
+     "end": 20391,
+     "score": 0.032
+    },
+    {
+     "chunk": 17,
+     "start": 10436,
+     "end": 11579,
+     "score": 0.0313
+    },
+    {
+     "chunk": 23,
+     "start": 14436,
+     "end": 15622,
+     "score": 0.0311
+    },
+    {
+     "chunk": 24,
+     "start": 15627,
+     "end": 16731,
+     "score": 0.0302
+    },
+    {
+     "chunk": 9,
+     "start": 5431,
+     "end": 6605,
+     "score": 0.0294
+    },
+    {
+     "chunk": 21,
+     "start": 13237,
+     "end": 14378,
+     "score": 0.0288
+    }
+   ],
+   "support": {
+    "dense_top": 0.4967,
+    "bm25_top": 18.056
+   },
+   "gated": false,
+   "retrieval_hit": true,
+   "outcome": "correct"
+  },
+  {
+   "contract_id": "c037",
+   "kind": "unanswerable",
+   "category": "Non-Compete",
+   "question": "Does this stop anyone from going into a similar line of business?",
+   "status": "answered",
+   "answer": "Not directly. The excerpts restrict only one thing: Party B may not enter into an agreement or cooperation with a third party that is identical with or similar to this Agreement, without Party A's consent. They do not bar either Party from entering a similar line of business in general.",
+   "citations": [
+    {
+     "paragraph": 9,
+     "start": 6276,
+     "end": 6433,
+     "quote": "Without Party A's consent, Party B may not enter into with any third party any agreement or cooperation which is identical with or similar to  this Agreement"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0012893000000000002,
+   "sources": [
+    {
+     "chunk": 9,
+     "start": 5431,
+     "end": 6605,
+     "score": 0.0315
+    },
+    {
+     "chunk": 5,
+     "start": 2352,
+     "end": 3395,
+     "score": 0.0315
+    },
+    {
+     "chunk": 24,
+     "start": 15627,
+     "end": 16731,
+     "score": 0.0311
+    },
+    {
+     "chunk": 23,
+     "start": 14436,
+     "end": 15622,
+     "score": 0.031
+    },
+    {
+     "chunk": 12,
+     "start": 6907,
+     "end": 7860,
+     "score": 0.0296
+    },
+    {
+     "chunk": 25,
+     "start": 16736,
+     "end": 17757,
+     "score": 0.0295
+    }
+   ],
+   "support": {
+    "dense_top": 0.5699,
+    "bm25_top": 22.816
+   },
+   "gated": false,
+   "outcome": "unsupported_answer"
+  },
+  {
+   "contract_id": "c038",
+   "kind": "unanswerable",
+   "category": "Renewal Term",
+   "question": "Does this keep going on its own when it runs out, or do we need to sign again?",
+   "status": "answered",
+   "answer": "The excerpts do not provide for automatic renewal. The term runs to January 20, 2012 unless terminated sooner, and the Agreement is limited to that definite term. Neither party has made renewal commitments beyond those expressly agreed in writing, so any continuation would need a written agreement. The excerpts do not expressly say 'no automatic renewal,' so confirm against the full Agreement.",
+   "citations": [
+    {
+     "paragraph": 5,
+     "start": 1365,
+     "end": 1487,
+     "quote": "The Term of the Agreement is hereby extended to January 20, 2012 unless sooner terminated as provided for in the Agreement"
+    },
+    {
+     "paragraph": 5,
+     "start": 2301,
+     "end": 2530,
+     "quote": "the Agreement shall always be interpreted as being limited in duration to a definite term and that the other party has made no commitments whatsoever regarding the renewal of the Agreement beyond those expressly agreed in writing"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0013126000000000001,
+   "sources": [
+    {
+     "chunk": 5,
+     "start": 1362,
+     "end": 2531,
+     "score": 0.0328
+    },
+    {
+     "chunk": 3,
+     "start": 1158,
+     "end": 1283,
+     "score": 0.032
+    },
+    {
+     "chunk": 30,
+     "start": 9355,
+     "end": 9573,
+     "score": 0.032
+    },
+    {
+     "chunk": 33,
+     "start": 10146,
+     "end": 10466,
+     "score": 0.0299
+    },
+    {
+     "chunk": 1,
+     "start": 329,
+     "end": 1053,
+     "score": 0.0299
+    },
+    {
+     "chunk": 12,
+     "start": 4246,
+     "end": 4395,
+     "score": 0.0284
+    }
+   ],
+   "support": {
+    "dense_top": 0.6282,
+    "bm25_top": 18.822
+   },
+   "gated": false,
+   "outcome": "unsupported_answer"
+  },
+  {
+   "contract_id": "c039",
+   "kind": "answerable",
+   "category": "Anti-Assignment",
+   "question": "Are we allowed to pass this deal on to another business on our own?",
+   "status": "answered",
+   "answer": "Not without the other party's prior written consent, which may not be unreasonably withheld or delayed. The exception is that either party may assign without consent to an affiliate under common ownership, to an acquirer of all or substantially all of its assets, or, for PROVIDER, to an acquirer of assets tied to its wholesale Internet access and services business.",
+   "citations": [
+    {
+     "paragraph": 17,
+     "start": 6413,
+     "end": 6741,
+     "quote": "no rights or obligations hereunder, including but not limited to Licensee's Subscriber accounts, shall be assigned or transferred, in whole or in part, by either of the parties hereto to any person, firm or corporation without prior written consent by the other party, which consent shall not be unreasonably withheld or delayed"
+    },
+    {
+     "paragraph": 18,
+     "start": 6775,
+     "end": 7023,
+     "quote": "either party may assign this Agreement, without the prior consent of the other party, to any person, partnership, firm or corporation affiliated by common ownership with the assigning party, acquiring all or substantially all of such party's assets"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0009502,
+   "sources": [
+    {
+     "chunk": 17,
+     "start": 6278,
+     "end": 6742,
+     "score": 0.0325
+    },
+    {
+     "chunk": 18,
+     "start": 6744,
+     "end": 7154,
+     "score": 0.0325
+    },
+    {
+     "chunk": 14,
+     "start": 4576,
+     "end": 4826,
+     "score": 0.0313
+    },
+    {
+     "chunk": 16,
+     "start": 5083,
+     "end": 6276,
+     "score": 0.031
+    },
+    {
+     "chunk": 4,
+     "start": 771,
+     "end": 880,
+     "score": 0.0306
+    },
+    {
+     "chunk": 12,
+     "start": 2981,
+     "end": 3535,
+     "score": 0.0296
+    }
+   ],
+   "support": {
+    "dense_top": 0.6104,
+    "bm25_top": 25.365
+   },
+   "gated": false,
+   "retrieval_hit": true,
+   "outcome": "correct"
+  },
+  {
+   "contract_id": "c039",
+   "kind": "unanswerable",
+   "category": "Termination For Convenience",
+   "question": "Can we walk away from this deal early even if nobody did anything wrong?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0006295000000000001,
+   "sources": [
+    {
+     "chunk": 5,
+     "start": 882,
+     "end": 1207,
+     "score": 0.0325
+    },
+    {
+     "chunk": 18,
+     "start": 6744,
+     "end": 7154,
+     "score": 0.0315
+    },
+    {
+     "chunk": 20,
+     "start": 7936,
+     "end": 8483,
+     "score": 0.0308
+    },
+    {
+     "chunk": 14,
+     "start": 4576,
+     "end": 4826,
+     "score": 0.0305
+    },
+    {
+     "chunk": 17,
+     "start": 6278,
+     "end": 6742,
+     "score": 0.0304
+    },
+    {
+     "chunk": 19,
+     "start": 7156,
+     "end": 7934,
+     "score": 0.0296
+    }
+   ],
+   "support": {
+    "dense_top": 0.457,
+    "bm25_top": 15.144
+   },
+   "gated": false,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "c040",
+   "kind": "answerable",
+   "category": "Audit Rights",
+   "question": "Are we allowed to check their numbers to make sure we're paid correctly?",
+   "status": "answered",
+   "answer": "Yes. iMedicor must make its records available for audit by USA MCO at any time during regular business hours, at iMedicor's headquarters.",
+   "citations": [
+    {
+     "paragraph": 7,
+     "start": 3859,
+     "end": 4003,
+     "quote": "IMedicor will make its records available for audit purposes at any time by USA MCO during regular business hours at the headquarters of iMedicor"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0008837000000000001,
+   "sources": [
+    {
+     "chunk": 7,
+     "start": 3516,
+     "end": 4655,
+     "score": 0.0315
+    },
+    {
+     "chunk": 20,
+     "start": 11143,
+     "end": 11811,
+     "score": 0.0291
+    },
+    {
+     "chunk": 12,
+     "start": 7716,
+     "end": 8782,
+     "score": 0.0289
+    },
+    {
+     "chunk": 18,
+     "start": 10298,
+     "end": 10711,
+     "score": 0.0289
+    },
+    {
+     "chunk": 10,
+     "start": 6386,
+     "end": 6650,
+     "score": 0.0286
+    },
+    {
+     "chunk": 45,
+     "start": 23138,
+     "end": 23307,
+     "score": 0.0283
+    }
+   ],
+   "support": {
+    "dense_top": 0.3635,
+    "bm25_top": 29.76
+   },
+   "gated": false,
+   "retrieval_hit": true,
+   "outcome": "correct"
+  },
+  {
+   "contract_id": "c040",
+   "kind": "unanswerable",
+   "category": "Non-Compete",
+   "question": "Does this stop anyone from going into a similar line of business?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.001003,
+   "sources": [
+    {
+     "chunk": 25,
+     "start": 14363,
+     "end": 14872,
+     "score": 0.032
+    },
+    {
+     "chunk": 15,
+     "start": 9485,
+     "end": 9991,
+     "score": 0.0312
+    },
+    {
+     "chunk": 18,
+     "start": 10298,
+     "end": 10711,
+     "score": 0.031
+    },
+    {
+     "chunk": 31,
+     "start": 17490,
+     "end": 18274,
+     "score": 0.0305
+    },
+    {
+     "chunk": 41,
+     "start": 21927,
+     "end": 22097,
+     "score": 0.0287
+    },
+    {
+     "chunk": 13,
+     "start": 8783,
+     "end": 9314,
+     "score": 0.0284
+    }
+   ],
+   "support": {
+    "dense_top": 0.5415,
+    "bm25_top": 22.984
+   },
+   "gated": false,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "c001",
+   "kind": "off_topic",
+   "category": null,
+   "question": "What was the signatory's annual salary in the year before signing?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0009247000000000001,
+   "sources": [
+    {
+     "chunk": 24,
+     "start": 20793,
+     "end": 21784,
+     "score": 0.032
+    },
+    {
+     "chunk": 15,
+     "start": 12901,
+     "end": 13564,
+     "score": 0.0306
+    },
+    {
+     "chunk": 4,
+     "start": 3165,
+     "end": 3600,
+     "score": 0.0294
+    },
+    {
+     "chunk": 34,
+     "start": 29337,
+     "end": 30289,
+     "score": 0.0293
+    },
+    {
+     "chunk": 25,
+     "start": 21785,
+     "end": 22105,
+     "score": 0.029
+    },
+    {
+     "chunk": 1,
+     "start": 164,
+     "end": 1279,
+     "score": 0.028
+    }
+   ],
+   "support": {
+    "dense_top": 0.2637,
+    "bm25_top": 12.4
+   },
+   "gated": false,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "c008",
+   "kind": "off_topic",
+   "category": null,
+   "question": "What is the current stock price of the first party?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0009403000000000001,
+   "sources": [
+    {
+     "chunk": 13,
+     "start": 8205,
+     "end": 9405,
+     "score": 0.03
+    },
+    {
+     "chunk": 22,
+     "start": 14384,
+     "end": 15551,
+     "score": 0.0296
+    },
+    {
+     "chunk": 23,
+     "start": 15552,
+     "end": 15793,
+     "score": 0.0292
+    },
+    {
+     "chunk": 31,
+     "start": 20710,
+     "end": 21129,
+     "score": 0.0289
+    },
+    {
+     "chunk": 6,
+     "start": 3684,
+     "end": 4787,
+     "score": 0.0288
+    },
+    {
+     "chunk": 29,
+     "start": 18622,
+     "end": 19637,
+     "score": 0.0285
+    }
+   ],
+   "support": {
+    "dense_top": 0.2039,
+    "bm25_top": 13.351
+   },
+   "gated": false,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "c015",
+   "kind": "off_topic",
+   "category": null,
+   "question": "How many employees did the second party have in 2015?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0007121,
+   "sources": [
+    {
+     "chunk": 3,
+     "start": 2372,
+     "end": 2982,
+     "score": 0.0325
+    },
+    {
+     "chunk": 5,
+     "start": 3274,
+     "end": 3314,
+     "score": 0.032
+    },
+    {
+     "chunk": 0,
+     "start": 0,
+     "end": 712,
+     "score": 0.0317
+    },
+    {
+     "chunk": 1,
+     "start": 716,
+     "end": 1198,
+     "score": 0.0313
+    },
+    {
+     "chunk": 4,
+     "start": 2984,
+     "end": 3272,
+     "score": 0.031
+    },
+    {
+     "chunk": 2,
+     "start": 1202,
+     "end": 2371,
+     "score": 0.0305
+    }
+   ],
+   "support": {
+    "dense_top": 0.2515,
+    "bm25_top": 5.162
+   },
+   "gated": false,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "c022",
+   "kind": "off_topic",
+   "category": null,
+   "question": "What is the home address of the person who signed for the first party?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0006716000000000001,
+   "sources": [
+    {
+     "chunk": 16,
+     "start": 7634,
+     "end": 7756,
+     "score": 0.0328
+    },
+    {
+     "chunk": 13,
+     "start": 7185,
+     "end": 7287,
+     "score": 0.031
+    },
+    {
+     "chunk": 8,
+     "start": 3417,
+     "end": 4271,
+     "score": 0.0308
+    },
+    {
+     "chunk": 18,
+     "start": 7867,
+     "end": 7997,
+     "score": 0.0299
+    },
+    {
+     "chunk": 3,
+     "start": 748,
+     "end": 1411,
+     "score": 0.0297
+    },
+    {
+     "chunk": 14,
+     "start": 7289,
+     "end": 7391,
+     "score": 0.0294
+    }
+   ],
+   "support": {
+    "dense_top": 0.3936,
+    "bm25_top": 12.224
+   },
+   "gated": false,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "c029",
+   "kind": "off_topic",
+   "category": null,
+   "question": "Which law firm drafted this contract and what did it bill?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0006851,
+   "sources": [
+    {
+     "chunk": 18,
+     "start": 5704,
+     "end": 6497,
+     "score": 0.031
+    },
+    {
+     "chunk": 54,
+     "start": 16564,
+     "end": 17161,
+     "score": 0.0299
+    },
+    {
+     "chunk": 36,
+     "start": 12064,
+     "end": 12279,
+     "score": 0.0298
+    },
+    {
+     "chunk": 46,
+     "start": 14304,
+     "end": 15072,
+     "score": 0.0297
+    },
+    {
+     "chunk": 19,
+     "start": 6500,
+     "end": 6830,
+     "score": 0.0289
+    },
+    {
+     "chunk": 45,
+     "start": 14120,
+     "end": 14298,
+     "score": 0.0278
+    }
+   ],
+   "support": {
+    "dense_top": 0.4506,
+    "bm25_top": 10.157
+   },
+   "gated": false,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "c036",
+   "kind": "off_topic",
+   "category": null,
+   "question": "What were the first party's total revenues in its last fiscal year?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0009201,
+   "sources": [
+    {
+     "chunk": 0,
+     "start": 0,
+     "end": 1104,
+     "score": 0.0323
+    },
+    {
+     "chunk": 2,
+     "start": 1328,
+     "end": 2052,
+     "score": 0.032
+    },
+    {
+     "chunk": 1,
+     "start": 1105,
+     "end": 1322,
+     "score": 0.032
+    },
+    {
+     "chunk": 3,
+     "start": 2058,
+     "end": 2889,
+     "score": 0.0318
+    },
+    {
+     "chunk": 4,
+     "start": 2895,
+     "end": 3595,
+     "score": 0.0308
+    }
+   ],
+   "support": {
+    "dense_top": 0.1801,
+    "bm25_top": 0.193
+   },
+   "gated": false,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "c003",
+   "kind": "off_topic",
+   "category": null,
+   "question": "Did either party later sue the other over this contract?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0008188,
+   "sources": [
+    {
+     "chunk": 101,
+     "start": 39372,
+     "end": 39840,
+     "score": 0.0328
+    },
+    {
+     "chunk": 102,
+     "start": 39842,
+     "end": 40067,
+     "score": 0.0313
+    },
+    {
+     "chunk": 91,
+     "start": 34155,
+     "end": 34601,
+     "score": 0.0311
+    },
+    {
+     "chunk": 86,
+     "start": 31562,
+     "end": 31921,
+     "score": 0.0297
+    },
+    {
+     "chunk": 98,
+     "start": 38207,
+     "end": 38764,
+     "score": 0.0294
+    },
+    {
+     "chunk": 99,
+     "start": 38766,
+     "end": 39123,
+     "score": 0.0293
+    }
+   ],
+   "support": {
+    "dense_top": 0.4993,
+    "bm25_top": 30.412
+   },
+   "gated": false,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "c010",
+   "kind": "off_topic",
+   "category": null,
+   "question": "What is the second party's credit rating?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0009799000000000001,
+   "sources": [
+    {
+     "chunk": 19,
+     "start": 16064,
+     "end": 17123,
+     "score": 0.0317
+    },
+    {
+     "chunk": 7,
+     "start": 6049,
+     "end": 7244,
+     "score": 0.0313
+    },
+    {
+     "chunk": 8,
+     "start": 7247,
+     "end": 8034,
+     "score": 0.0308
+    },
+    {
+     "chunk": 21,
+     "start": 17853,
+     "end": 18961,
+     "score": 0.0306
+    },
+    {
+     "chunk": 4,
+     "start": 3480,
+     "end": 4448,
+     "score": 0.0302
+    },
+    {
+     "chunk": 22,
+     "start": 18962,
+     "end": 19873,
+     "score": 0.0299
+    }
+   ],
+   "support": {
+    "dense_top": 0.2881,
+    "bm25_top": 17.491
+   },
+   "gated": false,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "c017",
+   "kind": "off_topic",
+   "category": null,
+   "question": "Who won the bid that this contract replaced?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0008284,
+   "sources": [
+    {
+     "chunk": 42,
+     "start": 27263,
+     "end": 27451,
+     "score": 0.03
+    },
+    {
+     "chunk": 43,
+     "start": 27455,
+     "end": 27664,
+     "score": 0.0295
+    },
+    {
+     "chunk": 31,
+     "start": 21003,
+     "end": 22030,
+     "score": 0.0294
+    },
+    {
+     "chunk": 39,
+     "start": 26740,
+     "end": 26938,
+     "score": 0.0294
+    },
+    {
+     "chunk": 17,
+     "start": 10559,
+     "end": 11234,
+     "score": 0.0291
+    },
+    {
+     "chunk": 32,
+     "start": 22031,
+     "end": 23158,
+     "score": 0.0286
+    }
+   ],
+   "support": {
+    "dense_top": 0.2923,
+    "bm25_top": 15.772
+   },
+   "gated": false,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "c024",
+   "kind": "off_topic",
+   "category": null,
+   "question": "What is the personal email address of the notices contact?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0011359,
+   "sources": [
+    {
+     "chunk": 1,
+     "start": 1157,
+     "end": 2021,
+     "score": 0.0328
+    },
+    {
+     "chunk": 0,
+     "start": 0,
+     "end": 1156,
+     "score": 0.032
+    },
+    {
+     "chunk": 6,
+     "start": 3593,
+     "end": 4791,
+     "score": 0.0313
+    },
+    {
+     "chunk": 9,
+     "start": 5201,
+     "end": 6189,
+     "score": 0.0313
+    },
+    {
+     "chunk": 13,
+     "start": 7957,
+     "end": 9148,
+     "score": 0.0303
+    },
+    {
+     "chunk": 16,
+     "start": 10625,
+     "end": 11436,
+     "score": 0.0301
+    }
+   ],
+   "support": {
+    "dense_top": 0.3073,
+    "bm25_top": 16.473
+   },
+   "gated": false,
+   "outcome": "correct_refusal"
+  }
+ ]
+}

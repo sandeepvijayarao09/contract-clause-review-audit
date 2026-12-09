@@ -1,0 +1,1 @@
+{"model": "sonnet", "text": "{\"verdict\":\"partially_supported\",\"asserts\":\"affirms\",\"unsupported_claim\":\"The reference to \\\"paragraph 10(e)\\\". The passage shows only item \\\"e.\\\" and does not show that it sits under paragraph 10.\"}", "cost_usd": 0.007476, "latency_s": 3.46}

@@ -1,0 +1,1 @@
+{"model": "sonnet", "text": "{\"verdict\": \"partially_supported\", \"asserts\": \"denies\", \"unsupported_claim\": \"The renewal right must be exercised during a 30-day window beginning 30 days before the first anniversary. The passages give no window or timing for exercising the renewal right.\"}", "cost_usd": 0.0070339999999999995, "latency_s": 3.37}

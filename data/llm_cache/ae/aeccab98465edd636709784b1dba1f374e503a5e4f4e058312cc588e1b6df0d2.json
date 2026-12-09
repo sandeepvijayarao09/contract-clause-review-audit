@@ -1,0 +1,1 @@
+{"model": "sonnet", "text": "{\"verdict\": \"partially_supported\", \"asserts\": \"affirms\", \"unsupported_claim\": \"The claim that the Agreement terminates automatically when the Employee's employment ends is not in the passage. The passage only allows termination by written notice from either party while the Employee is living.\"}", "cost_usd": 0.005166, "latency_s": 1.79}

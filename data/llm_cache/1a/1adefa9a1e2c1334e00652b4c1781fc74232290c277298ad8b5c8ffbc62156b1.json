@@ -1,0 +1,1 @@
+{"model": "sonnet", "text": "{\"verdict\": \"partially_supported\", \"asserts\": \"affirms\", \"unsupported_claim\": \"The claim that Florida courts have jurisdiction only if arbitration does not resolve a dispute. The passages do not mention arbitration or make court jurisdiction conditional on it.\"}", "cost_usd": 0.005168000000000001, "latency_s": 2.27}

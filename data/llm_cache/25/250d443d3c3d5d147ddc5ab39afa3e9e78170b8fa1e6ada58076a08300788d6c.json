@@ -1,0 +1,1 @@
+{"model": "sonnet", "text": "{\"verdict\": \"partially_supported\", \"asserts\": \"affirms\", \"unsupported_claim\": \"The reference to \\\"Section 4.2\\\" is not in the quoted passage, which shows no section number. The Licensor's right to terminate immediately on written notice for any reason is supported.\"}", "cost_usd": 0.006692, "latency_s": 3.02}

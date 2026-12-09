@@ -1,0 +1,4 @@
+holdout-bm25-legal -> holdout-bm25-legal-rw-gate {'mean_diff': 0.108, 'ci95': (0.027, 0.216), 'share_resamples_not_better': 0.011}
+holdout-bm25-plain -> holdout-bm25-plain-rw-gate {'mean_diff': 0.541, 'ci95': (0.351, 0.703), 'share_resamples_not_better': 0.0}
+holdout-bm25-legal -> holdout-hybrid-legal {'mean_diff': 0.081, 'ci95': (0.0, 0.189), 'share_resamples_not_better': 0.038}
+dev-bm25-plain -> dev-bm25-plain-rw-gate {'mean_diff': 0.706, 'ci95': (0.529, 0.853), 'share_resamples_not_better': 0.0}

@@ -1,0 +1,1 @@
+{"model": "haiku", "text": "{\"supported\": true, \"answer\": \"The law of England governs this Agreement, including any dispute or claim arising out of or in connection with it (clause 24.11).\", \"citations\": [{\"paragraph\": 51, \"quote\": \"shall be governed by and construed in accordance with the law of England.\"}]}", "cost_usd": 0.0006255, "latency_s": 2.77}

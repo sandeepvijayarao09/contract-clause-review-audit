@@ -1,0 +1,1 @@
+{"model": "sonnet", "text": "{\"verdict\": \"partially_supported\", \"asserts\": \"denies\", \"unsupported_claim\": \"The attribution to \\\"Section 5\\\" is not in the quoted passage, which gives no section number.\"}", "cost_usd": 0.006412000000000001, "latency_s": 2.85}

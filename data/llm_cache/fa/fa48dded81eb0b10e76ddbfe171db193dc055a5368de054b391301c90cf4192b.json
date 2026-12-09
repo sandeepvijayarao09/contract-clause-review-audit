@@ -1,0 +1,1 @@
+{"model": "haiku", "text": "{\"supported\": true, \"answer\": \"The Agreement is governed by the laws of the State of Texas.\", \"citations\": [{\"paragraph\": 28, \"quote\": \"This Agreement shall be interpreted and      governed by the laws of the State of Texas.\"}]}", "cost_usd": 0.00041200000000000004, "latency_s": 1.58}

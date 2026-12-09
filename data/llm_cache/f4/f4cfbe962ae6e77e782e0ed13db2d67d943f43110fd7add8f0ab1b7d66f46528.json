@@ -1,0 +1,1 @@
+{"model": "sonnet", "text": "{\"verdict\": \"partially_supported\", \"asserts\": \"affirms\", \"unsupported_claim\": \"The statement that the conflict of law rules and the CISG do not apply is not stated in the quoted passages, which only cover Swiss governing law and the exclusive jurisdiction of the Zurich courts.\"}", "cost_usd": 0.005346, "latency_s": 2.16}

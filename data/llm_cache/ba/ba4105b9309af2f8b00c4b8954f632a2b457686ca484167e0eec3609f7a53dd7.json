@@ -1,0 +1,1 @@
+{"model": "sonnet", "text": "{\"verdict\": \"partially_supported\", \"asserts\": \"affirms\", \"unsupported_claim\": \"The qualifier 'without giving effect to conflict-of-laws principles' is not in the passage; the passage only says the Agreement is construed and legal relations determined under Maryland law.\"}", "cost_usd": 0.005064000000000001, "latency_s": 2.41}

@@ -1,0 +1,1 @@
+{"model": "sonnet", "text": "{\"verdict\": \"partially_supported\", \"asserts\": \"affirms\", \"unsupported_claim\": \"The claim that only Sparkling can terminate without cause. The passage shows Sparkling's 90-day right but says nothing about whether Garman lacks a similar right, so exclusivity is not established.\"}", "cost_usd": 0.0078060000000000004, "latency_s": 3.42}

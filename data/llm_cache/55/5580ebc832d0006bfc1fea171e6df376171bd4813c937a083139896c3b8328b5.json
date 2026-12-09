@@ -1,0 +1,1 @@
+{"model": "sonnet", "text": "{\"verdict\":\"partially_supported\",\"asserts\":\"mixed\",\"unsupported_claim\":\"The answer says Paragraph 6 contains the governing-law statement, but the cited passage is Paragraph 2 (\\\"2. Miscellaneous\\\"). Nothing in the passage refers to a Paragraph 6.\"}", "cost_usd": 0.007644, "latency_s": 3.28}

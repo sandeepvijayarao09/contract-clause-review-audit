@@ -1,0 +1,1 @@
+{"model": "sonnet", "text": "{\"verdict\": \"partially_supported\", \"asserts\": \"affirms\", \"unsupported_claim\": \"The reference to this being 'Clause (vi)' is not in the passages. They show no clause numbering, and nothing in them shows that clauses (i)-(v) exist.\"}", "cost_usd": 0.0079, "latency_s": 3.94}

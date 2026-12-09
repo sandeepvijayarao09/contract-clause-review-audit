@@ -1,0 +1,1 @@
+{"model": "haiku", "text": "{\"supported\": true, \"answer\": \"Swiss law governs this Agreement.\", \"citations\": [{\"paragraph\": 67, \"quote\": \"This Agreement shall be governed by and construed in accordance with Swiss law.\"}]}", "cost_usd": 0.00033, "latency_s": 1.66}

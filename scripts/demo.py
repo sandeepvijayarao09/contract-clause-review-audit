@@ -34,7 +34,8 @@ def main() -> None:
     for f in ("extract-demo-replay.json", "eval-demo-replay.json"):
         (ROOT / "results" / f).unlink()
     print("2) " + run("load", "--db", db, "--results", str(ROOT / "results" / "extract-claude.json")))
-    srv = subprocess.Popen([str(BIN), "serve", "--db", db, "--port", str(PORT)], cwd=ROOT,
+    srv = subprocess.Popen([str(BIN), "serve", "--db", db, "--port", str(PORT), "--rewrite",
+                            "--gate", str(ROOT / "results" / "gate.json")], cwd=ROOT,
                            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     try:
         c = httpx.Client(base_url=f"http://127.0.0.1:{PORT}", timeout=30)
@@ -54,12 +55,17 @@ def main() -> None:
         print(f"4) reviewer accepted '{f1['category']}', rejected '{f2['category']}'")
         from clausereview.qa_eval import OFF_TOPIC, build_questions
 
-        qs = [(q["contract_id"], q["question"]) for q in build_questions() if q["contract_id"] == "c002"]
-        qs.append(("c001", OFF_TOPIC[0]))  # an off-topic question whose model reply is in the cache
+        qs = [(q["contract_id"], q["question"]) for style in ("legal", "plain")
+              for q in build_questions(style=style) if q["contract_id"] == "c002"]
+        qs.append(("c001", OFF_TOPIC[0]))  # an off-topic question: refused by the retrieval gate, no model call
         for cid, question in qs:
             a = c.post(f"/api/contracts/{cid}/ask", json={"question": question, "reviewer": "demo"}).json()
             cite = a["citations"][0]["quote"][:70] if a["citations"] else "-"
-            print(f"5) [{cid}] Q: {question}\n   -> {a['status']}: {a['answer'][:90]} | cite: {cite}")
+            gated = " (gated)" if a.get("gated") else ""
+            print(f"5) [{cid}] Q: {question}\n   -> {a['status']}{gated}: {a['answer'][:90]} | cite: {cite}")
+        ev = [e for e in c.get("/api/audit").json() if e["action"].startswith("question_")]
+        print(f"   audit: {len(ev)} question events, each with {len(ev[0]['payload']['sources'])} retrieved sources, "
+              f"retriever={ev[0]['payload']['retriever']} rewrite={ev[0]['payload']['rewrite']}")
         csv_rows = c.get("/api/export/findings.csv?reviewer=demo").text.count("\n") - 1
         audit = c.get("/api/export/audit.jsonl?reviewer=demo").text.strip().splitlines()
         v = c.get("/api/audit/verify").json()

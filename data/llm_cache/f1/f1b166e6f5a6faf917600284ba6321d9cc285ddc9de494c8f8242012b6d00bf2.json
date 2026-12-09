@@ -1,0 +1,1 @@
+{"model": "sonnet", "text": "{\"verdict\": \"partially_supported\", \"asserts\": \"affirms\", \"unsupported_claim\": \"The answer attributes this to 'Section 1' and says it applies 'during the term'; the quoted passage does not identify the section number or limit the exclusivity to the term.\"}", "cost_usd": 0.005122, "latency_s": 2.49}

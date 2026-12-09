@@ -1,0 +1,1 @@
+{"model": "sonnet", "text": "{\"verdict\":\"partially_supported\",\"asserts\":\"mixed\",\"unsupported_claim\":\"The reference to \\\"paragraph 25\\\" is not shown in the quoted passages, which give no paragraph number.\"}", "cost_usd": 0.008426, "latency_s": 3.86}

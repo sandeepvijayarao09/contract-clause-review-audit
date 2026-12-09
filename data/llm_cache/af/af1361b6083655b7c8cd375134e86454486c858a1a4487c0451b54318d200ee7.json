@@ -1,0 +1,1 @@
+{"model": "sonnet", "text": "{\"verdict\": \"partially_supported\", \"asserts\": \"affirms\", \"unsupported_claim\": \"The citation to 'Section 9.12' is not shown in the quoted passage; the passage does not identify its section number.\"}", "cost_usd": 0.005024, "latency_s": 2.37}

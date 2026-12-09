@@ -11,7 +11,7 @@ from pydantic import BaseModel, Field
 
 from .db import Store
 from .llm import LLMError, Provider, make_provider
-from .qa import ask
+from .qa import Gate, ask
 
 WEB_DIST = Path(__file__).resolve().parents[2] / "web" / "dist"
 
@@ -27,21 +27,30 @@ class Question(BaseModel):
     reviewer: str = "reviewer"
 
 
-def create_app(db_url: str | None = None, provider: str | Provider = "replay") -> FastAPI:
+def create_app(db_url: str | None = None, provider: str | Provider = "replay", retriever: str = "bm25",
+               rewrite: bool = False, gate: Gate | None = None) -> FastAPI:
     store = Store(db_url)
-    app = FastAPI(title="Contract Clause Review", version="0.1.0")
+    app = FastAPI(title="Contract Clause Review", version="0.2.0")
     app.state.store = store
-    state = {"provider": provider}
+    state: dict = {"provider": provider, "embedder": None}
 
     def prov() -> Provider:
         if isinstance(state["provider"], str):
             state["provider"] = make_provider(state["provider"])
         return state["provider"]
 
+    def emb():
+        if state["embedder"] is None and (retriever != "bm25" or gate is not None):
+            from .retrieve import Embedder
+
+            state["embedder"] = Embedder()
+        return state["embedder"]
+
     @app.get("/api/health")
     def health():
         ok, n, _ = store.verify_chain()
-        return {"ok": True, "audit_chain_ok": ok, "audit_events": n}
+        return {"ok": True, "audit_chain_ok": ok, "audit_events": n,
+                "qa": {"retriever": retriever, "rewrite": rewrite, "gate": gate.__dict__ if gate else None}}
 
     @app.get("/api/contracts")
     def contracts():
@@ -67,13 +76,19 @@ def create_app(db_url: str | None = None, provider: str | Provider = "replay") -
         if not c:
             raise HTTPException(404, "no such contract")
         try:
-            a = ask(q.question, c["text"], prov())
+            a = ask(q.question, c["text"], prov(), retriever=retriever, contract_id=cid, embedder=emb(), gate=gate,
+                    rewrite=rewrite)
         except LLMError as e:
             raise HTTPException(503, str(e))
+        except RuntimeError as e:  # retrieve.EmbeddingMissing: no cached vector and no embedding model
+            raise HTTPException(503, str(e))
+        # Every query is logged with what was retrieved (sources), what was answered and what was cited.
         store.record(q.reviewer, "question_answered" if a.status == "answered" else "question_refused", cid,
                      {"question": q.question, "status": a.status, "answer": a.answer[:500],
                       "citations": [[x.start, x.end] for x in a.citations],
-                      "dropped_citations": a.dropped_citations})
+                      "dropped_citations": a.dropped_citations, "retriever": retriever, "rewrite": rewrite,
+                      "gated": a.gated, "support": a.support,
+                      "sources": [[s["start"], s["end"]] for s in a.sources]})
         return a.to_dict()
 
     @app.get("/api/audit")

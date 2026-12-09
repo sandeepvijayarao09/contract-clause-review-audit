@@ -1,0 +1,1 @@
+{"model": "sonnet", "text": "{\"verdict\": \"partially_supported\", \"asserts\": \"denies\", \"unsupported_claim\": \"The claim that Section 19.2 gives termination rights only to PPG SHANGHAI for listed events. Section 19.2 does not appear in any quoted passage, so its content and scope cannot be verified.\"}", "cost_usd": 0.01063, "latency_s": 3.33}

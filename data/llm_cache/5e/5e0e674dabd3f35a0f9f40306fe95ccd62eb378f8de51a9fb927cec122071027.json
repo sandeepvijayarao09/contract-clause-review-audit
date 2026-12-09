@@ -1,0 +1,1 @@
+{"model": "sonnet", "text": "{\"verdict\": \"partially_supported\", \"asserts\": \"mixed\", \"unsupported_claim\": \"The Developer may transfer the right to receive payments, but only after the Client receives written notice. The cited passage contains no mention of payment rights or a written-notice condition.\"}", "cost_usd": 0.005148000000000001, "latency_s": 2.49}

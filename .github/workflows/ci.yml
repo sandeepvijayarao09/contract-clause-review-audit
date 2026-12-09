@@ -23,6 +23,12 @@ jobs:
         run: |
           uv run clausereview eval --provider replay --name ci-replay
           uv run clausereview eval --provider replay --split holdout --prompt extract-v2 --name ci-replay-v2
+      - name: RAG evals replay from committed embeddings + responses (retrieval recall, final Q&A config, judge)
+        run: |
+          uv run clausereview retrieval-eval --split holdout --replay
+          uv run clausereview qa-eval --provider replay --split holdout --style plain --rewrite --gate results/gate.json --name ci-final
+          uv run clausereview judge results/qa-ci-final.json --passages paragraph
+          uv run python scripts/demo.py
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - name: UI typecheck + build
