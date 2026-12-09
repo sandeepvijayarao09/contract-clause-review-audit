@@ -1,0 +1,1 @@
+{"model": "haiku", "text": "{\"supported\": true, \"answer\": \"The State of Maryland's laws govern the contract, per Section 9.12 (Governing Law).\", \"citations\": [{\"paragraph\": 33, \"quote\": \"in accordance with the laws of the State of Maryland\"}]}", "cost_usd": 0.0007034, "latency_s": 2.49}

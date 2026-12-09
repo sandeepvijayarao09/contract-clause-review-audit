@@ -1,0 +1,437 @@
+{
+ "per_category": {
+  "Governing Law": {
+   "findings": 30,
+   "findings_correct": 30,
+   "gold_spans": 31,
+   "gold_spans_hit": 30,
+   "tp": 30,
+   "tn": 9,
+   "fn": 1,
+   "fp": 0,
+   "detected_ungrounded": 0,
+   "detection": {
+    "precision": 1.0,
+    "recall": 0.967741935483871,
+    "f1": 0.9836065573770492
+   },
+   "finding_precision": 1.0,
+   "span_recall": 0.967741935483871,
+   "weighted_error_cost": 2
+  },
+  "Anti-Assignment": {
+   "findings": 29,
+   "findings_correct": 26,
+   "gold_spans": 38,
+   "gold_spans_hit": 26,
+   "tp": 25,
+   "tn": 14,
+   "fn": 1,
+   "fp": 0,
+   "detected_ungrounded": 0,
+   "detection": {
+    "precision": 1.0,
+    "recall": 0.9615384615384616,
+    "f1": 0.9803921568627451
+   },
+   "finding_precision": 0.896551724137931,
+   "span_recall": 0.6842105263157895,
+   "weighted_error_cost": 3
+  },
+  "Cap On Liability": {
+   "findings": 25,
+   "findings_correct": 16,
+   "gold_spans": 19,
+   "gold_spans_hit": 15,
+   "fp": 8,
+   "tn": 23,
+   "tp": 9,
+   "fn": 0,
+   "detected_ungrounded": 0,
+   "detection": {
+    "precision": 0.5294117647058824,
+    "recall": 1.0,
+    "f1": 0.6923076923076924
+   },
+   "finding_precision": 0.64,
+   "span_recall": 0.7894736842105263,
+   "weighted_error_cost": 8
+  },
+  "Uncapped Liability": {
+   "findings": 5,
+   "findings_correct": 3,
+   "gold_spans": 3,
+   "gold_spans_hit": 3,
+   "tn": 35,
+   "tp": 3,
+   "fp": 2,
+   "fn": 0,
+   "detected_ungrounded": 0,
+   "detection": {
+    "precision": 0.6,
+    "recall": 1.0,
+    "f1": 0.7499999999999999
+   },
+   "finding_precision": 0.6,
+   "span_recall": 1.0,
+   "weighted_error_cost": 2
+  },
+  "Termination For Convenience": {
+   "findings": 18,
+   "findings_correct": 12,
+   "gold_spans": 12,
+   "gold_spans_hit": 12,
+   "tn": 24,
+   "tp": 11,
+   "fp": 5,
+   "fn": 0,
+   "detected_ungrounded": 0,
+   "detection": {
+    "precision": 0.6875,
+    "recall": 1.0,
+    "f1": 0.8148148148148148
+   },
+   "finding_precision": 0.6666666666666666,
+   "span_recall": 1.0,
+   "weighted_error_cost": 5
+  },
+  "Change Of Control": {
+   "findings": 8,
+   "findings_correct": 7,
+   "gold_spans": 9,
+   "gold_spans_hit": 6,
+   "fn": 1,
+   "tn": 32,
+   "tp": 6,
+   "fp": 1,
+   "detected_ungrounded": 0,
+   "detection": {
+    "precision": 0.8571428571428571,
+    "recall": 0.8571428571428571,
+    "f1": 0.8571428571428571
+   },
+   "finding_precision": 0.875,
+   "span_recall": 0.6666666666666666,
+   "weighted_error_cost": 5
+  },
+  "Non-Compete": {
+   "findings": 4,
+   "findings_correct": 2,
+   "gold_spans": 3,
+   "gold_spans_hit": 2,
+   "tn": 36,
+   "fp": 2,
+   "tp": 2,
+   "fn": 0,
+   "detected_ungrounded": 0,
+   "detection": {
+    "precision": 0.5,
+    "recall": 1.0,
+    "f1": 0.6666666666666666
+   },
+   "finding_precision": 0.5,
+   "span_recall": 0.6666666666666666,
+   "weighted_error_cost": 2
+  },
+  "Exclusivity": {
+   "findings": 11,
+   "findings_correct": 8,
+   "gold_spans": 12,
+   "gold_spans_hit": 8,
+   "tn": 32,
+   "tp": 6,
+   "fp": 2,
+   "fn": 0,
+   "detected_ungrounded": 0,
+   "detection": {
+    "precision": 0.75,
+    "recall": 1.0,
+    "f1": 0.8571428571428571
+   },
+   "finding_precision": 0.7272727272727273,
+   "span_recall": 0.6666666666666666,
+   "weighted_error_cost": 2
+  },
+  "Renewal Term": {
+   "findings": 6,
+   "findings_correct": 6,
+   "gold_spans": 7,
+   "gold_spans_hit": 6,
+   "tn": 33,
+   "tp": 6,
+   "fn": 1,
+   "fp": 0,
+   "detected_ungrounded": 0,
+   "detection": {
+    "precision": 1.0,
+    "recall": 0.8571428571428571,
+    "f1": 0.923076923076923
+   },
+   "finding_precision": 1.0,
+   "span_recall": 0.8571428571428571,
+   "weighted_error_cost": 3
+  },
+  "Audit Rights": {
+   "findings": 14,
+   "findings_correct": 10,
+   "gold_spans": 13,
+   "gold_spans_hit": 10,
+   "tp": 9,
+   "tn": 28,
+   "fp": 3,
+   "fn": 0,
+   "detected_ungrounded": 0,
+   "detection": {
+    "precision": 0.75,
+    "recall": 1.0,
+    "f1": 0.8571428571428571
+   },
+   "finding_precision": 0.7142857142857143,
+   "span_recall": 0.7692307692307693,
+   "weighted_error_cost": 3
+  }
+ },
+ "cases": [
+  {
+   "contract_id": "c001",
+   "category": "Cap On Liability",
+   "type": "false_alarm",
+   "quote": "OTHER PARTY OR ANY OTHER PERSON FOR OR ON ACCOUNT OF ANY INJURY, LOSS, OR DAMAGE, OF ANY KIND OR NATURE",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c001",
+   "category": "Change Of Control",
+   "type": "missed",
+   "gold": "Notwithstanding the  foregoing, a Party may transfer or assign its rights under this IP Agreement in connection with a merger, acquisition or sale of all or substantially  all of its assets, on condition that it provides the"
+  },
+  {
+   "contract_id": "c002",
+   "category": "Non-Compete",
+   "type": "false_alarm",
+   "quote": "so long as same are not directly competitive with the business of the Company",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c007",
+   "category": "Non-Compete",
+   "type": "false_alarm",
+   "quote": "During the Consultation Period (as defined below) and for a period of one year thereafter, except in connection with his performance of the Services, the Consultant shall not engage in any activity in the field described on Schedule A to this Agreement",
+   "confidence": "high"
+  },
+  {
+   "contract_id": "c009",
+   "category": "Cap On Liability",
+   "type": "false_alarm",
+   "quote": "described above shall entitle Shipper to the limited remedy specified in Rate Schedule FT-A, Section 7 - Failure of Transporter",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c009",
+   "category": "Termination For Convenience",
+   "type": "false_alarm",
+   "quote": "Shipper must notify Transporter on or before October 31, 2006 of its intent to terminate the attached service agreement",
+   "confidence": "medium"
+  },
+  {
+   "contract_id": "c009",
+   "category": "Change Of Control",
+   "type": "false_alarm",
+   "quote": "Any person which shall succeed by purchase, merger, or consolidation to the properties, substantially as an entirety, of either Party hereto shall be entitled to the rights and shall be subject to the obligations of its predecessor in interest under this Agreement",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c011",
+   "category": "Renewal Term",
+   "type": "missed",
+   "gold": "mPhase shall have the right to          annually renew this agreement for a period of one year upon each annual          expiration with the written consent of Lucent, which written consent          shall not be unreasonably withheld."
+  },
+  {
+   "contract_id": "c011",
+   "category": "Audit Rights",
+   "type": "false_alarm",
+   "quote": "mPhase agrees to allow Lucent to inspect the Approved Uses bearing the          Lucent Co-Branding Logo",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c012",
+   "category": "Exclusivity",
+   "type": "false_alarm",
+   "quote": "no other person or entity has the right to be the exclusive automotive sponsor of the activities and the events  set forth in this Agreement",
+   "confidence": "medium"
+  },
+  {
+   "contract_id": "c013",
+   "category": "Uncapped Liability",
+   "type": "false_alarm",
+   "quote": "Developer shall be fully liable, without limitation, for money damages resulting from its improper or unauthorized use",
+   "confidence": "high"
+  },
+  {
+   "contract_id": "c014",
+   "category": "Audit Rights",
+   "type": "false_alarm",
+   "quote": "Client may designate representatives who shall, upon reasonable notice to CRO, have access to and shall be permitted to review all documents, information, data and/or materials specifically related to the conduct of the projects covered by the Addenda",
+   "confidence": "medium"
+  },
+  {
+   "contract_id": "c016",
+   "category": "Exclusivity",
+   "type": "false_alarm",
+   "quote": "The Parties hereby agree and confirm the exclusive distribution mechanism set forth in Section 10.1 hereof",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c017",
+   "category": "Termination For Convenience",
+   "type": "false_alarm",
+   "quote": "STW shall have the right to unilaterally terminate the provisions of this AGREEMENT related only to the Property, and not proceed further after the completion of any phase of the project and not incur any additional costs",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c018",
+   "category": "Termination For Convenience",
+   "type": "false_alarm",
+   "quote": "This Agreement shall remain in full force and effect until revoked by any party hereto in a signed writing provided to each other party hereto, and then only with respect to such revoking party",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c019",
+   "category": "Cap On Liability",
+   "type": "false_alarm",
+   "quote": "No party shall be  entitled to recover lost profits or benefit of the bargain damages",
+   "confidence": "high"
+  },
+  {
+   "contract_id": "c020",
+   "category": "Anti-Assignment",
+   "type": "missed",
+   "gold": "This Limited Power of Attorney shall bind and benefit the respective successors and assigns of the Adviser and FASC; provided, however, that FASC shall have no power or authority hereunder to appoint a successor or substitute attorney in fact for the Adviser or any Fund."
+  },
+  {
+   "contract_id": "c020",
+   "category": "Cap On Liability",
+   "type": "false_alarm",
+   "quote": "shall be limited only to the assets of the Fund on whose behalf FASC was acting pursuant to the authority granted hereunder",
+   "confidence": "medium"
+  },
+  {
+   "contract_id": "c020",
+   "category": "Termination For Convenience",
+   "type": "false_alarm",
+   "quote": "the powers and authorities herein granted may be revoked or terminated by the Adviser at any time provided that no such revocation or termination shall be effective until FASC has received actual notice of such revocation or termination in writing from the Adviser",
+   "confidence": "medium"
+  },
+  {
+   "contract_id": "c021",
+   "category": "Cap On Liability",
+   "type": "false_alarm",
+   "quote": "provided, however, that such reimbursement shall not exceed $55,000",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c024",
+   "category": "Cap On Liability",
+   "type": "false_alarm",
+   "quote": "The penalty, however, shall not exceed 5% of the total value of the goods involved in the late delivery",
+   "confidence": "medium"
+  },
+  {
+   "contract_id": "c025",
+   "category": "Uncapped Liability",
+   "type": "false_alarm",
+   "quote": "Nothing in this Clause shall exclude or restrict the liability of either Party arising out of fraud, fraudulent misrepresentation or fraudulent  concealment",
+   "confidence": "medium"
+  },
+  {
+   "contract_id": "c028",
+   "category": "Governing Law",
+   "type": "missed",
+   "gold": "The terms of the Governing Law and Dispute Resolution provisions of the Distribution Agreement will apply to this Addendum."
+  },
+  {
+   "contract_id": "c028",
+   "category": "Termination For Convenience",
+   "type": "false_alarm",
+   "quote": "This Addendum may be terminated at any time by either Party in accordance with the termination provisions of the Distribution Agreement",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c030",
+   "category": "Cap On Liability",
+   "type": "false_alarm",
+   "quote": "provided all such questions are raised with Diplomat within two years of the date of KI Inc's receipt of the statement or payment in question",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c037",
+   "category": "Cap On Liability",
+   "type": "false_alarm",
+   "quote": "which losses shall include only the direct losses  and reasonable expenses incurred in resolving such dispute (including reasonable attorney fees)",
+   "confidence": "medium"
+  },
+  {
+   "contract_id": "c038",
+   "category": "Audit Rights",
+   "type": "false_alarm",
+   "quote": "(f) Distributor's record-keeping obligations, set forth In the \"Audit\" provision herein, shall apply equally to Distributor's representations and warranties In this section, Cisco's audit rights, as set forth herein, and Distributor's compliance with the Applicable Laws;",
+   "confidence": "low"
+  }
+ ],
+ "micro": {
+  "tp": 107,
+  "fp": 23,
+  "fn": 4,
+  "tn": 266,
+  "detected_ungrounded": 0,
+  "findings": 150,
+  "findings_correct": 120,
+  "gold_spans": 147,
+  "gold_spans_hit": 118,
+  "detection": {
+   "precision": 0.823076923076923,
+   "recall": 0.963963963963964,
+   "f1": 0.8879668049792531
+  },
+  "grounded_detection": {
+   "precision": 0.823076923076923,
+   "recall": 0.963963963963964,
+   "f1": 0.8879668049792531
+  },
+  "finding_precision": 0.8,
+  "span_recall": 0.8027210884353742,
+  "weighted_error_cost": 35
+ },
+ "confidence_calibration": {
+  "high": {
+   "correct": 102,
+   "total": 108,
+   "precision": 0.9444444444444444
+  },
+  "low": {
+   "correct": 5,
+   "total": 19,
+   "precision": 0.2631578947368421
+  },
+  "medium": {
+   "correct": 13,
+   "total": 23,
+   "precision": 0.5652173913043478
+  }
+ },
+ "guardrails": {
+  "dropped_unverified_quote": 0,
+  "dropped_unknown_category": 0,
+  "reanchored": 2,
+  "kept": 150
+ },
+ "calls": 40,
+ "cost_usd": 0.0992,
+ "errors": [],
+ "wall_s": 56.7,
+ "provider": "claude",
+ "model": "haiku",
+ "split": "dev",
+ "prompt_version": "extract-v2",
+ "contracts": 40
+}

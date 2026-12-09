@@ -1,0 +1,1099 @@
+{
+ "per_category": {
+  "Governing Law": {
+   "findings": 40,
+   "findings_correct": 30,
+   "gold_spans": 31,
+   "gold_spans_hit": 30,
+   "tp": 30,
+   "fn": 1,
+   "fp": 3,
+   "tn": 6,
+   "detection": {
+    "precision": 0.9090909090909091,
+    "recall": 0.967741935483871,
+    "f1": 0.9374999999999999
+   },
+   "finding_precision": 0.75,
+   "span_recall": 0.967741935483871,
+   "weighted_error_cost": 5
+  },
+  "Anti-Assignment": {
+   "findings": 80,
+   "findings_correct": 32,
+   "gold_spans": 38,
+   "gold_spans_hit": 37,
+   "tp": 26,
+   "fp": 6,
+   "tn": 8,
+   "fn": 0,
+   "detection": {
+    "precision": 0.8125,
+    "recall": 1.0,
+    "f1": 0.896551724137931
+   },
+   "finding_precision": 0.4,
+   "span_recall": 0.9736842105263158,
+   "weighted_error_cost": 6
+  },
+  "Cap On Liability": {
+   "findings": 19,
+   "findings_correct": 3,
+   "gold_spans": 19,
+   "gold_spans_hit": 4,
+   "tn": 25,
+   "tp": 6,
+   "detected_ungrounded": 4,
+   "fn": 3,
+   "fp": 6,
+   "detection": {
+    "precision": 0.5,
+    "recall": 0.6666666666666666,
+    "f1": 0.5714285714285715
+   },
+   "finding_precision": 0.15789473684210525,
+   "span_recall": 0.21052631578947367,
+   "weighted_error_cost": 18
+  },
+  "Uncapped Liability": {
+   "findings": 24,
+   "findings_correct": 1,
+   "gold_spans": 3,
+   "gold_spans_hit": 1,
+   "fp": 12,
+   "tn": 25,
+   "tp": 2,
+   "detected_ungrounded": 1,
+   "fn": 1,
+   "detection": {
+    "precision": 0.14285714285714285,
+    "recall": 0.6666666666666666,
+    "f1": 0.23529411764705882
+   },
+   "finding_precision": 0.041666666666666664,
+   "span_recall": 0.3333333333333333,
+   "weighted_error_cost": 17
+  },
+  "Termination For Convenience": {
+   "findings": 29,
+   "findings_correct": 6,
+   "gold_spans": 12,
+   "gold_spans_hit": 6,
+   "fp": 12,
+   "tp": 7,
+   "detected_ungrounded": 2,
+   "tn": 17,
+   "fn": 4,
+   "detection": {
+    "precision": 0.3684210526315789,
+    "recall": 0.6363636363636364,
+    "f1": 0.4666666666666667
+   },
+   "finding_precision": 0.20689655172413793,
+   "span_recall": 0.5,
+   "weighted_error_cost": 28
+  },
+  "Change Of Control": {
+   "findings": 20,
+   "findings_correct": 5,
+   "gold_spans": 9,
+   "gold_spans_hit": 6,
+   "tp": 6,
+   "fp": 11,
+   "tn": 22,
+   "fn": 1,
+   "detected_ungrounded": 1,
+   "detection": {
+    "precision": 0.35294117647058826,
+    "recall": 0.8571428571428571,
+    "f1": 0.5
+   },
+   "finding_precision": 0.25,
+   "span_recall": 0.6666666666666666,
+   "weighted_error_cost": 15
+  },
+  "Non-Compete": {
+   "findings": 42,
+   "findings_correct": 0,
+   "gold_spans": 3,
+   "gold_spans_hit": 0,
+   "fp": 19,
+   "tn": 19,
+   "tp": 2,
+   "detected_ungrounded": 2,
+   "fn": 0,
+   "detection": {
+    "precision": 0.09523809523809523,
+    "recall": 1.0,
+    "f1": 0.17391304347826084
+   },
+   "finding_precision": 0.0,
+   "span_recall": 0.0,
+   "weighted_error_cost": 19
+  },
+  "Exclusivity": {
+   "findings": 57,
+   "findings_correct": 6,
+   "gold_spans": 12,
+   "gold_spans_hit": 7,
+   "fp": 18,
+   "tp": 6,
+   "tn": 16,
+   "detected_ungrounded": 1,
+   "fn": 0,
+   "detection": {
+    "precision": 0.25,
+    "recall": 1.0,
+    "f1": 0.4
+   },
+   "finding_precision": 0.10526315789473684,
+   "span_recall": 0.5833333333333334,
+   "weighted_error_cost": 18
+  },
+  "Renewal Term": {
+   "findings": 18,
+   "findings_correct": 7,
+   "gold_spans": 7,
+   "gold_spans_hit": 7,
+   "fp": 8,
+   "tn": 25,
+   "tp": 7,
+   "fn": 0,
+   "detection": {
+    "precision": 0.4666666666666667,
+    "recall": 1.0,
+    "f1": 0.6363636363636364
+   },
+   "finding_precision": 0.3888888888888889,
+   "span_recall": 1.0,
+   "weighted_error_cost": 8
+  },
+  "Audit Rights": {
+   "findings": 19,
+   "findings_correct": 8,
+   "gold_spans": 13,
+   "gold_spans_hit": 10,
+   "tp": 7,
+   "tn": 24,
+   "fp": 7,
+   "fn": 2,
+   "detection": {
+    "precision": 0.5,
+    "recall": 0.7777777777777778,
+    "f1": 0.6086956521739131
+   },
+   "finding_precision": 0.42105263157894735,
+   "span_recall": 0.7692307692307693,
+   "weighted_error_cost": 11
+  }
+ },
+ "cases": [
+  {
+   "contract_id": "c001",
+   "category": "Uncapped Liability",
+   "type": "false_alarm",
+   "quote": "5.2 Removal of SONY Trademarks     Except as expressly permitted by Section 5.5 or as otherwise agreed by SONY in writing, Purchaser shall either remove, cover  (i.e., sticker) or obliterate SONY Branding visible to the unaided human eye from all SRAM Products and product literature whether (a) tran",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c001",
+   "category": "Termination For Convenience",
+   "type": "false_alarm",
+   "quote": "9.8 Further Assurances     From time to time, as and when requested by either Party, the other Party will execute and deliver, or cause to be executed and  delivered, all such documents and instruments, make such other deliveries and take such other actions as may be reasonably necessary to  consumm",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c001",
+   "category": "Non-Compete",
+   "type": "false_alarm",
+   "quote": "1.4 Licensed Patent(s)     The term \"Licensed Patent\" or \"Licensed Patents\" means any patent or patents issued at any time in any country (including  any inventor's certificates, extension, reissued, renewal and reexamined patents), which (1) is based on any invention made on or prior to the  Effect",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c001",
+   "category": "Exclusivity",
+   "type": "false_alarm",
+   "quote": "SONY retains the right to sue and collect damages for any past infringement of the  Transferred Patents, provided that SONY obtains PURCHASER's written consent prior to making any infringement claim or allegation or filing any  action, suit, litigation or proceeding that could affect the Transferred",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c001",
+   "category": "Renewal Term",
+   "type": "false_alarm",
+   "quote": "1.4 Licensed Patent(s)     The term \"Licensed Patent\" or \"Licensed Patents\" means any patent or patents issued at any time in any country (including  any inventor's certificates, extension, reissued, renewal and reexamined patents), which (1) is based on any invention made on or prior to the  Effect",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c002",
+   "category": "Uncapped Liability",
+   "type": "false_alarm",
+   "quote": "5.6 Return of Property. On the termination of the Contractor's engagement, the Contractor shall return to Emerald all property belonging to Emerald in the Contractor's possession or control. Notwithstanding the foregoing, the Contractor will be entitled to keep and retain his or her laptop computer,",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c002",
+   "category": "Change Of Control",
+   "type": "false_alarm",
+   "quote": "(e) \"Change of control\" means: (i) a person other than the current control person or persons of the Company (as that term is defined in the Securities Act (British Columbia) or other applicable securities legislation) becomes a control person of the Company; or (ii) a majority of the directors elect",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c002",
+   "category": "Non-Compete",
+   "type": "false_alarm",
+   "quote": "3.4 Other Boards, Charities and Business Activities. The Contractor's performance of personal, business or charitable activities or service on any boards of any private or public companies, shall be deemed not to be preventing the Contractor from meeting his or her obligations to Emerald hereunder, ",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c002",
+   "category": "Exclusivity",
+   "type": "false_alarm",
+   "quote": "8.4 Governing Law and Attornment. This Agreement will be governed by and construed inaccordance with the laws of British Columbia and the federal laws of Canada applicable in British Columbia, and the parties irrevocably submit to and accept generally and unconditionally the exclusive jurisdiction o",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c003",
+   "category": "Cap On Liability",
+   "type": "wrong_citation",
+   "quote": "13.4 The ebix Insurance Center shall be operational and fully functionally at least ninety nine percent (99.0%) of the time during the Term, without taking into account scheduled downtime and maintenance which shall not exceed in the aggregate, one (1) hour in any one (1) month period. In the event ",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c003",
+   "category": "Uncapped Liability",
+   "type": "false_alarm",
+   "quote": "12.   CONFIDENTIALITY\n\n12.1  The parties may from time to time receive from one another certain       information that is proprietary or confidential to the disclosing party,       including the About Confidential Information and the ebix Confidential       Information (collectively, the \"Confidenti",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c003",
+   "category": "Termination For Convenience",
+   "type": "wrong_citation",
+   "quote": "6\n\n      the About Customer data (except to the extent that it is duplicative of       About User data and as hereinafter provided). Upon request by About, ebix       shall provide About with About Customer Data in the aggregated form, which       aggregated form shall be jointly owned by ebix and A",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c003",
+   "category": "Renewal Term",
+   "type": "false_alarm",
+   "quote": "8\n\n      receiving party; (iv) rightfully received the receiving party from a third       party without confidentiality; or (v) is required to be disclosed under       operation of law or administrative process. Upon expiration or termination       of this Agreement for any reason, each party will p",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c004",
+   "category": "Governing Law",
+   "type": "missed",
+   "gold": "The Joint Venturers declare that in entering into this      Agreement, they have contracted with reference to the laws of the      Commonwealth of Pennsylvania, and the construction and interpretation of      the terms and provisions of this Agreement shall be interpreted and      construed under th"
+  },
+  {
+   "contract_id": "c004",
+   "category": "Change Of Control",
+   "type": "false_alarm",
+   "quote": "(a)  The purchase of Products for resale;           (b)  The acquisition of a license(s) permitting the use of selected                images in the Products;           (c)  The sale and distribution of the Products to retailers and                distributors; and,           (d)  The transaction of",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c005",
+   "category": "Governing Law",
+   "type": "false_alarm",
+   "quote": "1\n\n\n\n\n\n  5. Master Framework Agreement. This Amendment is governed by the Master Framework Agreement, including, without limitation, the provisions of Sections 4 (Confidentiality) and 6 (Miscellaneous) of the Master Framework Agreement.",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c005",
+   "category": "Anti-Assignment",
+   "type": "false_alarm",
+   "quote": "Exhibit 10.1 NON-COMPETITION AGREEMENT AMENDMENT NO. 1   This NON-COMPETITION AGREEMENT AMENDMENT NO. 1 (this \"Amendment\") is entered into as of August 16, 2017, by and between VIVINT SOLAR, INC., a Delaware corporation (together with its successors and permitted assigns, \"Vivint Solar\"), and VIVINT",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c005",
+   "category": "Change Of Control",
+   "type": "false_alarm",
+   "quote": "WHEREAS, Vivint Solar and Vivint are affiliate business entities, under the common control and ownership of 313 Acquisition, LLC, a Delaware limited liability company.",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c005",
+   "category": "Non-Compete",
+   "type": "false_alarm",
+   "quote": "Exhibit 10.1 NON-COMPETITION AGREEMENT AMENDMENT NO. 1   This NON-COMPETITION AGREEMENT AMENDMENT NO. 1 (this \"Amendment\") is entered into as of August 16, 2017, by and between VIVINT SOLAR, INC., a Delaware corporation (together with its successors and permitted assigns, \"Vivint Solar\"), and VIVINT",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c007",
+   "category": "Uncapped Liability",
+   "type": "false_alarm",
+   "quote": "4. Termination. The Company may terminate the Consultation Period at any time for Cause (as defined below). In the event of such termination, the Consultant shall be entitled to payment hereunder and for expenses paid or incurred prior to the effective date of termination. Such payments shall consti",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c007",
+   "category": "Non-Compete",
+   "type": "false_alarm",
+   "quote": "8. Other Agreements; Warranty.\n\n8.1 The Consultant hereby represents that, except as the Consultant has disclosed in writing to the Company, the Consultant is not bound by the terms of any agreement with any third party to refrain from using or disclosing any trade secret or confidential or propriet",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c007",
+   "category": "Exclusivity",
+   "type": "false_alarm",
+   "quote": "(d) The Consultant agrees that all files, documents, letters, memoranda, reports, records, data, sketches, drawings, models, laboratory notebooks, program listings, computer equipment or devices, computer programs or other written, photographic, or other tangible material containing Proprietary Info",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c007",
+   "category": "Audit Rights",
+   "type": "false_alarm",
+   "quote": "9.3 In the performance of the services, the Consultant has the authority to control and direct the performance of the details of the services, the Company being interested only in the results obtained. However, the services contemplated by the Agreement must meet the Company's standards and approval",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c008",
+   "category": "Cap On Liability",
+   "type": "missed",
+   "gold": "EXCEPT WITH RESPECT TO CONTRACTOR'S OBLIGATIONS PURSUANT TO PARAGRAPH 9 HEREOF, CONTRACTOR'S MAXIMUM LIABILITY TO COMPANY ARISING FOR ANY REASON RELATING TO CONTRACTOR'S PERFORMANCE OF SERVICES UNDER A STATEMENT OF WORK SHALL BE LIMITED TO THE AMOUNT OF FEES PAID TO CONTRACTOR FOR THE PERFORMANCE OF"
+  },
+  {
+   "contract_id": "c008",
+   "category": "Uncapped Liability",
+   "type": "wrong_citation",
+   "quote": "Notwithstanding the foregoing, Confidential Information does not include information which: (i) is or becomes publicly known through no wrongful act of Contractor; or (ii) is independently developed by Contractor without benefit of Company's",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c008",
+   "category": "Termination For Convenience",
+   "type": "wrong_citation",
+   "quote": "(a) EXCEPT WITH RESPECT TO CONTRACTOR'S OBLIGATIONS PURSUANT TO PARAGRAPH 9 HEREOF, CONTRACTOR'S MAXIMUM LIABILITY TO COMPANY ARISING FOR ANY REASON RELATING TO CONTRACTOR'S PERFORMANCE OF SERVICES UNDER A STATEMENT OF WORK SHALL BE LIMITED TO THE AMOUNT OF FEES PAID TO CONTRACTOR FOR THE PERFORMANC",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c008",
+   "category": "Non-Compete",
+   "type": "false_alarm",
+   "quote": "Page 9 of 10\n\n\n\n\n\nrelating to: (a) this Agreement and/or any amendments and addenda hereto, or the breach, invalidity or termination hereof; (b) any previous or subsequent agreement between the parties; and/or (c) any other relationship, transaction or dealing between the parties (collectively the \"",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c008",
+   "category": "Exclusivity",
+   "type": "false_alarm",
+   "quote": "shall remain the sole and exclusive property of Contractor and Company shall not resell or make use of said property in any other manner other than in connection with the software Company receives under this Agreement. (c) To the extent that Contractor incorporates any of Contractor's Information in",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c009",
+   "category": "Uncapped Liability",
+   "type": "false_alarm",
+   "quote": "1   Note: Exhibit \"A\" is a reflection of the contract and all amendments as of the amendment effective date.     GAS TRANSPORTATION AGREEMENT (For Use under FT-A Rate Schedule)   EXHIBIT \"B\"   TO GAS TRANSPORTATION AGREEMENT DATED November 1, 2002 BETWEEN TENNESSEE GAS PIPELINE COMPANY AND LOUISVILL",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c009",
+   "category": "Termination For Convenience",
+   "type": "false_alarm",
+   "quote": "1   Note: Exhibit \"A\" is a reflection of the contract and all amendments as of the amendment effective date.     GAS TRANSPORTATION AGREEMENT (For Use under FT-A Rate Schedule)   EXHIBIT \"B\"   TO GAS TRANSPORTATION AGREEMENT DATED November 1, 2002 BETWEEN TENNESSEE GAS PIPELINE COMPANY AND LOUISVILL",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c009",
+   "category": "Change Of Control",
+   "type": "false_alarm",
+   "quote": "ARTICLE XIV - ASSIGNMENTS   14.1 Either Party may assign or pledge this Agreement and all rights and obligations hereunder under the provisions of any mortgage, deed of trust, indenture, or other instrument which it has executed or may execute hereafter as security for indebtedness. Either Party may",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c009",
+   "category": "Non-Compete",
+   "type": "false_alarm",
+   "quote": "15.2 If any provision of this Agreement is declared null and void, or voidable, by a court of competent jurisdiction, then that provision will be considered severable at either Party's option; and if the severability option is exercised, the remaining provisions of the Agreement shall remain in full",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c010",
+   "category": "Cap On Liability",
+   "type": "missed",
+   "gold": "GINARES  agrees that the sole and exclusive remedy for money damages related to this Agreement and the transactions contemplated hereby shall be the rights to indemnification set forth in this Section 9."
+  },
+  {
+   "contract_id": "c010",
+   "category": "Termination For Convenience",
+   "type": "missed",
+   "gold": "The Parties may terminate its performance of related obligations under this Agreement within thirty (30) days of receipt by the Party of written termination notice."
+  },
+  {
+   "contract_id": "c010",
+   "category": "Change Of Control",
+   "type": "false_alarm",
+   "quote": "COOPERATION AGREEMENT   THIS COOPERATION AGREEMENT (\"Agreement\") is signed this 5th day of January, 2015 (the \"Closing Date\"), by and between HPIL ENERGYTECH Inc., a Nevada (USA) corporation (hereafter \"HPIL ET\") and GINARES GROUP AG,  a private company domiciled in Switzerland (hereafter \"GINARES\")",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c010",
+   "category": "Exclusivity",
+   "type": "false_alarm",
+   "quote": "9. GINARES's Indemnity   9.1. HPIL ET shall indemnify, defend, and hold harmless GINARES  from, against and with respect to any claim, liability, obligations, loss, damage, assessment, judgment, cost and expense (including, without limitation, reasonable attorneys' and accountants' fees and costs an",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c010",
+   "category": "Renewal Term",
+   "type": "false_alarm",
+   "quote": "GINARES is an operating international Swiss holding corporation that provides global and independent renewable energy solutions, in particular related to its NCT technology (Natural Conversion Technology), a catalytic conversion compression to convert general organic waste (MSW - Municipal Solid Was",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c011",
+   "category": "Cap On Liability",
+   "type": "missed",
+   "gold": "Neither Party shall be liable to the other for special, incidental, or          consequential damages, even if such Party has been advised of the          possibility of such damages."
+  },
+  {
+   "contract_id": "c011",
+   "category": "Termination For Convenience",
+   "type": "missed",
+   "gold": "Either party wishing to terminate          the Agreement must give written notice to the other party at least          thirty (30) days prior to the desired date of termination."
+  },
+  {
+   "contract_id": "c011",
+   "category": "Change Of Control",
+   "type": "missed",
+   "gold": "This Agreement shall terminate in the event of a significant change in          the management or ownership of mPhase or in the event mPhase is the          subject of any bankruptcy proceedings."
+  },
+  {
+   "contract_id": "c011",
+   "category": "Audit Rights",
+   "type": "false_alarm",
+   "quote": "9.       mPhase agrees to allow Lucent to inspect the Approved Uses bearing the          Lucent Co-Branding Logo, to ensure that those uses reviewed and          approved pursuant to the procedure set forth in Schedule B continue to          be in compliance with the terms of this Agreement.",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c012",
+   "category": "Cap On Liability",
+   "type": "wrong_citation",
+   "quote": "21. Force Majeure\n\nNeither party will hold the other liable for failure to comply with any of the terms or conditions of this Agreement when such failure to  comply has been caused by fire, weather, labor dispute, strike, war, insurrection, terrorism, government restriction or acts of God beyond the",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c012",
+   "category": "Termination For Convenience",
+   "type": "false_alarm",
+   "quote": "c)  Sole right to disapprove any driver selected by Vendor for any reason. The driver for these events will be John Heinricy.",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c012",
+   "category": "Exclusivity",
+   "type": "false_alarm",
+   "quote": "6. Grant of License\n\nEach party shall have a non-exclusive, royalty free, non-transferable license to use the name, logo, any item used in connection with that  name or logo, and the registered symbols and trademarks of the other party (the \"Trademarks\") only for the purposes set forth in this Agree",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c012",
+   "category": "Renewal Term",
+   "type": "false_alarm",
+   "quote": "1. Term\n\nThe term of this Agreement (the \"Term\") shall commence on the Effective Date and conclude on October 31, 2010, unless renewed by  agreement or sooner terminated in accordance with this Agreement.",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c013",
+   "category": "Termination For Convenience",
+   "type": "missed",
+   "gold": "Either party may terminate this Agreement prior to expiration of the Term: (i) upon thirty (30) days prior written notice, or (ii) immediately upon written notice to the other party if: (a) the other party declares or a petition is filed in any court for insolvency or bankruptcy and such petition is"
+  },
+  {
+   "contract_id": "c013",
+   "category": "Non-Compete",
+   "type": "false_alarm",
+   "quote": "A party's failure to assert any right or remedy shall not constitute a waiver of that right or remedy. No waiver by either party of any default shall be deemed as a waiver of prior or subsequent default of the same or other provisions of this Agreement.   9.3. Severability. In the event that a court",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c013",
+   "category": "Exclusivity",
+   "type": "false_alarm",
+   "quote": "and   WHEREAS, DSS desires to retain Developer for the purpose of assisting DSS in developing an Android software application to be included as part of DSS's AuthentiGuard\u00ae Technology suite, and DSS is willing to grant Developer a non-exclusive, limited and non-transferable license for purposes of s",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c014",
+   "category": "Cap On Liability",
+   "type": "wrong_citation",
+   "quote": "CRO agrees to perform the specific tasks set forth in the Project-specific Addenda in a professional manner, in strict accordance with the terms and conditions contained herein, relevant professional standards including in accordance with the Protocol and applicable amendments and ICH GCP Guidelines",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c014",
+   "category": "Non-Compete",
+   "type": "false_alarm",
+   "quote": "Exhibit 10.12 Certain identified information has been excluded because it is both not material and would likely cause competitive harm if publicly disclosed.",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c014",
+   "category": "Exclusivity",
+   "type": "false_alarm",
+   "quote": "6.0 Inventions and Proprietary Information 6.1 CRO agrees that during the term of this Agreement and for a period of three years thereafter: (a) to disclose and assign to Client as its exclusive property all inventions and technical or business innovations specifically derived from the work assigned",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c014",
+   "category": "Audit Rights",
+   "type": "false_alarm",
+   "quote": "h) not to divulge or make known to any person, firm, or corporation any of the methods, processes, formulae, discoveries, or inventions, and not, in any manner whatsoever, divulge, publish or otherwise reveal, either directly or indirectly, any knowledge of inventions or devices which CRO may come i",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c016",
+   "category": "Governing Law",
+   "type": "false_alarm",
+   "quote": "The Parties hereby agree and confirm the exclusive distribution mechanism set forth in Section 10.1 hereof. All terms and conditions for [***]will be governed by this Agreement. Any and all [***]set forth in Section 5.15 of the China JV Operating Agreement.",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c016",
+   "category": "Uncapped Liability",
+   "type": "missed",
+   "gold": "EXCEPT FOR LIABILITY ARISING FROM BREACHES OF A PARTY'S CONFIDENTIALITY OBLIGATIONS CONTAINED IN THE NON-DISCLOSURE CLAUSE IN SECTION 12.17 OF THE CHINA JV OPERATING AGREEMENT, BREACHES OF LICENSE GRANTS CONTAINED HEREIN, AND EXCEPT FOR AMOUNTS PAYABLE TO THIRD PARTIES TO FULFILL INDEMNITY OBLIGATIO"
+  },
+  {
+   "contract_id": "c016",
+   "category": "Termination For Convenience",
+   "type": "false_alarm",
+   "quote": "2.4 Rescheduling and Cancellation   The Company may not [***]any portion of an accepted [***]unless the Supplier fails to fulfill any material term of such accepted [***]. The Suppliers shall at all times use prudent material planning practices, including by way of example, [***]. The Company [***]w",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c016",
+   "category": "Exclusivity",
+   "type": "false_alarm",
+   "quote": "The Parties hereby agree and confirm the exclusive distribution mechanism set forth in Section 10.1 hereof. All terms and conditions for [***]will be governed by this Agreement. Any and all [***]set forth in Section 5.15 of the China JV Operating Agreement.",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c017",
+   "category": "Anti-Assignment",
+   "type": "false_alarm",
+   "quote": "STW agrees to coordinate reasonably with COFS with respect to location of any new wells, roadways, power infrastructure, and other improvements that are to be constructed or used on the Property. COFS shall provide STW rent free site leases for the commercially reasonable amounts of surface area req",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c017",
+   "category": "Termination For Convenience",
+   "type": "false_alarm",
+   "quote": "The Parties agree that each Party will comply with all applicable federal, state, and local laws and any applicable ordinances, rules, orders, and regulations of any of the authorities having jurisdiction in carrying out its duties and obligations hereunder. However, nothing contained in this AGREEM",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c017",
+   "category": "Non-Compete",
+   "type": "false_alarm",
+   "quote": "This AGREEMENT is controlled by the laws of the State of Texas, and venue for any actions brought to enforce this AGREEMENT shall be brought exclusively in a court of competent jurisdiction in Pecos County, Texas.   19.  Authority. The Parties executing this AGREEMENT represent that they have full a",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c017",
+   "category": "Exclusivity",
+   "type": "false_alarm",
+   "quote": "This AGREEMENT is controlled by the laws of the State of Texas, and venue for any actions brought to enforce this AGREEMENT shall be brought exclusively in a court of competent jurisdiction in Pecos County, Texas.   19.  Authority. The Parties executing this AGREEMENT represent that they have full a",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c017",
+   "category": "Audit Rights",
+   "type": "missed",
+   "gold": "allow COFS or its authorized representatives to enter upon the premises at reasonable times to be arranged in advance of entry"
+  },
+  {
+   "contract_id": "c019",
+   "category": "Uncapped Liability",
+   "type": "false_alarm",
+   "quote": "provided, however, that any liability for failure to comply with this Agreement shall  survive any such termination. Notwithstanding the foregoing, each Section hereof (other than Sections 1 through 6 (inclusive) hereof) shall  survive indefinitely following the termination of this Agreement.     12",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c019",
+   "category": "Change Of Control",
+   "type": "false_alarm",
+   "quote": "An amount equal to any termination or similar fee received by Purchaser, including, without limitation, any such fee  paid by the Company or any affiliate, associate, or related party of the Company pursuant to a merger agreement or otherwise, or portion thereof  remaining after making or confirming",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c019",
+   "category": "Exclusivity",
+   "type": "false_alarm",
+   "quote": "of the corporate veil, by or through a claim by or on behalf of Purchaser against any Non- Recourse Party, by the enforcement of any assessment or by any legal or equitable proceeding, by virtue of any statute, regulation or applicable  law, or otherwise. Nothing set forth in this Agreement shall co",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c020",
+   "category": "Uncapped Liability",
+   "type": "false_alarm",
+   "quote": "The Adviser hereby agrees to indemnify and save harmless FASC and its trustees, officers and employees (each of the foregoing an \"Indemnified Party\" and collectively the \"Indemnified Parties\") against and from any and all losses, obligations, penalties, actions, judgments and suits and other costs, ",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c020",
+   "category": "Change Of Control",
+   "type": "false_alarm",
+   "quote": "me is hereinafter referred to as the \"Services Agreement\"), may deem necessary or reasonably desirable, related to the acquisition, disposition and/or reinvestment of the funds and assets of a Fund in accordance with Adviser's supervision of the investment, sale and reinvestment of the funds and ass",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c021",
+   "category": "Cap On Liability",
+   "type": "false_alarm",
+   "quote": "The Company shall reimburse the White Hat Parties for their out-of-pocket expenses, including the fees and expenses of counsel, incurred in connection with their engagement with the Company, the Nominations and the negotiation of, and all matters arising under this Agreement; provided, however, that",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c021",
+   "category": "Termination For Convenience",
+   "type": "false_alarm",
+   "quote": "sole and exclusive benefit of the parties hereto and their respective successors and assigns, and for the benefit of no other person or entity. (e) Counterparts. This Agreement may be executed in any number of counterparts and by the Parties in separate counterparts, each of which when so executed s",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c021",
+   "category": "Non-Compete",
+   "type": "false_alarm",
+   "quote": "Accordingly, it is agreed that each Party shall be entitled to temporary and permanent injunctive relief with respect to each and any breach or purported repudiation of this Agreement by the other and to specifically enforce strict adherence to this Agreement and the terms and provisions hereof agai",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c021",
+   "category": "Exclusivity",
+   "type": "false_alarm",
+   "quote": "sole and exclusive benefit of the parties hereto and their respective successors and assigns, and for the benefit of no other person or entity. (e) Counterparts. This Agreement may be executed in any number of counterparts and by the Parties in separate counterparts, each of which when so executed s",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c021",
+   "category": "Audit Rights",
+   "type": "false_alarm",
+   "quote": "Except as otherwise contemplated in this Agreement, at all times during the period commencing on the date hereof and ending on the date that is thirty (30) days prior to expiration of the advance notice period for the submission by stockholders of director nominations for consideration at the 2021 A",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c023",
+   "category": "Termination For Convenience",
+   "type": "false_alarm",
+   "quote": "(e) In the event that any one or more provisions of this Agreement shall for any reason be held invalid, illegal or unenforceable in any respect, by any court of competent jurisdiction, such invalidity, illegality or unenforceability shall not affect any other provisions of this Agreement and the Pa",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c023",
+   "category": "Change Of Control",
+   "type": "false_alarm",
+   "quote": "Purchase Agreement: The Excess MSR Acquisition and Recapture Agreement to be entered into by Cherry Hill, as purchaser, and Freedom Mortgage, as seller, substantially in the form of Exhibit A attached hereto.",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c023",
+   "category": "Non-Compete",
+   "type": "false_alarm",
+   "quote": "(e) In the event that any one or more provisions of this Agreement shall for any reason be held invalid, illegal or unenforceable in any respect, by any court of competent jurisdiction, such invalidity, illegality or unenforceability shall not affect any other provisions of this Agreement and the Pa",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c024",
+   "category": "Cap On Liability",
+   "type": "false_alarm",
+   "quote": "3. GOODS AND COUNTRY OF ORIGIN: 4. Specific order: The products quantity, unit price, specifications, delivery time and transportation, specific content shall be subject to the purchase order issued by entrusted party which is commissioned the buyer. 5. PACKING: To be packed in new strong wooden cas",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c024",
+   "category": "Non-Compete",
+   "type": "false_alarm",
+   "quote": "17. FORCE MAJEURE: The Sellers shall not be held responsible for the delay in shipment or non-delivery, of the goods due to Force Majeure, which might occur during the process of manufacturing or in the course of loading or transit. The Sellers shall advise the Buyers immediately of the occurrence m",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c024",
+   "category": "Audit Rights",
+   "type": "false_alarm",
+   "quote": "3. GOODS AND COUNTRY OF ORIGIN: 4. Specific order: The products quantity, unit price, specifications, delivery time and transportation, specific content shall be subject to the purchase order issued by entrusted party which is commissioned the buyer. 5. PACKING: To be packed in new strong wooden cas",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c025",
+   "category": "Anti-Assignment",
+   "type": "false_alarm",
+   "quote": "15.6 Each party may terminate this Agreement if in the 12 months period immediately prior to such termination they fail to achieve the target annual  business levels set out in Schedule 2 of the Manufacturing Agreement between the Parties.     15.7 Each party may terminate this Agreement without lia",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c025",
+   "category": "Termination For Convenience",
+   "type": "false_alarm",
+   "quote": "Territory shall mean the world with the exception of the following countries which are expressly reserved by W2E: Spain, Italy and  Canada.     Working Day means any day that is not a Saturday, a Sunday or a bank or public holiday in England;     W2E Equipment means products, plant and equipment to ",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c025",
+   "category": "Non-Compete",
+   "type": "wrong_citation",
+   "quote": "21.10 Third Party Rights     A person who is not a party to this Agreement may not enforce any of its provisions under the Contracts (Rights of Third Parties) Act  1999.     21.11 Counterparts / Execution of Agreement     21.12 This Agreement may be entered into by the Parties in any number of count",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c025",
+   "category": "Exclusivity",
+   "type": "false_alarm",
+   "quote": "10. INTELLECTUAL PROPERTY RIGHTS     10.1 Except as expressly agreed otherwise in writing, all Intellectual Property Rights vested in a Party prior to the date of this Agreement shall  remain vested in that Party. Further, any improvements, enhancements, modifications or developments to a Party's in",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c025",
+   "category": "Renewal Term",
+   "type": "false_alarm",
+   "quote": "Group means, in relation to any company, that company and the following for the time being: (i) its Holding Company, (ii) its Subsidiaries  and (iii) the Subsidiaries of its Holding Company;     Holding Company has the meaning given in $1159 Companies Act 2006;     Intellectual Property Rights means",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c028",
+   "category": "Termination For Convenience",
+   "type": "false_alarm",
+   "quote": "3. Product Allocation. If for any reason, Xplore's production is not on schedule, Xplore may, at its sole and absolute discretion, allocate available inventory to Distributor and make shipments in accordance with Zebra's then current processes.",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c028",
+   "category": "Change Of Control",
+   "type": "false_alarm",
+   "quote": "(B) Distributor purchases Products from Zebra under the Distributor Agreement;\n\n(C)\u200b Zebra has recently completed the acquisition of Xplore, which transaction closed on August 14, 2018;",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c028",
+   "category": "Non-Compete",
+   "type": "false_alarm",
+   "quote": "Exhibit 10.2\n\nIN ACCORDANCE WITH ITEM 601(b) OF REGULATION S-K, CERTAIN IDENTIFIED INFORMATION (THE \"CONFIDENTIAL INFORMATION\") HAS BEEN EXCLUDED FROM THIS EXHIBIT BECAUSE IT IS BOTH (I) NOT MATERIAL AND (II) WOULD LIKELY CAUSE COMPETITIVE HARM IF PUBLICLY DISCLOSED. THE CONFIDENTIAL INFORMATION IS ",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c028",
+   "category": "Exclusivity",
+   "type": "false_alarm",
+   "quote": "ARTICLE II. DELIVERY OF PRODUCTS\n\n1. Shipping Terms. Notwithstanding anything to the contrary contained in the Distribution Agreement, and unless notified by Xplore otherwise, shipping terms for Xplore Products will be Delivery Duty Paid (DDP) INCOTERMS\u00ae 2010, whereby Distributor's price, includes a",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c029",
+   "category": "Change Of Control",
+   "type": "false_alarm",
+   "quote": "(b)      The Customer is solely responsible for the acquisition, use                   and results of any products or services not provided by MMMW,                   not withstanding any MMMW recommendation of or referral to                   such products or services.",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c029",
+   "category": "Exclusivity",
+   "type": "false_alarm",
+   "quote": "THE ATTACHED TERMS AND CONDITIONS ARE PART OF THIS AGREEMENT. THIS AGREEMENT IS THE SOLE AND EXCLUSIVE AGREEMENT BETWEEN THE PARTIES RELATING TO SERVICES FOR THE ABOVE ITEMS. THE \"Customer\" HAS READ THIS AGREEMENT, UNDERSTANDS IT AND AGREES TO BE BOUND BY IT.",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c029",
+   "category": "Renewal Term",
+   "type": "false_alarm",
+   "quote": "(d)      Renewal agreement shall be effective on the \"Effective Date\"                   if it is signed and returned to MMMW by the \"Effective Date.\"",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c029",
+   "category": "Audit Rights",
+   "type": "false_alarm",
+   "quote": "2 2.  TERM\n\n (a)   MMMW provided Customer with an all inclusive warranty for a period of           12 months commencing on the date of installation to include system           purchased by Customer from MMMW. Upon expiration of that 12 months,           MMMW affords the Customer the opportunity of a",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c030",
+   "category": "Uncapped Liability",
+   "type": "false_alarm",
+   "quote": "(c) Term. The term of the license hereby granted shall commence August 1, 1995 and continue until January 30, 2000, unless sooner terminated in the manner provided in the immediately succeeding sentence or as otherwise provided in this Agreement. Notwithstanding the foregoing, if the management of K",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c030",
+   "category": "Change Of Control",
+   "type": "false_alarm",
+   "quote": "(b) Merger. This Agreement supersedes any and all prior       written or oral agreements between the parties.",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c030",
+   "category": "Audit Rights",
+   "type": "missed",
+   "gold": "KI, Inc. and its duly-authorized representatives shall have the right, upon reasonable notice and at reasonable hours of the day, to visit the offices of Diplomat one time each calendar quarter for the purpose of examining said books of account and records, and all other documents and materials in t"
+  },
+  {
+   "contract_id": "c031",
+   "category": "Uncapped Liability",
+   "type": "false_alarm",
+   "quote": "6.9 Severability. In the event that any provision of this Agreement is held by a court of competent jurisdiction to be unenforceable because it is invalid or in conflict with any law of any relevant jurisdiction, the validity of the remaining provisions shall not be affected and the invalid provisio",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c031",
+   "category": "Termination For Convenience",
+   "type": "false_alarm",
+   "quote": "201 Isabella Street 201 Isabella Street Pittsburgh, PA 15212 Pittsburgh, PA 15212 Attn.: General Counsel Attn: General Counsel 6.6 No Agency. Nothing herein shall be deemed to constitute Licensor, on the one hand, or Licensee, on the other hand, as the agent or representative of the other, or as joi",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c031",
+   "category": "Non-Compete",
+   "type": "false_alarm",
+   "quote": "6.9 Severability. In the event that any provision of this Agreement is held by a court of competent jurisdiction to be unenforceable because it is invalid or in conflict with any law of any relevant jurisdiction, the validity of the remaining provisions shall not be affected and the invalid provisio",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c031",
+   "category": "Exclusivity",
+   "type": "false_alarm",
+   "quote": "1. GRANT AND SCOPE OF LICENSE. 1.1 Grant of License. Licensor on behalf of itself and its Affliates hereby grants to Licensee the limited licenses to use and have used the Licensed Mark: (i) for the Licensed Products as set forth on Schedule 2; and (ii) as set forth on Schedule 1, concerning agreeme",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c031",
+   "category": "Renewal Term",
+   "type": "false_alarm",
+   "quote": "Licensee shall execute any and all documents which Licensor may reasonably request in support of such registrations, and, at Licensor's request, Licensee shall provide use evidence, testimony, and documentation that may be required in any ex parte or inter partes administrative proceedings and prose",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c032",
+   "category": "Cap On Liability",
+   "type": "false_alarm",
+   "quote": "In addition, if necessary Auriemma shall be provided with superior hotel  suite accommodations and reimbursed for all reasonable dining expenses incurred while traveling to and attending any appearances or events.     (c) Berkshire shall give Auriemma as much advanced notice as possible for any requ",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c032",
+   "category": "Uncapped Liability",
+   "type": "false_alarm",
+   "quote": "3. EXCLUSIVITY. Auriemma expressly agrees and undertakes that:     a) The right to use the Auriemma Identification has not been previously granted nor will it be granted to anyone other than Berkshire  for use during the Contract Period within the Contract Territory in connection with the advertisem",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c032",
+   "category": "Termination For Convenience",
+   "type": "false_alarm",
+   "quote": "Upon the expiration or termination of this Agreement for any reason (i) all payments that have accrued  prior to the termination or expiration of this Agreement will be payable in full within thirty (30) days thereof, but any obligations to make further  payments due, or that may have come due, unde",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c032",
+   "category": "Non-Compete",
+   "type": "wrong_citation",
+   "quote": "Identification shall not include any reference to the University of Connecticut, UConn, the use of the University of Connecticut logos or  trademarks, Auriemma's position as head women's basketball coach for the University of Connecticut. If during the Contract Period Berkshire  desires to make refe",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c033",
+   "category": "Anti-Assignment",
+   "type": "false_alarm",
+   "quote": "EFFECTIVE DATE     means 18 May 2000;\n\n\"INTELLECTUAL      means patents, trade marks, service marks, trade names, PROPERTY RIGHTS\"   design rights (whether registrable or not), any applications                    for the foregoing, copyright and other assignable                    intellectual prope",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c033",
+   "category": "Termination For Convenience",
+   "type": "missed",
+   "gold": "XFN may terminate this Agreement by giving thirty (30) days written notice      to the CEIS."
+  },
+  {
+   "contract_id": "c033",
+   "category": "Non-Compete",
+   "type": "false_alarm",
+   "quote": "2.6  XFN and/or its Affiliates are entitled to publish or distribute content of      any third party where such content is similar to or competitive with the      Content.",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c034",
+   "category": "Cap On Liability",
+   "type": "false_alarm",
+   "quote": "- 5 -\n\n    6.    PHOTOGRAPH SHOOTS; PERSONAL APPEARANCES. Consolidated Artists  agrees, if requested by TPC, to make Ogle available for one (1) day on behalf  of TPC in each Contract Year during the Contract Period at times and places  mutually convenient to Ogle and TPC for the purpose of taking st",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c034",
+   "category": "Non-Compete",
+   "type": "false_alarm",
+   "quote": "2.    OGLE TO USE ENDORSED PRODUCT. Consolidated Artists agrees to cause Ogle to use the Endorsed Product during the Contract Period and throughout the Contract Territory whenever he is playing competitive golf or otherwise participating in golf clinics and outings.",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c035",
+   "category": "Anti-Assignment",
+   "type": "false_alarm",
+   "quote": "Exhibit 10.26\n\nAGENCY AGREEMENT\n\nTHIS AGENCY AGREEMENT, dated November 9, 2005 (\"Agreement\"), between General Electric Capital Corporation, a Delaware corporation (together with its successors and assigns, if any, \"Lessor\"), and Duckwall-Alco Stores, Inc., a Kansas corporation (the \"Company\"). Capit",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c037",
+   "category": "Change Of Control",
+   "type": "wrong_citation",
+   "quote": "NOW, THEREFORE, upon amicable consultation based on principles of equality, mutual benefit and complementary advantage, the Parties have  reached this Agreement as follows:     ARTICLE ONE DEFINITION     1.1 Unless otherwise referenced herein, each of the terms used herein shall have the meaning asc",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c037",
+   "category": "Exclusivity",
+   "type": "wrong_citation",
+   "quote": "8.2.2 one Party enters into a bankruptcy process, Party B's shareholder or equity structure changes (not including changes to Party B's  shareholder or equity structure due to the Exclusive Call Option Agreement and Equity Pledge Agreement dated between  Party B, Phoenix Online and other relevant pa",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c038",
+   "category": "Governing Law",
+   "type": "false_alarm",
+   "quote": "1. The Term of the Agreement is hereby extended to January 20, 2012 unless sooner terminated as provided for in the Agreement. If the Agreement expired prior to the Amendment Effective Date, any orders received and Products and Services purchased between the date of expiration and the Amendment Effe",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c038",
+   "category": "Anti-Assignment",
+   "type": "false_alarm",
+   "quote": "5.0 All capitalized terms not defined in this Amendment No. 3 shall have the meaning assigned to them in the Agreement. In the event of conflict between the terms of this Amendment No. 3 and the Agreement, the terms of this Amendment No. 3 shall prevail. All other terms and conditions of the Agreeme",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c038",
+   "category": "Cap On Liability",
+   "type": "false_alarm",
+   "quote": "(g) In no event shall Cisco be obligated under this Agreement to take any action or omit to take any action that Cisco believes, in good faith, would cause it to be In violation of any laws of the Territory(ies) identified in this Agreement or the Applicable Laws;",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c038",
+   "category": "Non-Compete",
+   "type": "false_alarm",
+   "quote": "Exhibit 10.39\n\nIN ACCORDANCE WITH ITEM 601(b) OF REGULATION S-K, CERTAIN IDENTIFIED INFORMATION (THE \"CONFIDENTIAL INFORMATION\") HAS BEEN EXCLUDED FROM THIS EXHIBIT BECAUSE IT IS BOTH (I) NOT MATERIAL AND (II) WOULD LIKELY CAUSE COMPETITIVE HARM IF PUBLICLY DISCLOSED. THE CONFIDENTIAL INFORMATION IS",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c038",
+   "category": "Exclusivity",
+   "type": "false_alarm",
+   "quote": "AMENDMENT NO. 3 TO THE NONEXCLUSIVE VALUE ADDED DISTRIBUTOR AGREEMENT\n\nThis Amendment No. 3 (\"Amendment No. 3\") to the Nonexclusive Value Added Distributor Agreement, as amended (\"Agreement''), by and between Cisco Systems, Inc. (\"Cisco\"), a California corporation having Its principal place of busin",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c038",
+   "category": "Renewal Term",
+   "type": "false_alarm",
+   "quote": "WHEREAS, Cisco and Distributor wish to renew and update certain terms and conditions in the Agreement regarding payment; and,",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c038",
+   "category": "Audit Rights",
+   "type": "false_alarm",
+   "quote": "(f) Distributor's record-keeping obligations, set forth In the \"Audit\" provision herein, shall apply equally to Distributor's representations and warranties In this section, Cisco's audit rights, as set forth herein, and Distributor's compliance with the Applicable Laws;",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c039",
+   "category": "Cap On Liability",
+   "type": "false_alarm",
+   "quote": "7    CONSIDERATION  TO  PROVIDER\n\nSeven hundred fifty thousand (750,000) shares of Kingdom Connect, Inc. Series A Preferred Stock.  Such stock issued assuming ten million (10,000,000) shares total issued and outstanding and to be adjusted accordingly to represent the same percentage should a differe",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c039",
+   "category": "Uncapped Liability",
+   "type": "false_alarm",
+   "quote": "Notwithstanding the foregoing, either party may assign this Agreement, without the prior consent of the other party, to any person, partnership, firm or corporation affiliated by common ownership with the assigning party, acquiring all or substantially all of such party's assets or, in the case of P",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c039",
+   "category": "Termination For Convenience",
+   "type": "false_alarm",
+   "quote": "10   SEVERABILITY\n\nShould any part of this Agreement for any reason be declared invalid by order of any court or regulatory agency, such order shall not affect the validity of any remaining portion, which shall remain in force and effect as if this Agreement had been executed with the invalid portio",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c039",
+   "category": "Non-Compete",
+   "type": "false_alarm",
+   "quote": "Any award rendered by the arbitrator shall be binding and enforceable by any party to the arbitration and judgment shall be rendered upon it in a court of competent subject matter jurisdiction located in New York.",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c040",
+   "category": "Cap On Liability",
+   "type": "wrong_citation",
+   "quote": "12. FORCE MAJEURE   Neither party will be liable for, or will be considered to be in breach of or default under this Agreement on account of, any delay or failure to perform as required by this Agreement as a result of any causes or conditions that are beyond such Party's reasonable control and that",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c040",
+   "category": "Uncapped Liability",
+   "type": "false_alarm",
+   "quote": "10. PUBLICITY   The Parties agree that all publicity and public announcements concerning the formation and existence of this Agreement shall be jointly planned and coordinated by and among the Parties. Neither party shall disclose any of the specific terms of this Agreement to any third party withou",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c040",
+   "category": "Non-Compete",
+   "type": "false_alarm",
+   "quote": "that because of the opportunities and support so provided to Recipient and because of Recipient's access to Discloser' confidential information and trade secrets, Recipient would be in a unique position to divert business from Discloser and to commit irreparable damage to Discloser were Recipient to",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "c040",
+   "category": "Exclusivity",
+   "type": "false_alarm",
+   "quote": "4. INTELLECTUAL PROPERTY   Each party shall exclusively own its respective trademarks and service marks, copyrights, trade secrets, and patents (collectively, the \"Intellectual Property\") and will not have any claim or right to the other party's Intellectual Property by virtue of this Agreement or t",
+   "confidence": "low"
+  }
+ ],
+ "micro": {
+  "findings": 348,
+  "findings_correct": 98,
+  "gold_spans": 147,
+  "gold_spans_hit": 108,
+  "tp": 99,
+  "fn": 12,
+  "fp": 102,
+  "tn": 187,
+  "detected_ungrounded": 11,
+  "detection": {
+   "precision": 0.4925373134328358,
+   "recall": 0.8918918918918919,
+   "f1": 0.6346153846153846
+  },
+  "grounded_detection": {
+   "precision": 0.43781094527363185,
+   "recall": 0.88,
+   "f1": 0.5847176079734219
+  },
+  "finding_precision": 0.28160919540229884,
+  "span_recall": 0.7346938775510204,
+  "weighted_error_cost": 145
+ },
+ "confidence_calibration": {
+  "low": {
+   "correct": 98,
+   "total": 348,
+   "precision": 0.28160919540229884
+  }
+ },
+ "guardrails": {
+  "dropped_unverified_quote": 0,
+  "dropped_unknown_category": 0,
+  "reanchored": 0,
+  "kept": 348
+ },
+ "calls": 0,
+ "cost_usd": 0.0,
+ "errors": [],
+ "wall_s": 0.0,
+ "provider": "rules",
+ "model": "-",
+ "contracts": 40
+}

@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+/review.db
+*.db
+/web/node_modules/
+/web/dist/
+.DS_Store
+/scratch/
+*.tsbuildinfo

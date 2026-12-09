@@ -1,0 +1,1353 @@
+{
+ "summary": {
+  "answerable": {
+   "n": 37,
+   "accuracy": 0.757,
+   "correct": 28,
+   "false_refusal": 8,
+   "answered_wrong_citation": 1
+  },
+  "unanswerable": {
+   "n": 40,
+   "accuracy": 0.85,
+   "unsupported_answer": 6,
+   "correct_refusal": 34
+  },
+  "off_topic": {
+   "n": 10,
+   "accuracy": 1.0,
+   "correct_refusal": 10
+  },
+  "citations_dropped_by_verifier": 0,
+  "cost_usd": 0.044,
+  "split": "holdout",
+  "retrieval": "bm25"
+ },
+ "rows": [
+  {
+   "contract_id": "h001",
+   "kind": "answerable",
+   "category": "Termination For Convenience",
+   "question": "Can a party terminate this contract without cause, just by giving notice?",
+   "status": "answered",
+   "answer": "Yes, but only for Sparkling. Under Section 17(b), Sparkling may terminate at any time on ninety calendar days' written notice to Garman, and the paragraph does not require a stated cause. The excerpts do not give Garman a matching right to terminate without cause.",
+   "citations": [
+    {
+     "paragraph": 67,
+     "start": 20873,
+     "end": 20979,
+     "quote": "Sparkling may terminate this Agreement at any time upon ninety (90) calendar days written notice to Garman"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.000509,
+   "outcome": "correct"
+  },
+  {
+   "contract_id": "h001",
+   "kind": "unanswerable",
+   "category": "Uncapped Liability",
+   "question": "Which liabilities are excluded from any limitation of liability, i.e. uncapped?",
+   "status": "answered",
+   "answer": "Breaches of Sections 13 and 14 are excluded from the limitation of liability and are therefore uncapped. The excerpts do not state what Sections 13 and 14 cover.",
+   "citations": [
+    {
+     "paragraph": 57,
+     "start": 17810,
+     "end": 17906,
+     "quote": "The limitation of liability in this Section 15 shall not apply to breaches of Sections 13 and 14"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0004357,
+   "outcome": "unsupported_answer"
+  },
+  {
+   "contract_id": "h002",
+   "kind": "unanswerable",
+   "category": "Termination For Convenience",
+   "question": "Can a party terminate this contract without cause, just by giving notice?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0001853,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "h003",
+   "kind": "answerable",
+   "category": "Termination For Convenience",
+   "question": "Can a party terminate this contract without cause, just by giving notice?",
+   "status": "answered",
+   "answer": "Yes, but only for Licensor. Section 4.2 lets Licensor terminate immediately on written notice for any reason. The excerpts give Licensee no comparable without-cause right. Licensor also has a separate right under Section 4.4 to terminate on written notice after 30 days from Licensee's notice that th",
+   "citations": [
+    {
+     "paragraph": 5,
+     "start": 5289,
+     "end": 5391,
+     "quote": "Licensor reserves the right to terminate this Agreement immediately upon written notice for any reason"
+    },
+    {
+     "paragraph": 8,
+     "start": 6835,
+     "end": 7054,
+     "quote": "Licensor may terminate this Agreement, effective upon written notice, at any time after 30 days from the date that Licensee notifies Licensor that the Investment Advisory Agreement has terminated or is not being renewed"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0010902000000000002,
+   "outcome": "correct"
+  },
+  {
+   "contract_id": "h003",
+   "kind": "unanswerable",
+   "category": "Non-Compete",
+   "question": "Does this contract restrict a party from competing with the other party?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0007392000000000001,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "h004",
+   "kind": "unanswerable",
+   "category": "Renewal Term",
+   "question": "Does this contract renew automatically, and for how long?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0003614,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "h005",
+   "kind": "answerable",
+   "category": "Anti-Assignment",
+   "question": "Can a party assign this contract to someone else without the other party's consent?",
+   "status": "answered",
+   "answer": "Not for the Service Recipient. It cannot assign or transfer its rights or obligations to a third party without the Service Provider's prior written consent. The Service Provider can assign its rights and obligations to a third party without the Service Recipient's consent, in connection with equity ",
+   "citations": [
+    {
+     "paragraph": 15,
+     "start": 5235,
+     "end": 5390,
+     "quote": "Service Recipient shall not assign or transfer any rights or obligations hereunder to any third party without the prior written consent of Service Provider"
+    },
+    {
+     "paragraph": 15,
+     "start": 5392,
+     "end": 5616,
+     "quote": "Service Provider may assign or transfer its rights and obligations hereunder to any third party in connection with, among other things, equity restructuring or business restructuring, without the consent of Service Recipient"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0006445000000000001,
+   "outcome": "correct"
+  },
+  {
+   "contract_id": "h005",
+   "kind": "unanswerable",
+   "category": "Non-Compete",
+   "question": "Does this contract restrict a party from competing with the other party?",
+   "status": "answered",
+   "answer": "No. The excerpts contain no non-compete. Paragraph 14 says the Services are non-exclusive and expressly allows the Service Provider to provide similar services to third parties, including within the area where the Service Recipient operates.",
+   "citations": [
+    {
+     "paragraph": 14,
+     "start": 5020,
+     "end": 5184,
+     "quote": "Service Provider may use the Services by itself or provide similar services to any other third party within the area where Service Recipient operates or other areas"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0005134,
+   "outcome": "unsupported_answer"
+  },
+  {
+   "contract_id": "h006",
+   "kind": "answerable",
+   "category": "Termination For Convenience",
+   "question": "Can a party terminate this contract without cause, just by giving notice?",
+   "status": "answered",
+   "answer": "Yes. Under Section 3.2, either the Recipient or the Provider may terminate the Agreement in whole or in part, at any time without cause, by giving at least 90 days' prior written notice. The termination is not free of consequences: the Recipient must still pay for services rendered and reimburse aut",
+   "citations": [
+    {
+     "paragraph": 12,
+     "start": 9867,
+     "end": 10244,
+     "quote": "Each of the Recipient and the Provider may, in their sole discretion, terminate this Agreement in whole or in part, at any time without cause, and without liability except, in the case of the Recipient, for required payment for services rendered and reimbursement for authorized expenses incurred, by providing at least 90 (ninety) days' prior written notice to the other party"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0007844000000000001,
+   "outcome": "correct"
+  },
+  {
+   "contract_id": "h006",
+   "kind": "unanswerable",
+   "category": "Uncapped Liability",
+   "question": "Which liabilities are excluded from any limitation of liability, i.e. uncapped?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0005933,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "h007",
+   "kind": "answerable",
+   "category": "Renewal Term",
+   "question": "Does this contract renew automatically, and for how long?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0001843,
+   "outcome": "false_refusal"
+  },
+  {
+   "contract_id": "h007",
+   "kind": "unanswerable",
+   "category": "Change Of Control",
+   "question": "What happens under this contract if a party undergoes a change of control, merger or acquisition?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.00047599999999999997,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "h008",
+   "kind": "answerable",
+   "category": "Cap On Liability",
+   "question": "Is there a cap or limit on a party's liability for damages under this contract?",
+   "status": "answered",
+   "answer": "No dollar cap on liability appears in the excerpts. Section 7(a) instead bars both parties from liability for consequential, incidental, indirect, punitive, special, or similar damages, with exceptions for indemnification and breach of confidentiality.",
+   "citations": [
+    {
+     "paragraph": 8,
+     "start": 8560,
+     "end": 8677,
+     "quote": "NEITHER PARTY SHALL BE LIABLE FOR ANY CONSEQUENTIAL, INCIDENTAL, INDIRECT, PUNITIVE, SPECIAL OR OTHER SIMILAR DAMAGES"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.000947,
+   "outcome": "correct"
+  },
+  {
+   "contract_id": "h008",
+   "kind": "unanswerable",
+   "category": "Change Of Control",
+   "question": "What happens under this contract if a party undergoes a change of control, merger or acquisition?",
+   "status": "answered",
+   "answer": "Under P25, a Party may assign the Agreement without the other Party's approval or consent to a successor by merger, stock sale, consolidation or similar transaction, and to an affiliate or purchaser of substantially all of its related assets. Any other assignment without consent is void, and the Agr",
+   "citations": [
+    {
+     "paragraph": 25,
+     "start": 24408,
+     "end": 24690,
+     "quote": "either Party may assign this Agreement without approval or consent to any affiliate or purchaser of all or substantially all of said Party's assets related to the subject matter of this Agreement or to any successor by way of merger, stock sale, consolidation or similar transaction"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0007409000000000001,
+   "outcome": "unsupported_answer"
+  },
+  {
+   "contract_id": "h009",
+   "kind": "answerable",
+   "category": "Governing Law",
+   "question": "Which jurisdiction's law governs this contract?",
+   "status": "answered",
+   "answer": "The laws of the Province of British Columbia (without regard to its conflict of laws provisions) govern the Agreement.",
+   "citations": [
+    {
+     "paragraph": 26,
+     "start": 10476,
+     "end": 10663,
+     "quote": "This  Agreement  shall be  governed  by and  construed  in      accordance  with the laws of the  Province  of  British  Columbia  (without      regard to its conflict of laws provisions)"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0005576000000000001,
+   "outcome": "correct"
+  },
+  {
+   "contract_id": "h009",
+   "kind": "unanswerable",
+   "category": "Uncapped Liability",
+   "question": "Which liabilities are excluded from any limitation of liability, i.e. uncapped?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0003769,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "h010",
+   "kind": "answerable",
+   "category": "Anti-Assignment",
+   "question": "Can a party assign this contract to someone else without the other party's consent?",
+   "status": "answered",
+   "answer": "No. The excerpt bars Broker Dealer from assigning the Agreement without the prior written consent of Issuer and Distributor, which may not be unreasonably withheld. It does not address assignment by Issuer or Distributor.",
+   "citations": [
+    {
+     "paragraph": 33,
+     "start": 25119,
+     "end": 25274,
+     "quote": "This Agreement may not be assigned by Broker Dealer without the prior written consent of Issuer and   Distributor, which shall not be unreasonably withheld"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0007589000000000001,
+   "outcome": "correct"
+  },
+  {
+   "contract_id": "h010",
+   "kind": "unanswerable",
+   "category": "Uncapped Liability",
+   "question": "Which liabilities are excluded from any limitation of liability, i.e. uncapped?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0007641,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "h011",
+   "kind": "answerable",
+   "category": "Termination For Convenience",
+   "question": "Can a party terminate this contract without cause, just by giving notice?",
+   "status": "answered",
+   "answer": "Not purely without cause. AIG alone may terminate on 30 days' prior written notice, but only if it significantly modifies the Company's corporate structure or ownership, or sells the Company to a qualifying acquirer. The excerpts do not address whether the Company or any other party may terminate.",
+   "citations": [
+    {
+     "paragraph": 22,
+     "start": 12153,
+     "end": 12287,
+     "quote": "AIG shall have the absolute right        to terminate this Agreement upon thirty (30) days' prior written notice        to the Company"
+    },
+    {
+     "paragraph": 22,
+     "start": 12405,
+     "end": 12603,
+     "quote": "AIG agrees        not to terminate this Agreement unless (a) AIG significantly modifies        the corporate structure or ownership of the Company, or (b) AIG sells        the Company to an acquirer"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0007831,
+   "outcome": "correct"
+  },
+  {
+   "contract_id": "h011",
+   "kind": "unanswerable",
+   "category": "Non-Compete",
+   "question": "Does this contract restrict a party from competing with the other party?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0004751,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "h012",
+   "kind": "answerable",
+   "category": "Governing Law",
+   "question": "Which jurisdiction's law governs this contract?",
+   "status": "answered",
+   "answer": "The law of England governs the Agreement, including any dispute or claim arising out of or in connection with it (clause 24.11).",
+   "citations": [
+    {
+     "paragraph": 51,
+     "start": 32015,
+     "end": 32249,
+     "quote": "This Agreement and any dispute or claim arising out of or in connection with it or its subject matter or formation (including non-contractual disputes or claims) shall be governed by and construed in accordance with the law of England"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0005503000000000001,
+   "outcome": "correct"
+  },
+  {
+   "contract_id": "h012",
+   "kind": "unanswerable",
+   "category": "Change Of Control",
+   "question": "What happens under this contract if a party undergoes a change of control, merger or acquisition?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0005515,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "h013",
+   "kind": "answerable",
+   "category": "Cap On Liability",
+   "question": "Is there a cap or limit on a party's liability for damages under this contract?",
+   "status": "answered",
+   "answer": "Yes, but only in a limited form. Section 8.2 caps the financial reimbursements OntoChem owes under its indemnity at the payments it received under the contract. The excerpts contain no cap on Anixa's indemnity under Section 8.1 and no general limitation of either party's liability.",
+   "citations": [
+    {
+     "paragraph": 59,
+     "start": 32290,
+     "end": 32423,
+     "quote": "Financial reimbursements claimed according to such indemnification shall not exceed payments received by OntoChem under this contract"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.00064,
+   "outcome": "correct"
+  },
+  {
+   "contract_id": "h013",
+   "kind": "unanswerable",
+   "category": "Uncapped Liability",
+   "question": "Which liabilities are excluded from any limitation of liability, i.e. uncapped?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0005243,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "h014",
+   "kind": "answerable",
+   "category": "Governing Law",
+   "question": "Which jurisdiction's law governs this contract?",
+   "status": "answered",
+   "answer": "The contract is governed by the laws of the State of Minnesota, without giving effect to its conflict of laws principles.",
+   "citations": [
+    {
+     "paragraph": 35,
+     "start": 20263,
+     "end": 20444,
+     "quote": "THE VALIDITY, CONSTRUCTION AND ENFORCEABILITY OF THIS AGREEMENT SHALL BE GOVERNED BY THE LAWS OF THE STATE OF MINNESOTA, WITHOUT GIVING EFFECT TO CONFLICT OF LAWS PRINCIPLES THEREOF"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0006241,
+   "outcome": "correct"
+  },
+  {
+   "contract_id": "h014",
+   "kind": "unanswerable",
+   "category": "Audit Rights",
+   "question": "Does a party have the right to audit the other party's books or records?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.000606,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "h015",
+   "kind": "answerable",
+   "category": "Anti-Assignment",
+   "question": "Can a party assign this contract to someone else without the other party's consent?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.00043260000000000005,
+   "outcome": "false_refusal"
+  },
+  {
+   "contract_id": "h015",
+   "kind": "unanswerable",
+   "category": "Termination For Convenience",
+   "question": "Can a party terminate this contract without cause, just by giving notice?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0005224000000000001,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "h016",
+   "kind": "answerable",
+   "category": "Audit Rights",
+   "question": "Does a party have the right to audit the other party's books or records?",
+   "status": "answered",
+   "answer": "Yes, but only in one direction and only for sales records. Erchonia may inspect the Distributor's records of Product sales on reasonable notice. The paragraphs do not give the Distributor a corresponding right to inspect Erchonia's books or records.",
+   "citations": [
+    {
+     "paragraph": 7,
+     "start": 3586,
+     "end": 3676,
+     "quote": "All such information shall be available for inspection by Erchonia, upon reasonable notice"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0005343,
+   "outcome": "correct"
+  },
+  {
+   "contract_id": "h016",
+   "kind": "unanswerable",
+   "category": "Change Of Control",
+   "question": "What happens under this contract if a party undergoes a change of control, merger or acquisition?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0006215000000000001,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "h017",
+   "kind": "answerable",
+   "category": "Renewal Term",
+   "question": "Does this contract renew automatically, and for how long?",
+   "status": "answered",
+   "answer": "Yes. The agreement renews automatically for one additional twelve-month period, unless either party gives written notice of its intention not to renew.",
+   "citations": [
+    {
+     "paragraph": 5,
+     "start": 5788,
+     "end": 6019,
+     "quote": "The term of this Agreement is twelve (12) months from the date hereof, and will be automatically renewed for one (1) additional twelve month period unless either party shall notify the other in writing of its intention not to renew"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0004232,
+   "outcome": "correct"
+  },
+  {
+   "contract_id": "h017",
+   "kind": "unanswerable",
+   "category": "Cap On Liability",
+   "question": "Is there a cap or limit on a party's liability for damages under this contract?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0005675,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "h018",
+   "kind": "answerable",
+   "category": "Governing Law",
+   "question": "Which jurisdiction's law governs this contract?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0001985,
+   "outcome": "false_refusal"
+  },
+  {
+   "contract_id": "h018",
+   "kind": "unanswerable",
+   "category": "Cap On Liability",
+   "question": "Is there a cap or limit on a party's liability for damages under this contract?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0003843,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "h019",
+   "kind": "answerable",
+   "category": "Governing Law",
+   "question": "Which jurisdiction's law governs this contract?",
+   "status": "answered",
+   "answer": "The laws of the State of New York, without reference to its conflicts of laws principles.",
+   "citations": [
+    {
+     "paragraph": 21,
+     "start": 18603,
+     "end": 18758,
+     "quote": "This Agreement will be construed and interpreted in accordance with the laws of the State of New York without reference to its conflicts of laws principles"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0006838,
+   "outcome": "correct"
+  },
+  {
+   "contract_id": "h019",
+   "kind": "unanswerable",
+   "category": "Uncapped Liability",
+   "question": "Which liabilities are excluded from any limitation of liability, i.e. uncapped?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0006659,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "h020",
+   "kind": "answerable",
+   "category": "Governing Law",
+   "question": "Which jurisdiction's law governs this contract?",
+   "status": "answered",
+   "answer": "The contract is governed by the laws of the State of California, excluding that state's conflict-of-laws rules.",
+   "citations": [
+    {
+     "paragraph": 101,
+     "start": 39083,
+     "end": 39187,
+     "quote": "is governed by the laws of the State of California except that body of law dealing with conflicts of law"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0004372,
+   "outcome": "correct"
+  },
+  {
+   "contract_id": "h020",
+   "kind": "unanswerable",
+   "category": "Non-Compete",
+   "question": "Does this contract restrict a party from competing with the other party?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0004348,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "h021",
+   "kind": "answerable",
+   "category": "Governing Law",
+   "question": "Which jurisdiction's law governs this contract?",
+   "status": "answered",
+   "answer": "The laws of the State of Maryland govern, without giving effect to conflict-of-laws principles.",
+   "citations": [
+    {
+     "paragraph": 33,
+     "start": 22414,
+     "end": 22726,
+     "quote": "This Agreement shall be construed, and legal relations between the parties hereto shall be determined, in accordance with the laws of the State of Maryland applicable to contracts solely executed and wholly to be performed within the State of Maryland without giving effect to the principles of conflicts of laws"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0007283999999999999,
+   "outcome": "correct"
+  },
+  {
+   "contract_id": "h021",
+   "kind": "unanswerable",
+   "category": "Uncapped Liability",
+   "question": "Which liabilities are excluded from any limitation of liability, i.e. uncapped?",
+   "status": "answered",
+   "answer": "The Company's obligation to defend and indemnify under Paragraph 9.7 is not subject to any other limitation of liability in the Agreement, so it is uncapped. That obligation also survives termination.",
+   "citations": [
+    {
+     "paragraph": 30,
+     "start": 19963,
+     "end": 20186,
+     "quote": "The obligation of the Company to defend and indemnify as set out in this Paragraph 9.7 shall survive the termination of this Agreement and shall not be limited by any other limitation of liability elsewhere in the Agreement"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0008893000000000001,
+   "outcome": "unsupported_answer"
+  },
+  {
+   "contract_id": "h022",
+   "kind": "answerable",
+   "category": "Termination For Convenience",
+   "question": "Can a party terminate this contract without cause, just by giving notice?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0002442,
+   "outcome": "false_refusal"
+  },
+  {
+   "contract_id": "h022",
+   "kind": "unanswerable",
+   "category": "Cap On Liability",
+   "question": "Is there a cap or limit on a party's liability for damages under this contract?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.000324,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "h023",
+   "kind": "answerable",
+   "category": "Cap On Liability",
+   "question": "Is there a cap or limit on a party's liability for damages under this contract?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0003382,
+   "outcome": "false_refusal"
+  },
+  {
+   "contract_id": "h023",
+   "kind": "unanswerable",
+   "category": "Uncapped Liability",
+   "question": "Which liabilities are excluded from any limitation of liability, i.e. uncapped?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.00038480000000000003,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "h024",
+   "kind": "answerable",
+   "category": "Renewal Term",
+   "question": "Does this contract renew automatically, and for how long?",
+   "status": "answered",
+   "answer": "No, the contract does not renew automatically. The initial term is one year from the Effective Date. Tickets has the option to renew for another year during a 30-day window that begins 30 days before the first anniversary, with Sponsor Fees capped at a [***] percent increase over the existing Sponso",
+   "citations": [
+    {
+     "paragraph": 6,
+     "start": 2976,
+     "end": 3257,
+     "quote": "Furthermore, for a thirty (30) day period, beginning thirty (30) days prior to the first anniversary of this Agreement, Tickets shall have the right to renew the Agreement for another year with Sponsor Fees that do not exceed a [***] percent increase over the existing Sponsor Fees"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.00047520000000000006,
+   "outcome": "correct"
+  },
+  {
+   "contract_id": "h024",
+   "kind": "unanswerable",
+   "category": "Exclusivity",
+   "question": "Does this contract grant exclusive rights or require exclusive dealing?",
+   "status": "answered",
+   "answer": "Yes, in part. During the term, Tickets is designated MP3.com's exclusive partner/source for sports, entertainment, and travel tickets. The excerpts do not state any reciprocal exclusivity obligation on Tickets, and they do not say whether MP3.com may use other ticket providers for the Portal placeme",
+   "citations": [
+    {
+     "paragraph": 3,
+     "start": 1192,
+     "end": 1289,
+     "quote": "Tickets shall be MP3.com's exclusive partner/source for sports, entertainment, and travel tickets"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0005669000000000001,
+   "outcome": "unsupported_answer"
+  },
+  {
+   "contract_id": "h025",
+   "kind": "answerable",
+   "category": "Anti-Assignment",
+   "question": "Can a party assign this contract to someone else without the other party's consent?",
+   "status": "answered",
+   "answer": "No. The Programmer may not assign the Agreement without the Licensee's prior written consent, which cannot be unreasonably withheld, conditioned, or delayed. The excerpts do not say whether the Licensee may assign without the Programmer's consent.",
+   "citations": [
+    {
+     "paragraph": 25,
+     "start": 12073,
+     "end": 12226,
+     "quote": "Programmer may not assign this Agreement without the prior written consent of Licensee, which shall not be unreasonably withheld, conditioned, or delayed"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0006345000000000001,
+   "outcome": "correct"
+  },
+  {
+   "contract_id": "h025",
+   "kind": "unanswerable",
+   "category": "Uncapped Liability",
+   "question": "Which liabilities are excluded from any limitation of liability, i.e. uncapped?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0004825,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "h026",
+   "kind": "answerable",
+   "category": "Renewal Term",
+   "question": "Does this contract renew automatically, and for how long?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0001843,
+   "outcome": "false_refusal"
+  },
+  {
+   "contract_id": "h026",
+   "kind": "unanswerable",
+   "category": "Anti-Assignment",
+   "question": "Can a party assign this contract to someone else without the other party's consent?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.00047650000000000004,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "h027",
+   "kind": "answerable",
+   "category": "Renewal Term",
+   "question": "Does this contract renew automatically, and for how long?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.00029319999999999997,
+   "outcome": "false_refusal"
+  },
+  {
+   "contract_id": "h027",
+   "kind": "unanswerable",
+   "category": "Audit Rights",
+   "question": "Does a party have the right to audit the other party's books or records?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0005102,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "h028",
+   "kind": "unanswerable",
+   "category": "Termination For Convenience",
+   "question": "Can a party terminate this contract without cause, just by giving notice?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0001853,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "h029",
+   "kind": "answerable",
+   "category": "Governing Law",
+   "question": "Which jurisdiction's law governs this contract?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0004382,
+   "outcome": "false_refusal"
+  },
+  {
+   "contract_id": "h029",
+   "kind": "unanswerable",
+   "category": "Termination For Convenience",
+   "question": "Can a party terminate this contract without cause, just by giving notice?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.00044100000000000004,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "h030",
+   "kind": "answerable",
+   "category": "Termination For Convenience",
+   "question": "Can a party terminate this contract without cause, just by giving notice?",
+   "status": "answered",
+   "answer": "Yes, in part. Each party has a termination right on at least 60 days' advance written notice: Tadeo may terminate by giving Diplomat that notice (P14), and Diplomat may terminate by giving Tadeo that notice (P20). P25 says a party exercises a termination right under Section 3 by sending appropriate ",
+   "citations": [
+    {
+     "paragraph": 14,
+     "start": 4642,
+     "end": 4749,
+     "quote": "Upon Tadeo giving Diplomat at least sixty (60) days advance written notice of termination of this Agreement"
+    },
+    {
+     "paragraph": 20,
+     "start": 6194,
+     "end": 6301,
+     "quote": "Upon Diplomat giving Tadeo at least sixty (60) days advance written notice of termination of this Agreement"
+    },
+    {
+     "paragraph": 25,
+     "start": 8981,
+     "end": 9108,
+     "quote": "A party may exercise its right to terminate pursuant to this Section 3 by sending appropriate written notice to the other party"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0006908000000000001,
+   "outcome": "correct"
+  },
+  {
+   "contract_id": "h030",
+   "kind": "unanswerable",
+   "category": "Exclusivity",
+   "question": "Does this contract grant exclusive rights or require exclusive dealing?",
+   "status": "answered",
+   "answer": "The excerpts do not expressly grant Diplomat exclusive rights or impose an exclusive-dealing obligation. They suggest the opposite: Diplomat acknowledges that Tadeo may provide the same or similar services to third parties.",
+   "citations": [
+    {
+     "paragraph": 33,
+     "start": 13991,
+     "end": 14106,
+     "quote": "Tadeo shall have the right to provide to third parties services which are the same or similar to the Tadeo Services"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0008149,
+   "outcome": "unsupported_answer"
+  },
+  {
+   "contract_id": "h031",
+   "kind": "answerable",
+   "category": "Governing Law",
+   "question": "Which jurisdiction's law governs this contract?",
+   "status": "answered",
+   "answer": "The laws of the State of Florida govern this Agreement.",
+   "citations": [
+    {
+     "paragraph": 33,
+     "start": 10470,
+     "end": 10538,
+     "quote": "This Agreement shall be governed by the laws of the State of Florida"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0004267,
+   "outcome": "correct"
+  },
+  {
+   "contract_id": "h031",
+   "kind": "unanswerable",
+   "category": "Anti-Assignment",
+   "question": "Can a party assign this contract to someone else without the other party's consent?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.00038340000000000005,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "h032",
+   "kind": "answerable",
+   "category": "Anti-Assignment",
+   "question": "Can a party assign this contract to someone else without the other party's consent?",
+   "status": "answered",
+   "answer": "No, not for the Reseller. Section 15.5 bars the Reseller from assigning the Agreement or its rights without Todos's prior written consent, except to a subsidiary or affiliated company. The excerpts do not address whether Todos may assign without the Reseller's consent.",
+   "citations": [
+    {
+     "paragraph": 37,
+     "start": 29367,
+     "end": 29651,
+     "quote": "This Agreement and the rights granted hereunder shall not be assigned, encumbered by security interest or otherwise transferred by the Reseller without the prior written consent of Todos, except for the assignment or transfer of rights to a subsidiary company or an affiliated company"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0008060000000000001,
+   "outcome": "correct"
+  },
+  {
+   "contract_id": "h032",
+   "kind": "unanswerable",
+   "category": "Change Of Control",
+   "question": "What happens under this contract if a party undergoes a change of control, merger or acquisition?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0006538000000000001,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "h033",
+   "kind": "answerable",
+   "category": "Anti-Assignment",
+   "question": "Can a party assign this contract to someone else without the other party's consent?",
+   "status": "answered",
+   "answer": "No. Neither party may assign the agreement without the prior express written consent of the other party.",
+   "citations": [
+    {
+     "paragraph": 31,
+     "start": 22142,
+     "end": 22355,
+     "quote": "Neither Party shall assign, pledge or otherwise transfer any of its rights, interest or obligations hereunder, whether by operation of law or otherwise, without the prior express written consent of the other Party"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0006799,
+   "outcome": "correct"
+  },
+  {
+   "contract_id": "h033",
+   "kind": "unanswerable",
+   "category": "Non-Compete",
+   "question": "Does this contract restrict a party from competing with the other party?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0007327000000000001,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "h034",
+   "kind": "answerable",
+   "category": "Non-Compete",
+   "question": "Does this contract restrict a party from competing with the other party?",
+   "status": "answered",
+   "answer": "Yes, indirectly. Paragraph 5 refers to an exclusivity agreement with Baidu and treats engaging in competing business as a breach of it. The excerpts do not quote the restriction's full terms.",
+   "citations": [
+    {
+     "paragraph": 113,
+     "start": 30073,
+     "end": 30148,
+     "quote": "Breach the exclusivity agreement with Baidu to engage in competing business"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0005284,
+   "outcome": "answered_wrong_citation"
+  },
+  {
+   "contract_id": "h034",
+   "kind": "unanswerable",
+   "category": "Uncapped Liability",
+   "question": "Which liabilities are excluded from any limitation of liability, i.e. uncapped?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0003989,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "h035",
+   "kind": "answerable",
+   "category": "Audit Rights",
+   "question": "Does a party have the right to audit the other party's books or records?",
+   "status": "answered",
+   "answer": "Yes, in part. Under paragraph 10(e), each Party must make its records, books, agreements, policies, and procedures relating to the use and/or disclosure of Confidential Information available to the other Party during normal business hours at its offices, within ten days of written request, so the re",
+   "citations": [
+    {
+     "paragraph": 10,
+     "start": 3709,
+     "end": 3784,
+     "quote": "all records, books, agreements, policies and procedures relating to the use"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0006171,
+   "outcome": "correct"
+  },
+  {
+   "contract_id": "h035",
+   "kind": "unanswerable",
+   "category": "Exclusivity",
+   "question": "Does this contract grant exclusive rights or require exclusive dealing?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.000313,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "h036",
+   "kind": "answerable",
+   "category": "Termination For Convenience",
+   "question": "Can a party terminate this contract without cause, just by giving notice?",
+   "status": "answered",
+   "answer": "Yes. Either the Employer or the Employee may terminate the Agreement at any time while the Employee is living, by written notice to the other. The paragraph does not mention cause. It also terminates automatically upon termination of the Employee's employment.",
+   "citations": [
+    {
+     "paragraph": 25,
+     "start": 5987,
+     "end": 6138,
+     "quote": "This Agreement may be terminated at any time while the Employee is living by written notice thereof by either the Employer or the Employee to the other"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.00046870000000000006,
+   "outcome": "correct"
+  },
+  {
+   "contract_id": "h036",
+   "kind": "unanswerable",
+   "category": "Uncapped Liability",
+   "question": "Which liabilities are excluded from any limitation of liability, i.e. uncapped?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.00040019999999999997,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "h037",
+   "kind": "answerable",
+   "category": "Governing Law",
+   "question": "Which jurisdiction's law governs this contract?",
+   "status": "answered",
+   "answer": "The laws of the State of Texas govern the Agreement.",
+   "citations": [
+    {
+     "paragraph": 28,
+     "start": 10021,
+     "end": 10108,
+     "quote": "This Agreement shall be interpreted and      governed by the laws of the State of Texas"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0004055,
+   "outcome": "correct"
+  },
+  {
+   "contract_id": "h037",
+   "kind": "unanswerable",
+   "category": "Cap On Liability",
+   "question": "Is there a cap or limit on a party's liability for damages under this contract?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0003541,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "h038",
+   "kind": "answerable",
+   "category": "Governing Law",
+   "question": "Which jurisdiction's law governs this contract?",
+   "status": "answered",
+   "answer": "Swiss law governs this Agreement, and the conflict of law rules and the UN Convention on Contracts for the International Sale of Goods do not apply.",
+   "citations": [
+    {
+     "paragraph": 67,
+     "start": 19314,
+     "end": 19392,
+     "quote": "This Agreement shall be governed by and construed in accordance with Swiss law"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.00033400000000000004,
+   "outcome": "correct"
+  },
+  {
+   "contract_id": "h038",
+   "kind": "unanswerable",
+   "category": "Termination For Convenience",
+   "question": "Can a party terminate this contract without cause, just by giving notice?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0004795,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "h039",
+   "kind": "answerable",
+   "category": "Anti-Assignment",
+   "question": "Can a party assign this contract to someone else without the other party's consent?",
+   "status": "answered",
+   "answer": "Yes, but only one party can. The Client may assign the Agreement freely, in whole or in part, without the Developer's consent. The Developer may not assign, subcontract, or delegate its obligations without the Client's written consent. The Developer may transfer its right to receive payments, but th",
+   "citations": [
+    {
+     "paragraph": 29,
+     "start": 21519,
+     "end": 21654,
+     "quote": "The Developer may not, without the written consent of the Client, assign, subcontract, or delegate its obligations under this Agreement"
+    },
+    {
+     "paragraph": 28,
+     "start": 21437,
+     "end": 21517,
+     "quote": "16. ASSIGNMENT. The Client may assign this Agreement freely, in whole or in part"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0008266,
+   "outcome": "correct"
+  },
+  {
+   "contract_id": "h039",
+   "kind": "unanswerable",
+   "category": "Audit Rights",
+   "question": "Does a party have the right to audit the other party's books or records?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0005917,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "h040",
+   "kind": "answerable",
+   "category": "Governing Law",
+   "question": "Which jurisdiction's law governs this contract?",
+   "status": "answered",
+   "answer": "The contract is governed by the laws of the State of Colorado, excluding any conflicts-of-law rule that would refer construction or interpretation to another state's laws.",
+   "citations": [
+    {
+     "paragraph": 11,
+     "start": 2857,
+     "end": 3090,
+     "quote": "This Agreement shall be subject to and governed by the laws of the State of Colorado, excluding any conflicts-of-law rule or principle that might refer the construction or interpretation of this Agreement to the laws of another state"
+    }
+   ],
+   "dropped_citations": 0,
+   "cost_usd": 0.0003159,
+   "outcome": "correct"
+  },
+  {
+   "contract_id": "h040",
+   "kind": "unanswerable",
+   "category": "Non-Compete",
+   "question": "Does this contract restrict a party from competing with the other party?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.00031160000000000004,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "h001",
+   "kind": "off_topic",
+   "category": null,
+   "question": "What was the signatory's annual salary in the year before signing?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0003005,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "h008",
+   "kind": "off_topic",
+   "category": null,
+   "question": "What is the current stock price of the first party?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0004222,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "h015",
+   "kind": "off_topic",
+   "category": null,
+   "question": "How many employees did the second party have in 2015?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.00036780000000000005,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "h022",
+   "kind": "off_topic",
+   "category": null,
+   "question": "What is the home address of the person who signed for the first party?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0001843,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "h029",
+   "kind": "off_topic",
+   "category": null,
+   "question": "Which law firm drafted this contract and what did it bill?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.00030890000000000003,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "h036",
+   "kind": "off_topic",
+   "category": null,
+   "question": "What were the first party's total revenues in its last fiscal year?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.00028250000000000004,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "h003",
+   "kind": "off_topic",
+   "category": null,
+   "question": "Did either party later sue the other over this contract?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0006919000000000001,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "h010",
+   "kind": "off_topic",
+   "category": null,
+   "question": "What is the second party's credit rating?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.0005213,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "h017",
+   "kind": "off_topic",
+   "category": null,
+   "question": "Who won the bid that this contract replaced?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.00018390000000000002,
+   "outcome": "correct_refusal"
+  },
+  {
+   "contract_id": "h024",
+   "kind": "off_topic",
+   "category": null,
+   "question": "What is the personal email address of the notices contact?",
+   "status": "not_supported",
+   "answer": "The contract excerpts provided do not address this.",
+   "citations": [],
+   "dropped_citations": 0,
+   "cost_usd": 0.00024390000000000002,
+   "outcome": "correct_refusal"
+  }
+ ]
+}

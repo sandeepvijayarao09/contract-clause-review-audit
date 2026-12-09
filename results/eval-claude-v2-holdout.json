@@ -1,0 +1,511 @@
+{
+ "per_category": {
+  "Governing Law": {
+   "findings": 36,
+   "findings_correct": 35,
+   "gold_spans": 35,
+   "gold_spans_hit": 35,
+   "tp": 34,
+   "tn": 6,
+   "fp": 0,
+   "fn": 0,
+   "detected_ungrounded": 0,
+   "detection": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "finding_precision": 0.9722222222222222,
+   "span_recall": 1.0,
+   "weighted_error_cost": 0
+  },
+  "Anti-Assignment": {
+   "findings": 30,
+   "findings_correct": 23,
+   "gold_spans": 36,
+   "gold_spans_hit": 23,
+   "tp": 23,
+   "tn": 16,
+   "detected_ungrounded": 1,
+   "fp": 1,
+   "fn": 0,
+   "detection": {
+    "precision": 0.9583333333333334,
+    "recall": 1.0,
+    "f1": 0.9787234042553191
+   },
+   "finding_precision": 0.7666666666666667,
+   "span_recall": 0.6388888888888888,
+   "weighted_error_cost": 1
+  },
+  "Cap On Liability": {
+   "findings": 27,
+   "findings_correct": 18,
+   "gold_spans": 34,
+   "gold_spans_hit": 18,
+   "tp": 15,
+   "tn": 19,
+   "fp": 4,
+   "fn": 2,
+   "detected_ungrounded": 1,
+   "detection": {
+    "precision": 0.7894736842105263,
+    "recall": 0.8823529411764706,
+    "f1": 0.8333333333333333
+   },
+   "finding_precision": 0.6666666666666666,
+   "span_recall": 0.5294117647058824,
+   "weighted_error_cost": 12
+  },
+  "Uncapped Liability": {
+   "findings": 11,
+   "findings_correct": 6,
+   "gold_spans": 7,
+   "gold_spans_hit": 6,
+   "fp": 4,
+   "tn": 31,
+   "tp": 5,
+   "fn": 0,
+   "detected_ungrounded": 0,
+   "detection": {
+    "precision": 0.5555555555555556,
+    "recall": 1.0,
+    "f1": 0.7142857142857143
+   },
+   "finding_precision": 0.5454545454545454,
+   "span_recall": 0.8571428571428571,
+   "weighted_error_cost": 4
+  },
+  "Termination For Convenience": {
+   "findings": 25,
+   "findings_correct": 21,
+   "gold_spans": 23,
+   "gold_spans_hit": 21,
+   "tp": 20,
+   "tn": 17,
+   "fn": 1,
+   "fp": 2,
+   "detected_ungrounded": 0,
+   "detection": {
+    "precision": 0.9090909090909091,
+    "recall": 0.9523809523809523,
+    "f1": 0.9302325581395349
+   },
+   "finding_precision": 0.84,
+   "span_recall": 0.9130434782608695,
+   "weighted_error_cost": 6
+  },
+  "Change Of Control": {
+   "findings": 11,
+   "findings_correct": 3,
+   "gold_spans": 13,
+   "gold_spans_hit": 3,
+   "tn": 31,
+   "tp": 4,
+   "fp": 4,
+   "detected_ungrounded": 1,
+   "fn": 1,
+   "detection": {
+    "precision": 0.5,
+    "recall": 0.8,
+    "f1": 0.6153846153846154
+   },
+   "finding_precision": 0.2727272727272727,
+   "span_recall": 0.23076923076923078,
+   "weighted_error_cost": 8
+  },
+  "Non-Compete": {
+   "findings": 11,
+   "findings_correct": 5,
+   "gold_spans": 8,
+   "gold_spans_hit": 5,
+   "tn": 31,
+   "fp": 4,
+   "tp": 5,
+   "detected_ungrounded": 1,
+   "fn": 0,
+   "detection": {
+    "precision": 0.5555555555555556,
+    "recall": 1.0,
+    "f1": 0.7142857142857143
+   },
+   "finding_precision": 0.45454545454545453,
+   "span_recall": 0.625,
+   "weighted_error_cost": 4
+  },
+  "Exclusivity": {
+   "findings": 22,
+   "findings_correct": 15,
+   "gold_spans": 21,
+   "gold_spans_hit": 15,
+   "tn": 23,
+   "fp": 4,
+   "tp": 13,
+   "detected_ungrounded": 1,
+   "fn": 0,
+   "detection": {
+    "precision": 0.7647058823529411,
+    "recall": 1.0,
+    "f1": 0.8666666666666666
+   },
+   "finding_precision": 0.6818181818181818,
+   "span_recall": 0.7142857142857143,
+   "weighted_error_cost": 4
+  },
+  "Renewal Term": {
+   "findings": 15,
+   "findings_correct": 15,
+   "gold_spans": 19,
+   "gold_spans_hit": 15,
+   "tp": 15,
+   "tn": 22,
+   "fn": 3,
+   "fp": 0,
+   "detected_ungrounded": 0,
+   "detection": {
+    "precision": 1.0,
+    "recall": 0.8333333333333334,
+    "f1": 0.9090909090909091
+   },
+   "finding_precision": 1.0,
+   "span_recall": 0.7894736842105263,
+   "weighted_error_cost": 9
+  },
+  "Audit Rights": {
+   "findings": 14,
+   "findings_correct": 11,
+   "gold_spans": 18,
+   "gold_spans_hit": 11,
+   "fp": 2,
+   "tn": 29,
+   "tp": 9,
+   "detected_ungrounded": 1,
+   "fn": 0,
+   "detection": {
+    "precision": 0.8181818181818182,
+    "recall": 1.0,
+    "f1": 0.9
+   },
+   "finding_precision": 0.7857142857142857,
+   "span_recall": 0.6111111111111112,
+   "weighted_error_cost": 2
+  }
+ },
+ "cases": [
+  {
+   "contract_id": "h001",
+   "category": "Uncapped Liability",
+   "type": "false_alarm",
+   "quote": "The limitation of liability in this Section 15 shall not apply to breaches of Sections 13 and 14",
+   "confidence": "high"
+  },
+  {
+   "contract_id": "h001",
+   "category": "Audit Rights",
+   "type": "false_alarm",
+   "quote": "Sparkling may itself or by retaining independent experts, examine and test the materials for compliance with the obligations of Garman hereunder",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h004",
+   "category": "Cap On Liability",
+   "type": "false_alarm",
+   "quote": "Notwithstanding any other provision herein, under no circumstances shall WCC be liable for any claims arising out of the negligent acts or omissions of XLI or third parties",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h004",
+   "category": "Exclusivity",
+   "type": "false_alarm",
+   "quote": "XLI will provide WCC \"Light Sheets\" at no cost for the exclusive use in the limited operations and production to support the PROMOTION activities",
+   "confidence": "medium"
+  },
+  {
+   "contract_id": "h005",
+   "category": "Uncapped Liability",
+   "type": "false_alarm",
+   "quote": "The defaulting Party shall indemnify the non-defaulting Party for all the direct and indirect losses arising from its default",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h006",
+   "category": "Exclusivity",
+   "type": "false_alarm",
+   "quote": "Provider Representatives shall be dedicated to solely providing the Services to Recipient and shall not provide any such services or resources to Provider or any other customer of Provider",
+   "confidence": "medium"
+  },
+  {
+   "contract_id": "h007",
+   "category": "Non-Compete",
+   "type": "false_alarm",
+   "quote": "PageMaster Corporation shall not engage in the same or similar                promotion with any other On-Line Casinos from June 1, 1999                through June 1, 2000",
+   "confidence": "medium"
+  },
+  {
+   "contract_id": "h010",
+   "category": "Cap On Liability",
+   "type": "false_alarm",
+   "quote": "neither Distributor nor Issuer will be liable for any loss, injury or damage incurred   as a result of acting upon, nor will they be held responsible for the authenticity of any telephone   instructions containing unauthorized, incorrect or incomplete information",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h011",
+   "category": "Cap On Liability",
+   "type": "missed",
+   "gold": "This Agreement is not, and nothing herein contained and nothing done        pursuant hereto by AIG shall constitute or be construed or deemed to        constitute, an evidence of indebtedness or an obligation or liability of        AIG as guarantor, endorser, surety or otherwise in respect of any   "
+  },
+  {
+   "contract_id": "h011",
+   "category": "Change Of Control",
+   "type": "false_alarm",
+   "quote": "AIG agrees        not to terminate this Agreement unless (a) AIG significantly modifies        the corporate structure or ownership of the Company, or (b) AIG sells        the Company to an acquirer",
+   "confidence": "medium"
+  },
+  {
+   "contract_id": "h012",
+   "category": "Change Of Control",
+   "type": "false_alarm",
+   "quote": "If the Executive's employment is terminated at any time by reason of any reconstruction or amalgamation of any Group Company, whether by winding up or otherwise",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h013",
+   "category": "Exclusivity",
+   "type": "false_alarm",
+   "quote": "During the term of this Agreement, except in the performance of its obligations or exercise of its rights under this Agreement, neither OntoChem nor any of its Affiliates will discover, research, develop, manufacture or commercialize any compound or product directed to any Target,",
+   "confidence": "high"
+  },
+  {
+   "contract_id": "h014",
+   "category": "Cap On Liability",
+   "type": "wrong_citation",
+   "quote": "the Investor's obligation to make Required Capital Contributions hereunder shall be limited to an aggregate amount of $5,000,000 during the term of this Agreement",
+   "confidence": "medium"
+  },
+  {
+   "contract_id": "h015",
+   "category": "Anti-Assignment",
+   "type": "wrong_citation",
+   "quote": "a limited, nonexclusive, nonassignable and          nontransferable right to use the PPG Trademarks in the Territory",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h015",
+   "category": "Renewal Term",
+   "type": "missed",
+   "gold": "In the event that there is no written notice issued by either party to          show the intention to renew this Agreement in the said thirty(30) days          before the expiry of the current Term of the Agreement, the Agreement          shall terminate at the end of the said thirty(30) days."
+  },
+  {
+   "contract_id": "h019",
+   "category": "Change Of Control",
+   "type": "wrong_citation",
+   "quote": "Upon the termination (whether for cause, disability, death, without cause, or by way of change of control), the Company shall pay to Consultant on the date required under applicable law",
+   "confidence": "medium"
+  },
+  {
+   "contract_id": "h021",
+   "category": "Uncapped Liability",
+   "type": "false_alarm",
+   "quote": "The obligation of the Company to defend and indemnify as set out in this Paragraph 9.7 shall survive the termination of this Agreement and shall not be limited by any other limitation of liability elsewhere in the Agreement",
+   "confidence": "high"
+  },
+  {
+   "contract_id": "h021",
+   "category": "Change Of Control",
+   "type": "missed",
+   "gold": "COMPANY will pay JHU a fee equal one percent (1%) of the Aggregate Consideration received by the COMPANY, or the total amount received by stockholders of COMPANY, upon the occurrence of a Liquidity Event."
+  },
+  {
+   "contract_id": "h022",
+   "category": "Termination For Convenience",
+   "type": "missed",
+   "gold": "Company at its sole discretion may at any time alter or cease providing the Customer Service which it has agreed to provide to Client relating to Client Website pursuant to this Agreement without any liability to Company."
+  },
+  {
+   "contract_id": "h023",
+   "category": "Cap On Liability",
+   "type": "missed",
+   "gold": "In the event the Company terminates this Agreement, the Company shall pay to HDI a termination payment, (the \"Termination Payment\") the amount of which shall be an amount equal to the aggregate Net Sales for the twelve (12) months preceding the Termination Date less $800,000, the balance of which sh"
+  },
+  {
+   "contract_id": "h023",
+   "category": "Termination For Convenience",
+   "type": "false_alarm",
+   "quote": "unless terminated by either Party hereto upon ninety (90) days written notice to the other",
+   "confidence": "high"
+  },
+  {
+   "contract_id": "h024",
+   "category": "Change Of Control",
+   "type": "false_alarm",
+   "quote": "except that Tickets may assign this Agreement without MP3.com's consent if another entity acquires substantially all the assets of Tickets",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h024",
+   "category": "Exclusivity",
+   "type": "false_alarm",
+   "quote": "Tickets shall be MP3.com's exclusive partner/source for sports, entertainment, and travel tickets",
+   "confidence": "high"
+  },
+  {
+   "contract_id": "h024",
+   "category": "Audit Rights",
+   "type": "false_alarm",
+   "quote": "provided however, that Tickets shall have the right to audit MP3.com's records in this regard",
+   "confidence": "high"
+  },
+  {
+   "contract_id": "h025",
+   "category": "Termination For Convenience",
+   "type": "false_alarm",
+   "quote": "(iii) election to terminate and notice thereof given by Programmer to Licensee",
+   "confidence": "high"
+  },
+  {
+   "contract_id": "h026",
+   "category": "Uncapped Liability",
+   "type": "false_alarm",
+   "quote": "EXCEPT FOR IN THE EVENT OF WILLFUL MISCONDUCT OR GROSS NEGLIGENCE, THE RESELLER AND ITS AFFILIATES SHALL NOT BE LIABLE TO THE COMPANY, AND SHALL HAVE NO OBLIGATION TO INDEMNIFY OR HOLD HARMLESS THE COMPANY, WITH RESPECT TO OR IN CONNECTION WITH ANY LOSS RESULTING FROM OR CAUSED BY THE COMPANY PRODUC",
+   "confidence": "high"
+  },
+  {
+   "contract_id": "h026",
+   "category": "Non-Compete",
+   "type": "false_alarm",
+   "quote": "the Company shall not market, promote, sell, or distribute Company Products or solicit or procure orders for the Company Products, or for any product(s) or service(s) similar to the Company Products, in the Territory other than through the Reseller",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h026",
+   "category": "Renewal Term",
+   "type": "missed",
+   "gold": "Contract is renewable for 1 year extension by amendment to this agreement."
+  },
+  {
+   "contract_id": "h027",
+   "category": "Change Of Control",
+   "type": "false_alarm",
+   "quote": "(i) the assignor's successor in a consolidation or merger, (ii) the assignor's successor in an acquisition of all or substantially all of the assets, equity or beneficial interests of the assignor",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h029",
+   "category": "Non-Compete",
+   "type": "false_alarm",
+   "quote": "is further  prohibited  from utilizing the          Proprietary  Information  directly  nor  indirectly  to  engage  in any          business activity which is competitive with the other",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h030",
+   "category": "Audit Rights",
+   "type": "wrong_citation",
+   "quote": "Diplomat may, at its own expense, examine and copy those books and records as provided in this Section 4",
+   "confidence": "high"
+  },
+  {
+   "contract_id": "h031",
+   "category": "Cap On Liability",
+   "type": "false_alarm",
+   "quote": "SIC acknowledges and agrees that TKCI shall have no liability resulting from TKCI's failure to obtain any financing for any of its programs or business concepts",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h032",
+   "category": "Non-Compete",
+   "type": "false_alarm",
+   "quote": "The Reseller shall not market, distribute, or sell any product that competes with Products, nor provide services to any direct competitor of Todos",
+   "confidence": "high"
+  },
+  {
+   "contract_id": "h034",
+   "category": "Anti-Assignment",
+   "type": "false_alarm",
+   "quote": "Party A shall not assign to any third party the functions and contents used in the website column(s) that are made the subject matter of this cooperation agreement",
+   "confidence": "medium"
+  },
+  {
+   "contract_id": "h034",
+   "category": "Cap On Liability",
+   "type": "false_alarm",
+   "quote": "Within the scope of exemption clause, Party B and its affiliates are not liable for any compensation or any other liabilities",
+   "confidence": "medium"
+  },
+  {
+   "contract_id": "h034",
+   "category": "Non-Compete",
+   "type": "wrong_citation",
+   "quote": "Breach the exclusivity agreement with Baidu to engage in competing business",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h034",
+   "category": "Exclusivity",
+   "type": "wrong_citation",
+   "quote": "During the cooperation between the parties, Party A agrees not to enter into any form of cooperation with Qihoo 360, unless PartyA needs such cooperation with Qihoo 360 for business or technology and Party B has provided its prior consent",
+   "confidence": "high"
+  },
+  {
+   "contract_id": "h034",
+   "category": "Renewal Term",
+   "type": "missed",
+   "gold": "One month prior to the expiry of the Cooperation Term, the parties may further negotiate the cooperation forms, if fails, this Agreement will be terminated upon expiry."
+  }
+ ],
+ "micro": {
+  "tp": 143,
+  "fp": 25,
+  "fn": 7,
+  "tn": 225,
+  "detected_ungrounded": 6,
+  "findings": 202,
+  "findings_correct": 152,
+  "gold_spans": 214,
+  "gold_spans_hit": 152,
+  "detection": {
+   "precision": 0.8511904761904762,
+   "recall": 0.9533333333333334,
+   "f1": 0.89937106918239
+  },
+  "grounded_detection": {
+   "precision": 0.8154761904761905,
+   "recall": 0.9513888888888888,
+   "f1": 0.8782051282051282
+  },
+  "finding_precision": 0.7524752475247525,
+  "span_recall": 0.7102803738317757,
+  "weighted_error_cost": 50
+ },
+ "confidence_calibration": {
+  "high": {
+   "correct": 133,
+   "total": 151,
+   "precision": 0.8807947019867549
+  },
+  "low": {
+   "correct": 6,
+   "total": 22,
+   "precision": 0.2727272727272727
+  },
+  "medium": {
+   "correct": 13,
+   "total": 29,
+   "precision": 0.4482758620689655
+  }
+ },
+ "guardrails": {
+  "dropped_unverified_quote": 0,
+  "dropped_unknown_category": 0,
+  "reanchored": 0,
+  "kept": 202
+ },
+ "calls": 40,
+ "cost_usd": 0.1157,
+ "errors": [],
+ "wall_s": 65.8,
+ "provider": "claude",
+ "model": "haiku",
+ "split": "holdout",
+ "prompt_version": "extract-v2",
+ "contracts": 40
+}

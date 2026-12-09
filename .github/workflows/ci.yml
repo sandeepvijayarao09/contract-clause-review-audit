@@ -1,0 +1,30 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env: { POSTGRES_USER: review, POSTGRES_PASSWORD: review, POSTGRES_DB: review }
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U review" --health-interval 2s --health-retries 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync --frozen
+      - name: unit + API tests (SQLite)
+        run: uv run pytest
+      - name: API tests against PostgreSQL
+        env: { TEST_DATABASE_URL: "postgresql+psycopg://review:review@localhost:5432/review" }
+        run: uv run pytest -k "postgres"
+      - name: eval replays from the committed model-response cache (no API key needed)
+        run: |
+          uv run clausereview eval --provider replay --name ci-replay
+          uv run clausereview eval --provider replay --split holdout --prompt extract-v2 --name ci-replay-v2
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: UI typecheck + build
+        working-directory: web
+        run: npm ci --no-audit --no-fund && npm run build

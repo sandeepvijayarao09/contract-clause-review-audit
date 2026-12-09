@@ -1,0 +1,1149 @@
+{
+ "per_category": {
+  "Governing Law": {
+   "findings": 51,
+   "findings_correct": 34,
+   "gold_spans": 35,
+   "gold_spans_hit": 34,
+   "tp": 33,
+   "tn": 5,
+   "fp": 1,
+   "fn": 1,
+   "detection": {
+    "precision": 0.9705882352941176,
+    "recall": 0.9705882352941176,
+    "f1": 0.9705882352941176
+   },
+   "finding_precision": 0.6666666666666666,
+   "span_recall": 0.9714285714285714,
+   "weighted_error_cost": 3
+  },
+  "Anti-Assignment": {
+   "findings": 96,
+   "findings_correct": 25,
+   "gold_spans": 36,
+   "gold_spans_hit": 31,
+   "tp": 23,
+   "tn": 7,
+   "fp": 10,
+   "fn": 0,
+   "detection": {
+    "precision": 0.696969696969697,
+    "recall": 1.0,
+    "f1": 0.8214285714285715
+   },
+   "finding_precision": 0.2604166666666667,
+   "span_recall": 0.8611111111111112,
+   "weighted_error_cost": 10
+  },
+  "Cap On Liability": {
+   "findings": 39,
+   "findings_correct": 13,
+   "gold_spans": 34,
+   "gold_spans_hit": 18,
+   "tp": 13,
+   "tn": 14,
+   "fn": 4,
+   "fp": 9,
+   "detected_ungrounded": 2,
+   "detection": {
+    "precision": 0.5909090909090909,
+    "recall": 0.7647058823529411,
+    "f1": 0.6666666666666667
+   },
+   "finding_precision": 0.3333333333333333,
+   "span_recall": 0.5294117647058824,
+   "weighted_error_cost": 25
+  },
+  "Uncapped Liability": {
+   "findings": 30,
+   "findings_correct": 0,
+   "gold_spans": 7,
+   "gold_spans_hit": 0,
+   "fp": 18,
+   "tn": 17,
+   "tp": 2,
+   "detected_ungrounded": 2,
+   "fn": 3,
+   "detection": {
+    "precision": 0.1,
+    "recall": 0.4,
+    "f1": 0.16000000000000003
+   },
+   "finding_precision": 0.0,
+   "span_recall": 0.0,
+   "weighted_error_cost": 33
+  },
+  "Termination For Convenience": {
+   "findings": 40,
+   "findings_correct": 11,
+   "gold_spans": 23,
+   "gold_spans_hit": 12,
+   "tp": 13,
+   "tn": 11,
+   "fp": 8,
+   "fn": 8,
+   "detected_ungrounded": 2,
+   "detection": {
+    "precision": 0.6190476190476191,
+    "recall": 0.6190476190476191,
+    "f1": 0.6190476190476191
+   },
+   "finding_precision": 0.275,
+   "span_recall": 0.5217391304347826,
+   "weighted_error_cost": 40
+  },
+  "Change Of Control": {
+   "findings": 17,
+   "findings_correct": 4,
+   "gold_spans": 13,
+   "gold_spans_hit": 5,
+   "tn": 29,
+   "tp": 5,
+   "fp": 6,
+   "detected_ungrounded": 1,
+   "fn": 0,
+   "detection": {
+    "precision": 0.45454545454545453,
+    "recall": 1.0,
+    "f1": 0.625
+   },
+   "finding_precision": 0.23529411764705882,
+   "span_recall": 0.38461538461538464,
+   "weighted_error_cost": 6
+  },
+  "Non-Compete": {
+   "findings": 29,
+   "findings_correct": 2,
+   "gold_spans": 8,
+   "gold_spans_hit": 2,
+   "fp": 12,
+   "tn": 23,
+   "tp": 4,
+   "detected_ungrounded": 2,
+   "fn": 1,
+   "detection": {
+    "precision": 0.25,
+    "recall": 0.8,
+    "f1": 0.38095238095238093
+   },
+   "finding_precision": 0.06896551724137931,
+   "span_recall": 0.25,
+   "weighted_error_cost": 17
+  },
+  "Exclusivity": {
+   "findings": 98,
+   "findings_correct": 12,
+   "gold_spans": 21,
+   "gold_spans_hit": 14,
+   "fp": 20,
+   "tn": 7,
+   "tp": 12,
+   "detected_ungrounded": 2,
+   "fn": 1,
+   "detection": {
+    "precision": 0.375,
+    "recall": 0.9230769230769231,
+    "f1": 0.5333333333333333
+   },
+   "finding_precision": 0.12244897959183673,
+   "span_recall": 0.6666666666666666,
+   "weighted_error_cost": 24
+  },
+  "Renewal Term": {
+   "findings": 28,
+   "findings_correct": 15,
+   "gold_spans": 19,
+   "gold_spans_hit": 15,
+   "tp": 16,
+   "tn": 17,
+   "fp": 5,
+   "detected_ungrounded": 2,
+   "fn": 2,
+   "detection": {
+    "precision": 0.7619047619047619,
+    "recall": 0.8888888888888888,
+    "f1": 0.8205128205128205
+   },
+   "finding_precision": 0.5357142857142857,
+   "span_recall": 0.7894736842105263,
+   "weighted_error_cost": 11
+  },
+  "Audit Rights": {
+   "findings": 28,
+   "findings_correct": 12,
+   "gold_spans": 18,
+   "gold_spans_hit": 15,
+   "fp": 10,
+   "tn": 21,
+   "tp": 8,
+   "fn": 1,
+   "detection": {
+    "precision": 0.4444444444444444,
+    "recall": 0.8888888888888888,
+    "f1": 0.5925925925925926
+   },
+   "finding_precision": 0.42857142857142855,
+   "span_recall": 0.8333333333333334,
+   "weighted_error_cost": 12
+  }
+ },
+ "cases": [
+  {
+   "contract_id": "h001",
+   "category": "Uncapped Liability",
+   "type": "false_alarm",
+   "quote": "(c)    SOFTWARE REPAIR SERVICE\n\n     Should the Software not operate substantially in conformance with the Sparkling's Specifications in all material respects, Garman will use its best efforts to repair the Software under the support agreement at no additional charge to Sparkling. Notwithstanding th",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h001",
+   "category": "Non-Compete",
+   "type": "false_alarm",
+   "quote": "control.\n\n9.   CO-OPERATION AND IMPLEMENTATION\n\n     (a)    Both Garman and Sparkling have designated in Schedule \"E\" a responsible individual from their respective organizations with the authority and competence to act, and responsibility to serve, as a project manager hereunder and deal with the o",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h001",
+   "category": "Exclusivity",
+   "type": "false_alarm",
+   "quote": "Schedule \"F\":   Telephone Support Schedule.\n\n2.   GRANT OF LICENSE\n\n     Garman hereby grants to Sparkling, for the use of Sparkling and affiliated companies of Sparkling operating at Authorized Locations, a non-transferable and non-exclusive licence to use: (i) the Software, safely in executable ob",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h001",
+   "category": "Audit Rights",
+   "type": "false_alarm",
+   "quote": "This Source Code shall remain the property of Garman unless Sparkling exercises its option to purchase as specified in the Source Code Agreement. The Source Code on each AS400 shall be the most current version of all Codes for all corrections, bug fixes, Improvements and new releases of the Software",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h003",
+   "category": "Cap On Liability",
+   "type": "missed",
+   "gold": "EXCEPT WITH RESPECT TO LICENSEE'S INDEMNIFICATION OBLIGATIONS UNDER SECTION 7, NEITHER PARTY WILL BE LIABLE TO THE OTHER PARTY FOR SPECIAL, INDIRECT, CONSEQUENTIAL, EXEMPLARY, PUNITIVE OR INCIDENTAL DAMAGES (INCLUDING LOST PROFITS OR GOODWILL, BUSINESS"
+  },
+  {
+   "contract_id": "h003",
+   "category": "Uncapped Liability",
+   "type": "wrong_citation",
+   "quote": "disputing the validity, enforceability or Licensor's ownership of the Brand (and the associated goodwill), including without limitation, in any claim, allegation, action, demand, proceeding or suit (\"Action\") regarding enforcement of this Agreement or involving any third party. The parties intend th",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h003",
+   "category": "Exclusivity",
+   "type": "false_alarm",
+   "quote": "NOW, THEREFORE, in consideration of the premises and the mutual promises and covenants contained herein and for other good and valuable consideration, the receipt and sufficiency of which is hereby acknowledged, the parties agree as follows: 1. Grant of Rights; Sublicensing. Section 1.1. License Gra",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h003",
+   "category": "Renewal Term",
+   "type": "false_alarm",
+   "quote": "be amended, modified or otherwise restated, the \"Investment Advisory Agreement\"), or a similar agreement, or (b) the Advisor is no longer an affiliate of Licensor. Further, Licensor may terminate this Agreement, effective upon written notice, at any time after 30 days from the date that Licensee not",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h004",
+   "category": "Anti-Assignment",
+   "type": "false_alarm",
+   "quote": "The parties understand and acknowledge the importance of protecting the goodwill associated with their respective trademarks. Consequently, XLI hereby assigns to WCC all goodwill and all other rights developed in connection with XLI's use of WCC's trademarks which shall inure to the benefit of WCC. ",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h004",
+   "category": "Cap On Liability",
+   "type": "false_alarm",
+   "quote": "5. Indemnification   5.1 WCC shall indemnify, defend and hold harmless XLI, and its respective affiliates, officers, directors, employees, agents and representatives, from any and all claims, losses, damages, expenses, costs and other liabilities to any person or entity (\"Claims\") arising out of, re",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h004",
+   "category": "Termination For Convenience",
+   "type": "false_alarm",
+   "quote": "8.3 Non Waiver. No term hereof may be waived or modified except in writing and signed by both parties. The failure or delay by either party in enforcing any of its rights under this Agreement shall not be deemed a continuing waiver or modification thereof, and either party may within the time provid",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h004",
+   "category": "Exclusivity",
+   "type": "false_alarm",
+   "quote": "1.1.1 WCC grants a limited, non-exclusive license to XLI to use the West Coast Customs name, image, likeness and signature, including specific West Coast Customs Trademarks (including West Coast Customs logo trademarks and approved West Coast Customs vehicle imagery and trademarks) (collectively the",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h005",
+   "category": "Governing Law",
+   "type": "false_alarm",
+   "quote": "Attention: SUN Yiding\n\nService Provider: [\u2022]\n\nMailing address: [\u2022]\n\nAttention: [\u2022] 12. Dispute Resolution and Governing Law",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h005",
+   "category": "Cap On Liability",
+   "type": "false_alarm",
+   "quote": "Notwithstanding the foregoing, upon any delay by Service Recipient in its payment of any Service Fee to Service Provider, for each day of delay in such payment, Service Recipient must pay Service Provider liquidated damages at 0.5 percent (0.5%) of the Service Fee that are due and unpaid. In the eve",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h005",
+   "category": "Uncapped Liability",
+   "type": "false_alarm",
+   "quote": "Notwithstanding the foregoing, upon any delay by Service Recipient in its payment of any Service Fee to Service Provider, for each day of delay in such payment, Service Recipient must pay Service Provider liquidated damages at 0.5 percent (0.5%) of the Service Fee that are due and unpaid. In the eve",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h005",
+   "category": "Change Of Control",
+   "type": "false_alarm",
+   "quote": "Service Provider, having a dedicated legal support team, will provide Service Recipient with customized legal support services, including but not limited to those relating to the management of legal and regulatory matters, contract review, dispute resolution, litigation and arbitration proceedings, ",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h005",
+   "category": "Exclusivity",
+   "type": "false_alarm",
+   "quote": "Rise Education Group 2. Non-exclusivity\n\nThe provision of the Services under this Agreement is non-exclusive. Service Provider may use the Services by itself or provide similar services to any other third party within the area where Service Recipient operates or other areas. 3. Assignment",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h006",
+   "category": "Cap On Liability",
+   "type": "false_alarm",
+   "quote": "Any Receiving Party may disclose such Confidential Information only to its representatives who have a need to know such information for the Permitted Purpose and who have been advised of the terms of this Section 4.1 and the Receiving Party shall be liable for any breach of these confidentiality pro",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h006",
+   "category": "Uncapped Liability",
+   "type": "false_alarm",
+   "quote": "Notwithstanding the foregoing, \"Confidential Information\" shall not include any information that the Receiving Party can demonstrate: (a) was publicly known at the time of disclosure to it, or has become publicly known through no act of the Receiving Party or its representatives in breach of this Se",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h006",
+   "category": "Non-Compete",
+   "type": "false_alarm",
+   "quote": "EXHIBIT 4.25 INFORMATION IN THIS EXHIBIT IDENTIFIED BY [ * * * ] IS CONFIDENTIAL AND HAS BEEN EXCLUDED BECAUSE IT IS BOTH (I) NOT MATERIAL AND (II) WOULD LIKELY CAUSE COMPETITIVE HARM TO THE REGISTRANT IF PUBLICLY DISCLOSED. SERVICES AGREEMENT This Services Agreement (this \"Agreement\") is entered in",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h006",
+   "category": "Exclusivity",
+   "type": "false_alarm",
+   "quote": "(c) All writings or works of authorship, including, without limitation, program codes or documentation, produced or authored by Provider in the course of performing services for the Recipient, together with any associated copyrights, are works made for hire and the exclusive property of the Recipien",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h007",
+   "category": "Anti-Assignment",
+   "type": "false_alarm",
+   "quote": "18.     Successors and Assigns         ----------------------\n\n        This Agreement shall be binding upon, and shall inure to the benefit of the successors, heirs, administrators, trustees and assigns of the parties.",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h007",
+   "category": "Uncapped Liability",
+   "type": "false_alarm",
+   "quote": "The nationwide airtime service                provider shall be able to discontinue or terminate service to any                Purchase Customer in accordance with the terms of the contract                between the nationwide airtime service provider and the Purchase                Customer. Notwi",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h007",
+   "category": "Exclusivity",
+   "type": "wrong_citation",
+   "quote": "11.     Choice Of Law         -------------\n\n        This Agreement will be governed by and construed in accordance with the laws of the State of California, exclusive of conflicts of law principles, and will, to the maximum extent practicable, be deemed to call for performance in Los Angeles County",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h007",
+   "category": "Renewal Term",
+   "type": "wrong_citation",
+   "quote": "7.      Co-Op Marketing Funds         ---------------------\n\n        PageMaster Corporation shall pay to Go Call, Co-Op Marketing funds for the promotion. PageMaster Corporation will pay Go Call $3.00 per pager (beginning with pager # 1) and 5% of all airtime renewal revenue for each pager redeemed ",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h008",
+   "category": "Uncapped Liability",
+   "type": "wrong_citation",
+   "quote": "(c) is rightfully received by Recipient from a third party who was not known by Recipient to be legally or contractually restricted from disclosing such information; or (d) is independently developed by Recipient without use of or reference to the Discloser's Confidential Information. Recipient will",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h008",
+   "category": "Change Of Control",
+   "type": "false_alarm",
+   "quote": "(h) Neither Party may assign (voluntarily, by operation of law, or otherwise) this Agreement or any rights or obligations under this Agreement without the other Party's prior written consent, which shall not be unreasonably withheld, provided however, that either Party may assign this Agreement with",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h008",
+   "category": "Non-Compete",
+   "type": "false_alarm",
+   "quote": "(vii) it owns or controls the rights granted or licensed to Customer herein; (viii) it is the rightful owner or licensee of all intellectual property rights to the Service, the Auction Platform and products delivered hereunder; (ix) it is now and throughout the Term shall comply with all applicable ",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h008",
+   "category": "Exclusivity",
+   "type": "false_alarm",
+   "quote": "The services provided by Kubient pursuant to each specific engagement by Customer (the \"Service\" or \"Services\") shall be set forth and detailed in individual exhibits attached hereto (each an \"Exhibit\"), which shall be subject to the terms and conditions hereof and be incorporated as part of this Ag",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h009",
+   "category": "Governing Law",
+   "type": "missed",
+   "gold": "This  Agreement  shall be  governed  by and  construed  in      accordance  with the laws of the  Province  of  British  Columbia  (without      regard to its conflict of laws provisions)  which shall be deemed to be the      proper law thereof."
+  },
+  {
+   "contract_id": "h009",
+   "category": "Anti-Assignment",
+   "type": "false_alarm",
+   "quote": "Product  have been made for the Company  and that the Company  shall be the      exclusive  owner  of all  right,  title,  and  interest  in and to the Work      Product and all  Intellectual  Property Rights therein.  Turpin does hereby      assign and transfer to the Company,  effective  upon  cre",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h009",
+   "category": "Exclusivity",
+   "type": "false_alarm",
+   "quote": "Product  have been made for the Company  and that the Company  shall be the      exclusive  owner  of all  right,  title,  and  interest  in and to the Work      Product and all  Intellectual  Property Rights therein.  Turpin does hereby      assign and transfer to the Company,  effective  upon  cre",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h010",
+   "category": "Cap On Liability",
+   "type": "false_alarm",
+   "quote": "Broker Dealer understands and agrees that Issuer shall execute telephone   transactions only in accordance with the terms and conditions of the then current prospectus applicable   to Annuity Contracts and agrees that in consideration for Broker Dealer's right to exercise the telephone   transaction",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h010",
+   "category": "Uncapped Liability",
+   "type": "false_alarm",
+   "quote": "Issuer further represents that the Annuity Contract prospectuses included in   Issuer's registration statement, post-effective amendments, and any supplements thereto, as filed or to be   filed with the SEC, as of their respective effective dates, contain or will contain all statements and   informa",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h010",
+   "category": "Exclusivity",
+   "type": "false_alarm",
+   "quote": "2 . Broker Dealer represents and warrants that it is a broker dealer registered with the SEC under the 1934   Act, a member in good standing of FINRA, and is registered as a broker dealer under state law to the   extent required in order for it or those persons who are registered with it and license",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h010",
+   "category": "Audit Rights",
+   "type": "false_alarm",
+   "quote": "Issuer and Distributor will be   responsible for prospectus delivery annually after the original sale.      10 . Broker Dealer agrees to maintain all books and records relating to the servicing and sale of Annuity   Contracts or interests therein required under the 1934 Act, and any applicable rules",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h011",
+   "category": "Cap On Liability",
+   "type": "missed",
+   "gold": "This Agreement is not, and nothing herein contained and nothing done        pursuant hereto by AIG shall constitute or be construed or deemed to        constitute, an evidence of indebtedness or an obligation or liability of        AIG as guarantor, endorser, surety or otherwise in respect of any   "
+  },
+  {
+   "contract_id": "h011",
+   "category": "Uncapped Liability",
+   "type": "false_alarm",
+   "quote": "Company's second and fourth fiscal quarter, as the case may be, will be        projected to be at least equal to the Specified Minimum Percentage of        the Company's Company Action Level RBC. Notwithstanding the foregoing,        AIG may, at any time as it deems necessary in its sole discretion ",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h011",
+   "category": "Termination For Convenience",
+   "type": "missed",
+   "gold": "AIG shall have the absolute right        to terminate this Agreement upon thirty (30) days' prior written notice        to the Company, which notice shall state the effective date of        termination (the \"Termination Date\"); PROVIDED, HOWEVER, that AIG agrees        not to terminate this Agreemen"
+  },
+  {
+   "contract_id": "h011",
+   "category": "Audit Rights",
+   "type": "false_alarm",
+   "quote": "1. In the event that the Company's Total Adjusted Capital for each of the        Company's first and third fiscal quarters (as determined based on the        Company's first and third fiscal quarterly filed statutory financial        statements, respectively, subject to any adjustments or modificati",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h012",
+   "category": "Anti-Assignment",
+   "type": "false_alarm",
+   "quote": "4. Duties 4.1 The Executive shall serve as Chief Medical Officer and Senior Vice President, Development (reporting to Rick Winningham) or in such other role as the Company may determine. 4.2 During the employment the Executive shall: 4.2.1 devote the whole of their working time, attention and abilit",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h012",
+   "category": "Termination For Convenience",
+   "type": "wrong_citation",
+   "quote": "whether registered or unregistered and including all applications (or rights to apply) for, and renewals or extensions of, such rights and all similar or equivalent rights or forms of protection which subsist or will subsist now or in the future in any part of the world; \"Invention\" means any invent",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h012",
+   "category": "Non-Compete",
+   "type": "false_alarm",
+   "quote": "Termination Without Notice 18.1 The Company may terminate the Executive's employment under this Agreement with immediate effect without notice and with no liability to make any further payment to the Executive (other than in respect of amounts accrued at the Termination Date) if in the reasonable op",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h012",
+   "category": "Exclusivity",
+   "type": "false_alarm",
+   "quote": "8. Expenses The Company shall reimburse any reasonable travel expenses wholly, exclusively and necessarily incurred by the Executive in the proper performance of the Executive's duties under this Agreement subject always to the rules and policies of the Company from time to time and subject to the E",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h012",
+   "category": "Renewal Term",
+   "type": "false_alarm",
+   "quote": "whether registered or unregistered and including all applications (or rights to apply) for, and renewals or extensions of, such rights and all similar or equivalent rights or forms of protection which subsist or will subsist now or in the future in any part of the world; \"Invention\" means any invent",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h012",
+   "category": "Audit Rights",
+   "type": "false_alarm",
+   "quote": "2.1.2 such other longer period as required by law.\n\n2.2 The Executive's period of continuous employment for the purposes of the Employment Rights Act 1996 commenced on 29 October 2013. 3. Pre-Conditions and Warranties The Executive's employment under this Agreement is conditional upon the Executive ",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h013",
+   "category": "Uncapped Liability",
+   "type": "false_alarm",
+   "quote": "8. Indemnification and Insurance.\n\n8.1 Indemnification by Anixa. Anixa will indemnify, defend and hold harmless OntoChem, its Affiliates and their respective Representatives from and against any liability, demand, damage, cost or expense (including reasonable attorney's fees) arising from any third-",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h013",
+   "category": "Change Of Control",
+   "type": "false_alarm",
+   "quote": "9.8 Assignment. Neither Party may assign or otherwise transfer this Agreement (or any of its rights or obligations hereunder) without the prior written consent of the other Party, except that either Party may assign this Agreement without such consent to an entity that acquires all or substantially ",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h013",
+   "category": "Non-Compete",
+   "type": "wrong_citation",
+   "quote": "9.5 Arbitration. The Parties agree that any dispute arising out of, or in connection with, this Agreement, which cannot be amicably resolved between the Parties, will be finally settled by binding arbitration under the then current rules of the International Chamber of Commerce (\"ICC\") by one (1) ar",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h013",
+   "category": "Exclusivity",
+   "type": "false_alarm",
+   "quote": "4.3 Termination of Lead Scaffolds. For each Lead Scaffold, if (a) neither Anixa nor any of its Affiliates, licensees or assignees has dosed the first patient in a human clinical trial for a product incorporating a compound from such Lead Scaffold by the fifth (5th) anniversary of the date of the Sel",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h014",
+   "category": "Anti-Assignment",
+   "type": "false_alarm",
+   "quote": "Exhibit 10.22\n\nMAINTENANCE AGREEMENT\n\nTHIS MAINTENANCE AGREEMENT (this \"Agreement\") is made and entered into as of the 28th day of March 2006 by THAYER EQUITY INVESTORS IV, L.P. (the \"Investor\"), in favor of U.S. BANK NATIONAL ASSOCIATION, a national banking association in its capacity as administra",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h014",
+   "category": "Cap On Liability",
+   "type": "wrong_citation",
+   "quote": "The Agent further acknowledges and agrees that, regardless of whether other \"Events of Default\" (as defined therein) have occurred and are continuing under the Financing Agreement, in no event shall the Investor be obligated to make any Required Capital Contributions hereunder if the Borrowers have ",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h014",
+   "category": "Uncapped Liability",
+   "type": "false_alarm",
+   "quote": "2. Contributions to Capital. The Investor agrees to make, and the applicable Borrower(s) agree(s) to accept, Required Capital Contributions in respect of the applicable 12 Month Period (or shorter period prior to July 3, 2006, as applicable) in an amount sufficient to cause (via an addition to Adjus",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h014",
+   "category": "Termination For Convenience",
+   "type": "false_alarm",
+   "quote": "obtain specific performance of the obligation of the Investor to make the Required Capital Contributions. If specific performance is not a remedy then available to the Agent and the Lenders for any reason, the Agent and the Lenders will suffer damages in an amount which, due to the special nature of",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h014",
+   "category": "Exclusivity",
+   "type": "false_alarm",
+   "quote": "4. Specific Performance and Liquidated Damages. The Investor acknowledges and agrees that if a Maintenance Event of Default (as defined in Section 10 below) has occurred and is continuing hereunder, the Agent, for itself and on behalf of the Lenders, shall have the non-exclusive right to",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h014",
+   "category": "Audit Rights",
+   "type": "false_alarm",
+   "quote": "(a) Unaudited financial statements of the Borrowers required under      Section 8.5 of the Financing Agreement, for the period of four (4)",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h015",
+   "category": "Uncapped Liability",
+   "type": "false_alarm",
+   "quote": "10.3     DISTRIBUTOR shall not apply for registration of the PPG Trademarks in          the People's Republic of China or in any other countries.",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h015",
+   "category": "Non-Compete",
+   "type": "false_alarm",
+   "quote": "23.      ENTIRE AGREEMENT\n\nThis writing, including all documents attached to and/or referenced herein, constitutes the entire agreement between PPG SHANGHAI and DISTRIBUTOR regarding the subject matter hereof, terminating and superseding any prior agreements relating to the subject matter hereof, an",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h015",
+   "category": "Audit Rights",
+   "type": "false_alarm",
+   "quote": "11.2     It is PPG SHANGHAI's responsibility to ensure that mis-delivery of          Product is kept to the minimum. DISTRIBUTOR shall inspect the Products          within 48 hours upon delivery. In case of discrepancy found in Products",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h016",
+   "category": "Uncapped Liability",
+   "type": "false_alarm",
+   "quote": "3. Restriction on Promotion of Competing Products. During the term of this agreement, Distributor shall not market, sell advertise or promote the sale or use of any product or device which is competitive with or substantially similar to the Products, without the prior express written consent of Erch",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h016",
+   "category": "Termination For Convenience",
+   "type": "false_alarm",
+   "quote": "b. Distributor will not copy, reproduce, disclose, disseminate or provide any confidential information to any third party, without the prior written consent of Erchonia. In addition, Distributor agrees that it will use such confidential information only for the purpose of carrying out its obligation",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h017",
+   "category": "Uncapped Liability",
+   "type": "false_alarm",
+   "quote": "For any Product or Solution sold to any perspective clients introduced by Bravatek registered with Fazync via email to IHSI's CEO, Devon Jones, and delivered through Bravatek or a Fazync -designated distribution affiliate(s) or sales channel(s), Bravatek will receive a lead-finder fee, to be mutuall",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h017",
+   "category": "Termination For Convenience",
+   "type": "missed",
+   "gold": "This Agreement may also be terminated by either party upon ninety (90) days written notice."
+  },
+  {
+   "contract_id": "h017",
+   "category": "Exclusivity",
+   "type": "false_alarm",
+   "quote": "Whereas, the parties desire to enter into a business relationship which will designate Bravatek as the project based business partnership channel for governmental and non-governmental departments / agencies / units for the purpose of promoting Fazync relevant capabilities, products and/or service so",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h019",
+   "category": "Uncapped Liability",
+   "type": "false_alarm",
+   "quote": "5 (ii) Gross Negligence. Consultant's gross negligence in the performance of Consultant's duties. (iii) Crimes and Dishonesty. Consultant's conviction of or plea guilty to any crime involving, dishonesty, fraud or moral turpitude. (iv) In the event of termination of this agreement for Cause, the Com",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h019",
+   "category": "Non-Compete",
+   "type": "false_alarm",
+   "quote": "ARTICLE 3 CONFIDENTIALITY AND NON-COMPETITION 3.1 Maintenance of Confidential Information. (a) The Consultant acknowledges that, in the course of performing his obligations hereunder, the Consultant will, either directly or indirectly, have access to and be entrusted with confidential information (w",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h019",
+   "category": "Exclusivity",
+   "type": "false_alarm",
+   "quote": "This Agreement will be construed and interpreted in accordance with the laws of the State of New York without reference to its conflicts of laws principles or the conflicts of laws principles of any other jurisdiction, and each of the parties hereto expressly attorns to the jurisdiction of the court",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h019",
+   "category": "Audit Rights",
+   "type": "false_alarm",
+   "quote": "ARTICLE 3 CONFIDENTIALITY AND NON-COMPETITION 3.1 Maintenance of Confidential Information. (a) The Consultant acknowledges that, in the course of performing his obligations hereunder, the Consultant will, either directly or indirectly, have access to and be entrusted with confidential information (w",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h020",
+   "category": "Uncapped Liability",
+   "type": "missed",
+   "gold": "EXCEPT FOR DAMAGES ARISING UNDER SECTIONS 14.A AND 16.A, IN NO EVENT WILL NETGEAR's OR BAY NETWORKS' TOTAL LIABILITY FOR ANY DAMAGES IN ANY ACTION BASED ON OR ARISING OUT OF OR IN CONNECTION WITH THE AGREEMENT EXCEED THE [*] TO NETGEAR PURSUANT TO THE AGREEMENT."
+  },
+  {
+   "contract_id": "h020",
+   "category": "Non-Compete",
+   "type": "false_alarm",
+   "quote": "The amount of the credit on any unit shall be equal to [*]. The foregoing notwithstanding, in the event any of the Products were acquired under special competitive pricing arrangements, the credit on such Products shall be [*].",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h020",
+   "category": "Exclusivity",
+   "type": "wrong_citation",
+   "quote": "NETGEAR reserves the right to sell or license Products in the Territory to customers other than distributors such as, but not limited to resellers who procure Products at centralized locations for resale to end-use customers solely through their wholly or majority owned retail outlets, both store-fr",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h021",
+   "category": "Cap On Liability",
+   "type": "wrong_citation",
+   "quote": "The obligation of the Company to defend and indemnify as set out in this Paragraph 9.7 shall survive the termination of this Agreement and shall not be limited by any other limitation of liability elsewhere in the Agreement. 9.8 Product Liability: Prior to first commercial sale of any LICENSED PRODU",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h021",
+   "category": "Uncapped Liability",
+   "type": "false_alarm",
+   "quote": "Such fee shall be paid after only the first to occur of either a Liquidation Event or an Initial Public Offering. The respective fees, when and if payable, shall be paid upon closing; except that if there are additional contingent amounts (\"Trailing Consideration\") payable upon the occurrence of sub",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h021",
+   "category": "Change Of Control",
+   "type": "wrong_citation",
+   "quote": "May 3, 2016 4.4 \"Aggregate Consideration\" means the amount equal to: 4.4.1 In the case of an Asset Sale, the sum of: (a) all cash, and the fair market value of all securities or other property transferred to COMPANY at the time of the transaction, less all current and long-term liabilities (but not ",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h021",
+   "category": "Exclusivity",
+   "type": "false_alarm",
+   "quote": "Exhibit 6.2 NON-EXCLUSIVE LICENSE AGREEMENT BETWEEN THE JOHNS HOPKINS UNIVERSITY & VIRTUOSO SURGICAL, INC.",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h022",
+   "category": "Termination For Convenience",
+   "type": "missed",
+   "gold": "Company at its sole discretion may at any time alter or cease providing the Customer Service which it has agreed to provide to Client relating to Client Website pursuant to this Agreement without any liability to Company."
+  },
+  {
+   "contract_id": "h022",
+   "category": "Exclusivity",
+   "type": "false_alarm",
+   "quote": "(d) Company License and Credit. Client hereby grants to Company a non-exclusive and limited license to use Client's trade names, logos and other trademarks in connection with Company advertising, marketing and promotion of its products and services. Client agrees that any unsolicited positive feedba",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h023",
+   "category": "Anti-Assignment",
+   "type": "false_alarm",
+   "quote": "10.3 Assignment. This Agreement shall be binding upon, and shall inure to the benefit of and be enforceable by, the parties hereto and their respective legal representatives, successors and assigns, but no other person shall acquire or have any rights under this Agreement.",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h023",
+   "category": "Cap On Liability",
+   "type": "missed",
+   "gold": "In the event the Company terminates this Agreement, the Company shall pay to HDI a termination payment, (the \"Termination Payment\") the amount of which shall be an amount equal to the aggregate Net Sales for the twelve (12) months preceding the Termination Date less $800,000, the balance of which sh"
+  },
+  {
+   "contract_id": "h023",
+   "category": "Termination For Convenience",
+   "type": "false_alarm",
+   "quote": "-12-\n\nfor any reason, such provision shall be deemed to be severable from the remaining provisions of this Agreement, which shall otherwise remain in full force and effect.",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h023",
+   "category": "Non-Compete",
+   "type": "missed",
+   "gold": "Except as provided in Section 6.2, during the term of this Agreement, the Company shall not participate in any project similar to the Site on the Internet with respect to Deerskin Products or products substantially similar to Deerskin Products (including, without limitation, the products of Wilson's"
+  },
+  {
+   "contract_id": "h024",
+   "category": "Uncapped Liability",
+   "type": "missed",
+   "gold": "Except for claims arising under section 6, in no event will either party be liable for any special, indirect, incidental or consequential damages."
+  },
+  {
+   "contract_id": "h024",
+   "category": "Exclusivity",
+   "type": "false_alarm",
+   "quote": "1. Form of Sponsorship. During the term of this Agreement, Tickets shall be MP3.com's exclusive partner/source for sports, entertainment, and travel tickets, and MP3.com shall include a Tickets Portal on the \"Music\" page and the \"Pop,\" \"Rock\" and \"Alternative\" genre pages on the Website. A \"Portal\" ",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h024",
+   "category": "Audit Rights",
+   "type": "false_alarm",
+   "quote": "5. Measurement. Upon request, Tickets shall have access to pertinent statistics related to Impressions covering the period of this contract. Tickets agrees to accept MP3.com's measurement of Impressions (the \"Count\") according to MP3.com's logs and other tracking devices and/or software MP3.com may ",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h025",
+   "category": "Uncapped Liability",
+   "type": "false_alarm",
+   "quote": "11.3 Cure Period. Notwithstanding the foregoing, any Event of Default will not be deemed to have occurred until fifteen (15) days after the non-defaulting party has provided the defaulting party with written notice specifying the Event of Default and such Event of Default remains uncured.",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h025",
+   "category": "Termination For Convenience",
+   "type": "false_alarm",
+   "quote": "11.5 Cooperation Upon Termination. If this Agreement is terminated for any reason, the parties agree to cooperate with one another and to take all actions necessary to rescind this Agreement and return the parties to the status quo ante.",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h025",
+   "category": "Exclusivity",
+   "type": "false_alarm",
+   "quote": "14. Modification and Waiver; Remedies Cumulative. No modification of any provision of this Agreement will be effective unless in writing and signed by all parties. No failure or delay on the part of Programmer or Licensee in exercising any right or power under this Agreement will operate as a waiver",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h026",
+   "category": "Anti-Assignment",
+   "type": "false_alarm",
+   "quote": "Pricing: Reseller will obtain pricing quote from Company for each opportunity. Contract is renewable for 1 year extension by amendment to this agreement. Either Party may terminate this agreement for non-cause with a sixty (60) written notice.   The parties agree as follows:   1. Definitions.   a. \"",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h026",
+   "category": "Cap On Liability",
+   "type": "missed",
+   "gold": "EXCEPT FOR IN THE EVENT OF WILLFUL MISCONDUCT OR GROSS NEGLIGENCE, THE RESELLER AND ITS AFFILIATES SHALL NOT BE LIABLE TO THE COMPANY, AND SHALL HAVE NO OBLIGATION TO INDEMNIFY OR HOLD HARMLESS THE COMPANY, WITH RESPECT TO OR IN CONNECTION WITH ANY LOSS RESULTING FROM OR CAUSED BY THE COMPANY PRODUC"
+  },
+  {
+   "contract_id": "h026",
+   "category": "Uncapped Liability",
+   "type": "false_alarm",
+   "quote": "e. Upon termination or expiration of this Agreement, other than with respect to customers of the Reseller existing at any time prior to the termination or expiration and with respect to ongoing sales or prospective sales, Reseller (i) shall immediately discontinue any use of the name, logotype, Mark",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h026",
+   "category": "Termination For Convenience",
+   "type": "missed",
+   "gold": "Either Party may terminate this agreement for non-cause with a sixty (60) written notice."
+  },
+  {
+   "contract_id": "h027",
+   "category": "Termination For Convenience",
+   "type": "false_alarm",
+   "quote": "\"Subscriber\" means any individual who purchases mobile content programming and: (a) who actually pays the applicable Subscription Fee; and (b) does not receive a refund of such Subscription Fee for any reason within thirty (30) days from the end of the payment period for which the Subscription Fee w",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h027",
+   "category": "Change Of Control",
+   "type": "false_alarm",
+   "quote": "Notwithstanding the prior sentence, either party may assign this Agreement in its entirety without the other party's consent to any of the following: (i) the assignor's successor in a consolidation or merger, (ii) the assignor's successor in an acquisition of all or substantially all of the assets, ",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h027",
+   "category": "Exclusivity",
+   "type": "false_alarm",
+   "quote": "3. IMNTV OBLIGATIONS.\n\n3.1 Grant of License. During the Term, for the activities described in this Agreement, IMNTV hereby grants Distributor non-exclusive rights and licenses necessary within the Territory to: (a) copy, store digitally, host and stream the Programming; (b) publicly perform, publicl",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h027",
+   "category": "Renewal Term",
+   "type": "missed",
+   "gold": "IMNTV will extend the Agreement on the same terms and conditions for additional one-year terms, providing Distributor and IMNTV agree, predicated on satisfactory performance by both parties"
+  },
+  {
+   "contract_id": "h029",
+   "category": "Cap On Liability",
+   "type": "false_alarm",
+   "quote": "6.       Sales Disclosures. ENVISION will provide SIERRA with demand projections          for the  Product and SIERRA will  produce  enough  Product to meet such          demand projections.  ENVISION will inform SIERRA of committed sales and          SIERRA  will  increase  or  scale  up its  produ",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h029",
+   "category": "Non-Compete",
+   "type": "false_alarm",
+   "quote": "Neither          party may use the proprietary information  except in furtherance of the          goals of this  Agreement and is further  prohibited  from utilizing the          Proprietary  Information  directly  nor  indirectly  to  engage  in any          business activity which is competitive w",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h030",
+   "category": "Termination For Convenience",
+   "type": "missed",
+   "gold": "Upon Diplomat giving Tadeo at least sixty (60) days advance written notice of termination of this Agreement."
+  },
+  {
+   "contract_id": "h030",
+   "category": "Non-Compete",
+   "type": "false_alarm",
+   "quote": "(d) If any provisions of this Agreement (or any portion thereof) or the application of any such provision (or any portion thereof) to any person or circumstance shall be held invalid, illegal or unenforceable in any respect by a court of competent jurisdiction, such invalidity, illegality or unenfor",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h030",
+   "category": "Exclusivity",
+   "type": "false_alarm",
+   "quote": "- 6 -\n\npatents, trade secrets, and any other proprietary rights inherent therein and appurtenant thereto (collectively, \"Host Materials\") shall remain the sole and exclusive property of Tadeo or its suppliers. To the extent, if any, that ownership of the Hose Materials does not automatically vest in",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h030",
+   "category": "Renewal Term",
+   "type": "missed",
+   "gold": "Diplomat or Tadeo, if such party is not in default of the terms of this Agreement, may extend the term of this Agreement for an additional one year (\"Additional Period\"), provided the extending party gives the other party at least sixty (60) days advance written notice before the end of the Period."
+  },
+  {
+   "contract_id": "h031",
+   "category": "Anti-Assignment",
+   "type": "false_alarm",
+   "quote": "This Agreement shall be binding on all parties' respective assigns and successors.",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h031",
+   "category": "Termination For Convenience",
+   "type": "false_alarm",
+   "quote": "The decision to join this alliance is at the absolute discretion of Chief James E. Billie and Craig Talesman. TKCI affirms that it shall not have any claim towards SIC if the management decides not to sign the agreement in the investigation stage, and before any agreements are signed, for any reason",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h031",
+   "category": "Change Of Control",
+   "type": "false_alarm",
+   "quote": "Overview\n\nThe purpose and intent of this strategic alliance is to combine the resources and talents of, TKCI and SIC, in order to take advantage of every opportunity permitted by tribal sovereignty to create revenue streams in multiple areas in conjunction with operating partners that have existing ",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h031",
+   "category": "Non-Compete",
+   "type": "false_alarm",
+   "quote": "Overview\n\nThe purpose and intent of this strategic alliance is to combine the resources and talents of, TKCI and SIC, in order to take advantage of every opportunity permitted by tribal sovereignty to create revenue streams in multiple areas in conjunction with operating partners that have existing ",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h031",
+   "category": "Renewal Term",
+   "type": "false_alarm",
+   "quote": "Term\n\nThe term of this Agreement is twenty-four (24) months. The Agreement may be renewed, subject to mutual written approval.",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h032",
+   "category": "Uncapped Liability",
+   "type": "missed",
+   "gold": "Except with regard to a breach of confidentiality, a party's indemnification obligations hereunder, or infringement of intellectual property rights, either party's total liability to the other party under this Agreement shall be limited to the amounts paid or payable by the Reseller to Todos during "
+  },
+  {
+   "contract_id": "h032",
+   "category": "Non-Compete",
+   "type": "false_alarm",
+   "quote": "3.7 Todos shall appoint a relationship manager, who shall serve as the primary point of contact with Reseller regarding all maters arising from the business relationship contemplated in this Agreement. 3.8 Todos shall be available for periodic meetings with the Reseller to discuss any issues arising",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h033",
+   "category": "Uncapped Liability",
+   "type": "false_alarm",
+   "quote": "All the negotiations between Company and Distributor will be by INCOTERMS Ex-works, in origin farm, in Brazil. So will must be respected the Transite Time to destiny delivery. Should Company fail to timely accept or reject an order from Distributor in accordance with this Section, such order shall b",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h033",
+   "category": "Termination For Convenience",
+   "type": "false_alarm",
+   "quote": "Distributor shall limit its activities with respect to the Products to Customers located within the Territory and refrain from selling or otherwise transferring, directly or indirectly, the Products to any person outside the Territory, without the express written consent of Company. Company shall no",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h033",
+   "category": "Audit Rights",
+   "type": "false_alarm",
+   "quote": "(c) Company shall package the Products for shipment in accordance with Distributor's instructions. All shipments of Products for Customers in the Territory, and any freight and shipping costs related thereto, will be Distributor's responsibility. All shipments will be prepared and shipped from Compa",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h034",
+   "category": "Anti-Assignment",
+   "type": "false_alarm",
+   "quote": "4.2.9 Party A shall not assign to any third party the functions and contents used in the website column(s) that are made the subject matter of this cooperation agreement. In addition, Party A shall not use the functions and information provided by Party B to carry out any commercial activities.",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h034",
+   "category": "Cap On Liability",
+   "type": "false_alarm",
+   "quote": "4.4 Exemption of Liabilities With Respect to the Search Engine (by Party B)\n\nSee Annex 1. The Parties agree that the exemption of liabilities in the annex is applicable to the transactions hereunder. Within the scope of exemption clause, Party B and its affiliates are not liable for any compensation",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h034",
+   "category": "Uncapped Liability",
+   "type": "false_alarm",
+   "quote": "Chapter 6 License\n\n6.1 The search results provided by Party B and the intellectual property of any related technology shall be owned by Party B, without authorization, Party A shall not amend, deduct, split or reverse Party B's technologies and programs. Party A shall not obtain the source codes of ",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h034",
+   "category": "Non-Compete",
+   "type": "wrong_citation",
+   "quote": "7.2.1 Upon the written consent of the other party;\n\n  7.2.2 As according to the orders or requirements of the competent courts, any governmental agencies or administrative agencies;",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h034",
+   "category": "Exclusivity",
+   "type": "missed",
+   "gold": "All act which may damage the right of user of Baidu promotion, damage user experience, disturb market cooperation order of the Union, adversely affect Baidu product and business reputation of Baidu, constitute unfair competition against Baidu or violate legal right of Baidu are forbidden by the Unio"
+  },
+  {
+   "contract_id": "h034",
+   "category": "Renewal Term",
+   "type": "wrong_citation",
+   "quote": "9.1.1 The Cooperation Term is expired and the parties determine not to renew;\n\n  9.1.2 The non-breaching party terminates this Agreement according to Article 8.1 hereof;",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h035",
+   "category": "Cap On Liability",
+   "type": "false_alarm",
+   "quote": "e. Relationship of the Parties. It is expressly  understood and agreed      that (i) in the performance of Services under this Agreement,  the Business      Affiliate shall at all times act as an independent  contractor with respect      to UDC and not as an employee or agent of UDC and (ii) nothing",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h035",
+   "category": "Termination For Convenience",
+   "type": "missed",
+   "gold": "This Agreement  shall become  effective on the Effective Date      and shall  continue in effect until  either  Party  informs the other Party      with thirty (30) day prior written notice of termination of this Agreement."
+  },
+  {
+   "contract_id": "h035",
+   "category": "Audit Rights",
+   "type": "missed",
+   "gold": "Make available,  during normal business hours, at a Party=s offices      all records, books, agreements, policies and procedures relating to the use      and/or  disclosure  of  Confidential  Information  that is  subject to this      Agreement,  to the other  Party  within ten (10) days of a Party'"
+  },
+  {
+   "contract_id": "h036",
+   "category": "Anti-Assignment",
+   "type": "false_alarm",
+   "quote": "ARTICLE X \"Amendment and Assignment\"\n\nThis Agreement may be altered, amended or modified, including the addition of any extra policy provisions, by a written instrument signed by the Employer and the Employee. Either party may, subject to the limitations of Article IV, assign its interest and obliga",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h036",
+   "category": "Termination For Convenience",
+   "type": "missed",
+   "gold": "This Agreement may be terminated at any time while the Employee is living by written notice thereof by either the Employer or the Employee to the other; and, in any event, this Agreement will terminate upon termination of the Employee's employment."
+  },
+  {
+   "contract_id": "h036",
+   "category": "Exclusivity",
+   "type": "false_alarm",
+   "quote": "\"Base Salary\" means the Employee's total base salary as of each January 1st exclusive of special payments such as bonuses or commissions, but including any salary reductions made in accordance with Section 125 or 401(k) of the Code.",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h037",
+   "category": "Cap On Liability",
+   "type": "false_alarm",
+   "quote": "o    ITS will deliver working systems no later than 30 days after a hard           copy purchase order is received from COMWARE.      o    ITS will provide free technical support to customers who have           purchased ITS systems for a period of 30 days. After the 30 day free           technical ",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h038",
+   "category": "Cap On Liability",
+   "type": "false_alarm",
+   "quote": "Force Majeure It is agreed that neither Party shall be liable for any delay or failure to perform its obligations hereunder in whole or in part when such delay or non- performance results from causes beyond such Party's control, including, but not limited to, fires, strikes, insurrections, riots, em",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h038",
+   "category": "Renewal Term",
+   "type": "false_alarm",
+   "quote": "Term and Termination Subject to Article 22.2, this Agreement shall remain in force for an Initial Period of 1 year, which may be renewed by mutual consent for such period as the Parties may agree (\"Term\"), unless it is terminated earlier in accordance with this Agreement or for any of the following ",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h038",
+   "category": "Audit Rights",
+   "type": "false_alarm",
+   "quote": "Leclanch\u00e9 shall work with Oak Ridge to examine what elements of the Products and Services can be supplied locally by Oak Ridge (e.g. assembly of pre- designed modules);",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h039",
+   "category": "Uncapped Liability",
+   "type": "false_alarm",
+   "quote": "The Developer shall indemnify and hold harmless the Client and its officers, members, managers, employees, agents, contractors, sub licensees, affiliates, subsidiaries, successors and assigns from and against any and all damages, liabilities, costs, expenses, claims, and/or judgments, including, wit",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h039",
+   "category": "Termination For Convenience",
+   "type": "wrong_citation",
+   "quote": "(b) Responsibilities after Termination. Following the termination of this Agreement for any reason, the Client shall promptly pay the Developer according to the terms of Exhibit A for Services rendered before the effective date of the termination (the \"Termination Date\"). The Developer acknowledges ",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h039",
+   "category": "Change Of Control",
+   "type": "false_alarm",
+   "quote": "Perform the Services in a workmanlike manner and with professional diligence and skill, as a fully trained, skilled, competent, and experienced personnel. 4. On completion of the Application System, assist the Client in installation of the Application System to its final location, which assistance w",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h039",
+   "category": "Renewal Term",
+   "type": "false_alarm",
+   "quote": "\u25cf Monetization / Subscription Model \u25cf Mirco social betting \u25cf Peer to Peer betting \u25cf Group betting \u25cf Dynamic Quiz game Engine \u25cf Other dynamic Game Engines \u25cf Homepage with newsfeed, how to play screens, institutional information, Twitter feeds, promotions and other CTAs. \u25cf Historical data with \"How yo",
+   "confidence": "low"
+  },
+  {
+   "contract_id": "h040",
+   "category": "Termination For Convenience",
+   "type": "missed",
+   "gold": "This Agreement may be terminated by (a) the written agreement of the Parties or (b) by either Party upon 5 days written notice to the other Party."
+  },
+  {
+   "contract_id": "h040",
+   "category": "Non-Compete",
+   "type": "false_alarm",
+   "quote": "2.7 Severability. If any provision of this Agreement shall be held invalid or unenforceable by a court or regulatory body of competent jurisdiction, the remainder of this Agreement shall remain in full force and effect.",
+   "confidence": "low"
+  }
+ ],
+ "micro": {
+  "findings": 456,
+  "findings_correct": 128,
+  "gold_spans": 214,
+  "gold_spans_hit": 146,
+  "tp": 129,
+  "tn": 151,
+  "fp": 99,
+  "fn": 21,
+  "detected_ungrounded": 13,
+  "detection": {
+   "precision": 0.5657894736842105,
+   "recall": 0.86,
+   "f1": 0.6825396825396826
+  },
+  "grounded_detection": {
+   "precision": 0.5087719298245614,
+   "recall": 0.8467153284671532,
+   "f1": 0.6356164383561643
+  },
+  "finding_precision": 0.2807017543859649,
+  "span_recall": 0.6822429906542056,
+  "weighted_error_cost": 181
+ },
+ "confidence_calibration": {
+  "low": {
+   "correct": 128,
+   "total": 456,
+   "precision": 0.2807017543859649
+  }
+ },
+ "guardrails": {
+  "dropped_unverified_quote": 0,
+  "dropped_unknown_category": 0,
+  "reanchored": 0,
+  "kept": 456
+ },
+ "calls": 0,
+ "cost_usd": 0.0,
+ "errors": [],
+ "wall_s": 0.0,
+ "provider": "rules",
+ "model": "-",
+ "split": "holdout",
+ "prompt_version": "extract-v1",
+ "contracts": 40
+}

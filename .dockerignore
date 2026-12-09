@@ -1,0 +1,10 @@
+*
+!pyproject.toml
+!uv.lock
+!README.md
+!src/
+!data/
+!results/
+!web/
+web/node_modules
+web/dist

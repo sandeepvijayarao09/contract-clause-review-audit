@@ -1,0 +1,2845 @@
+{
+ "h001": {
+  "contract_id": "h001",
+  "findings": [
+   {
+    "category": "Anti-Assignment",
+    "start": 3142,
+    "end": 3304,
+    "quote": "not assign this Agreement or transfer, lease, export or grant a sublicence of the Work to any Person, except as and when authorized to do so by Garman in writing;",
+    "paragraph": 17,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Prohibits Sparkling from assigning the Agreement without Garman's written authorization.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Renewal Term",
+    "start": 10077,
+    "end": 10156,
+    "quote": "For a renewable one-year term commencing upon the Maintenance Commencement Date",
+    "paragraph": 36,
+    "confidence": "medium",
+    "model_confidence": "medium",
+    "rationale": "Maintenance services run for a one-year term that is renewable, though the renewal mechanism is not stated as automatic.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Cap On Liability",
+    "start": 17191,
+    "end": 17321,
+    "quote": "The exclusive remedy of either party in a claim against the other under this Agreement shall be the recovery of its direct damages",
+    "paragraph": 57,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Limits each party's recovery for claims to direct damages.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Cap On Liability",
+    "start": 17323,
+    "end": 17647,
+    "quote": "In no event shall either party be liable to the other for the recovery of any special, indirect or consequential damages even if the defendant party had been advised of the possibility of such damages including but not limited to lost profits, lost revenues, failure to realize expected savings, loss of data and loss of use",
+    "paragraph": 57,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Excludes special, indirect, and consequential damages, including lost profits and loss of data.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Uncapped Liability",
+    "start": 17810,
+    "end": 17906,
+    "quote": "The limitation of liability in this Section 15 shall not apply to breaches of Sections 13 and 14",
+    "paragraph": 57,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Expressly carves breaches of the IP indemnity (Section 13) and confidentiality (Section 14) out of the liability limitation.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Audit Rights",
+    "start": 19559,
+    "end": 19717,
+    "quote": "provided that Sparkling may itself or by retaining independent experts, examine and test the materials for compliance with the obligations of Garman hereunder",
+    "paragraph": 64,
+    "confidence": "low",
+    "model_confidence": "low",
+    "rationale": "Lets Sparkling examine and test Garman's deposited materials for compliance, which is only a partial audit-type right.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Termination For Convenience",
+    "start": 20873,
+    "end": 20979,
+    "quote": "Sparkling may terminate this Agreement at any time upon ninety (90) calendar days written notice to Garman",
+    "paragraph": 67,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Allows Sparkling to terminate at any time without cause on ninety days' written notice.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Anti-Assignment",
+    "start": 25356,
+    "end": 25512,
+    "quote": "Neither party may assign this Agreement or any rights and obligations under this Agreement to any third party without the written consent of the other party",
+    "paragraph": 81,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Requires the other party's written consent before either party assigns the Agreement to a third party.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Governing Law",
+    "start": 26558,
+    "end": 26666,
+    "quote": "This Agreement shall be governed by the laws of Nova Scotia and the laws of Canada applicable in Nova Scotia",
+    "paragraph": 85,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Expressly selects Nova Scotia and Canadian federal law as governing law.",
+    "anchored": "cited_paragraph"
+   }
+  ],
+  "dropped": [],
+  "calls": 1,
+  "cost_usd": 0.0033303,
+  "cached_calls": 0,
+  "errors": [],
+  "model": "haiku",
+  "prompt_version": "extract-v1"
+ },
+ "h002": {
+  "contract_id": "h002",
+  "findings": [],
+  "dropped": [],
+  "calls": 1,
+  "cost_usd": 0.0006403,
+  "cached_calls": 0,
+  "errors": [],
+  "model": "haiku",
+  "prompt_version": "extract-v1"
+ },
+ "h003": {
+  "contract_id": "h003",
+  "findings": [
+   {
+    "category": "Termination For Convenience",
+    "start": 5289,
+    "end": 5481,
+    "quote": "Licensor reserves the right to terminate this Agreement immediately upon written notice for any reason, including if the usage of the Brand is not in compliance with the standards and policies",
+    "paragraph": 5,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Section 4.2 lets Licensor terminate immediately on written notice for any reason.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Cap On Liability",
+    "start": 9320,
+    "end": 9526,
+    "quote": "EXCEPT WITH RESPECT TO LICENSEE'S INDEMNIFICATION OBLIGATIONS UNDER SECTION 7, NEITHER PARTY WILL BE LIABLE TO THE OTHER PARTY FOR SPECIAL, INDIRECT, CONSEQUENTIAL, EXEMPLARY, PUNITIVE OR INCIDENTAL DAMAGES",
+    "paragraph": 10,
+    "confidence": "low",
+    "model_confidence": "low",
+    "rationale": "Section 6.3 excludes consequential and similar damages, which is a damages waiver rather than a monetary cap.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Uncapped Liability",
+    "start": 9320,
+    "end": 9526,
+    "quote": "EXCEPT WITH RESPECT TO LICENSEE'S INDEMNIFICATION OBLIGATIONS UNDER SECTION 7, NEITHER PARTY WILL BE LIABLE TO THE OTHER PARTY FOR SPECIAL, INDIRECT, CONSEQUENTIAL, EXEMPLARY, PUNITIVE OR INCIDENTAL DAMAGES",
+    "paragraph": 10,
+    "confidence": "medium",
+    "model_confidence": "medium",
+    "rationale": "Licensee's Section 7 indemnification obligations are carved out of the consequential damages exclusion, so they are not limited by it.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Anti-Assignment",
+    "start": 11266,
+    "end": 11647,
+    "quote": "Licensee may not assign, transfer, pledge, mortgage or otherwise encumber this Agreement or its right to use the Brand (or assume this Agreement in bankruptcy), in whole or in part, without the prior written consent of Licensor in its sole discretion, except for an assignment outside of bankruptcy to a successor organization that is solely the result of a name change by Licensee",
+    "paragraph": 13,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Section 8 bars assignment by Licensee without Licensor's prior written consent in its sole discretion.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Change Of Control",
+    "start": 11649,
+    "end": 11972,
+    "quote": "For the avoidance of doubt, a merger, change of control, reorganization or sale of all or substantially all of the stock of Licensee shall be deemed an \"assignment\" requiring the above consent, regardless of whether Licensee is the surviving entity or whether such transaction constitutes an assignment under applicable law",
+    "paragraph": 13,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "A change of control of Licensee is deemed an assignment requiring Licensor's consent.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Anti-Assignment",
+    "start": 12090,
+    "end": 12260,
+    "quote": "Any attempted action in violation of the foregoing shall be null and void ab initio and of no force or effect, and shall result in immediate termination of this Agreement",
+    "paragraph": 14,
+    "confidence": "medium",
+    "model_confidence": "medium",
+    "rationale": "An assignment made without the required consent is void and triggers immediate termination.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Governing Law",
+    "start": 13541,
+    "end": 13660,
+    "quote": "THIS AGREEMENT SHALL BE GOVERNED BY, AND CONSTRUED AND INTERPRETED IN ACCORDANCE WITH, THE LAW OF THE STATE OF NEW YORK",
+    "paragraph": 16,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Section 9.4 expressly selects New York law to govern the agreement.",
+    "anchored": "cited_paragraph"
+   }
+  ],
+  "dropped": [],
+  "calls": 1,
+  "cost_usd": 0.0036664,
+  "cached_calls": 0,
+  "errors": [],
+  "model": "haiku",
+  "prompt_version": "extract-v1"
+ },
+ "h004": {
+  "contract_id": "h004",
+  "findings": [
+   {
+    "category": "Exclusivity",
+    "start": 17699,
+    "end": 17844,
+    "quote": "XLI will provide WCC \"Light Sheets\" at no cost for the exclusive use in the limited operations and production to support the PROMOTION activities",
+    "paragraph": 26,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "XLI grants WCC exclusive use of the Light Sheets product for limited operations and production, which is an exclusive right granted to one party.",
+    "anchored": "cited_paragraph"
+   }
+  ],
+  "dropped": [],
+  "calls": 1,
+  "cost_usd": 0.002183,
+  "cached_calls": 0,
+  "errors": [],
+  "model": "haiku",
+  "prompt_version": "extract-v1"
+ },
+ "h005": {
+  "contract_id": "h005",
+  "findings": [
+   {
+    "category": "Exclusivity",
+    "start": 4951,
+    "end": 5018,
+    "quote": "The provision of the Services under this Agreement is non-exclusive",
+    "paragraph": 14,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "This section addresses exclusivity directly, stating that the Services are non-exclusive and that Service Provider may serve other third parties.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Anti-Assignment",
+    "start": 5201,
+    "end": 5390,
+    "quote": "Unless otherwise provided herein, Service Recipient shall not assign or transfer any rights or obligations hereunder to any third party without the prior written consent of Service Provider",
+    "paragraph": 15,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Service Recipient needs Service Provider's prior written consent to assign or transfer any rights or obligations.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Change Of Control",
+    "start": 5392,
+    "end": 5616,
+    "quote": "Service Provider may assign or transfer its rights and obligations hereunder to any third party in connection with, among other things, equity restructuring or business restructuring, without the consent of Service Recipient",
+    "paragraph": 15,
+    "confidence": "low",
+    "model_confidence": "low",
+    "rationale": "Equity restructuring may function like a change of control, but the clause is framed as an assignment right, not a change-of-control trigger.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Exclusivity",
+    "start": 7033,
+    "end": 7090,
+    "quote": "shall be exclusively and solely owned by Service Provider",
+    "paragraph": 20,
+    "confidence": "low",
+    "model_confidence": "low",
+    "rationale": "Intellectual property created from the Services is exclusively owned by Service Provider, which is an exclusive-rights allocation but not an exclusive dealing commitment.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Renewal Term",
+    "start": 13414,
+    "end": 13580,
+    "quote": "This Agreement shall be renewed automatically for another five (5) years upon the expiration unless the Parties confirm, in writing, the termination of this Agreement",
+    "paragraph": 35,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "The Agreement auto-renews for five-year terms unless the Parties agree in writing to terminate.",
+    "anchored": "cited_paragraph"
+   }
+  ],
+  "dropped": [],
+  "calls": 1,
+  "cost_usd": 0.0024587000000000003,
+  "cached_calls": 0,
+  "errors": [],
+  "model": "haiku",
+  "prompt_version": "extract-v1"
+ },
+ "h006": {
+  "contract_id": "h006",
+  "findings": [
+   {
+    "category": "Anti-Assignment",
+    "start": 2025,
+    "end": 2133,
+    "quote": "Recipient may freely assign its rights under this Agreement to receive the Services to any of its affiliates",
+    "paragraph": 1,
+    "confidence": "medium",
+    "model_confidence": "medium",
+    "rationale": "Recipient may assign to affiliates without consent, which is a permitted-assignment carve-out from the consent requirement.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Exclusivity",
+    "start": 3000,
+    "end": 3188,
+    "quote": "Provider Representatives shall be dedicated to solely providing the Services to Recipient and shall not provide any such services or resources to Provider or any other customer of Provider",
+    "paragraph": 3,
+    "confidence": "medium",
+    "model_confidence": "medium",
+    "rationale": "Provider personnel must serve Recipient exclusively, which is an exclusive dealing commitment on the personnel used for the Services.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Termination For Convenience",
+    "start": 9867,
+    "end": 10008,
+    "quote": "Each of the Recipient and the Provider may, in their sole discretion, terminate this Agreement in whole or in part, at any time without cause",
+    "paragraph": 12,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Section 3.2 lets either party terminate without cause on at least 90 days' written notice.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Anti-Assignment",
+    "start": 19304,
+    "end": 19487,
+    "quote": "Provider may not assign, delegate or otherwise transfer either this Agreement or any of its rights, interests, or obligations hereunder without the prior written approval of Recipient",
+    "paragraph": 27,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Provider needs Recipient's prior written approval to assign or transfer the Agreement.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Governing Law",
+    "start": 22261,
+    "end": 22355,
+    "quote": "shall be governed by and construed in accordance with the domestic laws of the State of Israel",
+    "paragraph": 31,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Section 7.2 expressly selects Israeli domestic law to govern the Agreement.",
+    "anchored": "cited_paragraph"
+   }
+  ],
+  "dropped": [],
+  "calls": 1,
+  "cost_usd": 0.0033006000000000003,
+  "cached_calls": 0,
+  "errors": [],
+  "model": "haiku",
+  "prompt_version": "extract-v1"
+ },
+ "h007": {
+  "contract_id": "h007",
+  "findings": [
+   {
+    "category": "Renewal Term",
+    "start": 2100,
+    "end": 2216,
+    "quote": "This term shall be extended for a 1 year period provided 3000 pagers per month are distributed to Purchase customers",
+    "paragraph": 5,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Extends the Term automatically by one year, conditioned on distribution of 3,000 pagers per month.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Exclusivity",
+    "start": 4867,
+    "end": 5039,
+    "quote": "PageMaster Corporation shall not engage in the same or similar                promotion with any other On-Line Casinos from June 1, 1999                through June 1, 2000",
+    "paragraph": 12,
+    "confidence": "medium",
+    "model_confidence": "medium",
+    "rationale": "PageMaster commits not to run similar promotions with other On-Line Casinos during the period, a limited exclusive-dealing style commitment.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Non-Compete",
+    "start": 4867,
+    "end": 5039,
+    "quote": "PageMaster Corporation shall not engage in the same or similar                promotion with any other On-Line Casinos from June 1, 1999                through June 1, 2000",
+    "paragraph": 12,
+    "confidence": "low",
+    "model_confidence": "low",
+    "rationale": "Restricts PageMaster from running similar promotions with a defined group of third parties for a fixed period.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Exclusivity",
+    "start": 5723,
+    "end": 5943,
+    "quote": "Go Call shall not engage in the same or similar promotions during                the Term of this Agreement with any other entity providing paging                services, equipment or other related products and services",
+    "paragraph": 16,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Go Call is barred from dealing with other paging providers in similar promotions during the Term, which is an exclusive dealing commitment.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Non-Compete",
+    "start": 5723,
+    "end": 5943,
+    "quote": "Go Call shall not engage in the same or similar promotions during                the Term of this Agreement with any other entity providing paging                services, equipment or other related products and services",
+    "paragraph": 16,
+    "confidence": "medium",
+    "model_confidence": "medium",
+    "rationale": "Restricts Go Call from running similar promotions with competing paging service providers during the Term.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Audit Rights",
+    "start": 6965,
+    "end": 7183,
+    "quote": "Go                Call, upon ten (10) days written notice, shall have the right to                examine the books and records of PageMaster Corporation to verify                the sales resulting from this promotion",
+    "paragraph": 20,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Gives Go Call the right to examine PageMaster's books and records on written notice.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Cap On Liability",
+    "start": 12079,
+    "end": 12219,
+    "quote": "PageMaster Corporations' liability shall in no event exceed an amount equivalent to the amounts received by PageMaster Corporation hereunder",
+    "paragraph": 27,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Caps PageMaster's liability at the amounts it received under the Agreement.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Governing Law",
+    "start": 12275,
+    "end": 12534,
+    "quote": "This Agreement will be governed by and construed in accordance with the laws of the State of California, exclusive of conflicts of law principles, and will, to the maximum extent practicable, be deemed to call for performance in Los Angeles County, California",
+    "paragraph": 28,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Expressly selects California law as the governing law.",
+    "anchored": "cited_paragraph"
+   }
+  ],
+  "dropped": [],
+  "calls": 1,
+  "cost_usd": 0.0030347,
+  "cached_calls": 0,
+  "errors": [],
+  "model": "haiku",
+  "prompt_version": "extract-v1"
+ },
+ "h008": {
+  "contract_id": "h008",
+  "findings": [
+   {
+    "category": "Exclusivity",
+    "start": 1466,
+    "end": 1581,
+    "quote": "Nothing herein is intended nor shall be construed as creating an exclusive arrangement between Customer and Kubient",
+    "paragraph": 1,
+    "confidence": "low",
+    "model_confidence": "low",
+    "rationale": "This is a disclaimer that no exclusive arrangement exists, not an exclusive dealing commitment.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Renewal Term",
+    "start": 3999,
+    "end": 4066,
+    "quote": "This Agreement will automatically renew for additional 1-year terms",
+    "paragraph": 4,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Automatic renewal for successive one-year terms unless terminated earlier.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Termination For Convenience",
+    "start": 4332,
+    "end": 4471,
+    "quote": "Either Party may terminate this Agreement for any reason following the Initial Term upon ninety (90) days written notice to the other Party",
+    "paragraph": 4,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Either party may terminate for any reason after the Initial Term on 90 days' written notice.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Uncapped Liability",
+    "start": 8449,
+    "end": 8558,
+    "quote": "EXCEPT WITH RESPECT TO THE PARTIES' LIABILITY FOR INDEMNIFICATION, OR LIABILITY FOR BREACH OF CONFIDENTIALITY",
+    "paragraph": 8,
+    "confidence": "medium",
+    "model_confidence": "medium",
+    "rationale": "Indemnification and confidentiality liability are carved out of the consequential-damages waiver, though this is a damages exclusion rather than a monetary cap.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Cap On Liability",
+    "start": 9163,
+    "end": 9289,
+    "quote": "No action, suit or proceeding shall be brought against a Party more than one year after the date of termination this Agreement",
+    "paragraph": 9,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Imposes a one-year time limit on bringing claims after termination.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Governing Law",
+    "start": 20089,
+    "end": 20225,
+    "quote": "This Agreement is governed in all respects by the laws of the State of Delaware without giving effect to its conflict of laws principles",
+    "paragraph": 20,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Expressly selects Delaware law as the governing law.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Anti-Assignment",
+    "start": 24155,
+    "end": 24383,
+    "quote": "Neither Party may assign (voluntarily, by operation of law, or otherwise) this Agreement or any rights or obligations under this Agreement without the other Party's prior written consent, which shall not be unreasonably withheld",
+    "paragraph": 25,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Requires the other party's prior written consent to any assignment, subject to a reasonableness standard and carve-outs.",
+    "anchored": "cited_paragraph"
+   }
+  ],
+  "dropped": [],
+  "calls": 1,
+  "cost_usd": 0.0035698,
+  "cached_calls": 0,
+  "errors": [],
+  "model": "haiku",
+  "prompt_version": "extract-v1"
+ },
+ "h009": {
+  "contract_id": "h009",
+  "findings": [
+   {
+    "category": "Termination For Convenience",
+    "start": 8400,
+    "end": 8550,
+    "quote": "This Agreement may, with written notice, be terminated by      either party should Turpin's  employment with the Company terminate for any      reason",
+    "paragraph": 21,
+    "confidence": "low",
+    "model_confidence": "low",
+    "rationale": "Allows termination by written notice, but the trigger is the end of Turpin's employment rather than a termination without cause.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Governing Law",
+    "start": 10476,
+    "end": 10663,
+    "quote": "This  Agreement  shall be  governed  by and  construed  in      accordance  with the laws of the  Province  of  British  Columbia  (without      regard to its conflict of laws provisions)",
+    "paragraph": 26,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Expressly states that the Agreement is governed by and construed under the laws of the Province of British Columbia.",
+    "anchored": "cited_paragraph"
+   }
+  ],
+  "dropped": [],
+  "calls": 1,
+  "cost_usd": 0.0020709,
+  "cached_calls": 0,
+  "errors": [],
+  "model": "haiku",
+  "prompt_version": "extract-v1"
+ },
+ "h010": {
+  "contract_id": "h010",
+  "findings": [
+   {
+    "category": "Exclusivity",
+    "start": 4498,
+    "end": 4632,
+    "quote": "This appointment is not exclusive and only extends to those   jurisdictions in which the Annuity Contracts have been approved for sale",
+    "paragraph": 10,
+    "confidence": "low",
+    "model_confidence": "low",
+    "rationale": "The appointment is expressly non-exclusive, which addresses exclusivity but does not itself grant or impose an exclusive commitment.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Termination For Convenience",
+    "start": 24389,
+    "end": 24472,
+    "quote": "Any Party hereto may terminate this Agreement at any time upon prior written notice",
+    "paragraph": 32,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Any party may terminate at any time on prior written notice, without requiring cause.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Anti-Assignment",
+    "start": 25119,
+    "end": 25274,
+    "quote": "This Agreement may not be assigned by Broker Dealer without the prior written consent of Issuer and   Distributor, which shall not be unreasonably withheld",
+    "paragraph": 33,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Requires prior written consent of Issuer and Distributor before Broker Dealer may assign the Agreement.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Governing Law",
+    "start": 25285,
+    "end": 25383,
+    "quote": "This Agreement shall be governed by and construed in accordance with the laws of the State of Iowa",
+    "paragraph": 33,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Expressly states that the Agreement is governed by Iowa law.",
+    "anchored": "cited_paragraph"
+   }
+  ],
+  "dropped": [],
+  "calls": 1,
+  "cost_usd": 0.0029819,
+  "cached_calls": 0,
+  "errors": [],
+  "model": "haiku",
+  "prompt_version": "extract-v1"
+ },
+ "h011": {
+  "contract_id": "h011",
+  "findings": [
+   {
+    "category": "Termination For Convenience",
+    "start": 12153,
+    "end": 12287,
+    "quote": "AIG shall have the absolute right        to terminate this Agreement upon thirty (30) days' prior written notice        to the Company",
+    "paragraph": 22,
+    "confidence": "medium",
+    "model_confidence": "medium",
+    "rationale": "AIG may terminate on 30 days' notice, though a proviso restricts when it may do so.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Change Of Control",
+    "start": 12405,
+    "end": 12603,
+    "quote": "AIG agrees        not to terminate this Agreement unless (a) AIG significantly modifies        the corporate structure or ownership of the Company, or (b) AIG sells        the Company to an acquirer",
+    "paragraph": 22,
+    "confidence": "medium",
+    "model_confidence": "medium",
+    "rationale": "A sale of the Company to an acquirer or a significant ownership change is a condition on AIG's termination right.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Change Of Control",
+    "start": 13538,
+    "end": 13722,
+    "quote": "this Agreement will terminate        automatically one year after the closing of any sale of the Company by        AIG, and all provisions hereof will be of no further force and effect",
+    "paragraph": 23,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "The Agreement terminates automatically one year after any sale of the Company by AIG.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Governing Law",
+    "start": 17936,
+    "end": 18100,
+    "quote": "This Agreement shall be governed by and construed in accordance with the        laws of New York, without giving effect to the principles of conflict of        laws",
+    "paragraph": 36,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Paragraph 14 expressly selects New York law and excludes conflict-of-laws principles.",
+    "anchored": "cited_paragraph"
+   }
+  ],
+  "dropped": [],
+  "calls": 1,
+  "cost_usd": 0.0028868,
+  "cached_calls": 0,
+  "errors": [],
+  "model": "haiku",
+  "prompt_version": "extract-v1"
+ },
+ "h012": {
+  "contract_id": "h012",
+  "findings": [
+   {
+    "category": "Termination For Convenience",
+    "start": 4469,
+    "end": 4630,
+    "quote": "shall continue, subject to the remaining terms of this Agreement, until terminated by either party giving the other the following minimum advance written notice:",
+    "paragraph": 9,
+    "confidence": "medium",
+    "model_confidence": "medium",
+    "rationale": "Either party may end the employment without stated cause by giving the minimum notice period.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Termination For Convenience",
+    "start": 18678,
+    "end": 18916,
+    "quote": "The Company may, in its sole and absolute discretion, terminate the Executive's employment under this Agreement at any time and with immediate effect by notifying the Executive that the Company is exercising its right under this clause 17",
+    "paragraph": 30,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "The Company may end employment at any time by notice, without cause, with payment in lieu of notice.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Change Of Control",
+    "start": 27816,
+    "end": 27976,
+    "quote": "If the Executive's employment is terminated at any time by reason of any reconstruction or amalgamation of any Group Company, whether by winding up or otherwise",
+    "paragraph": 45,
+    "confidence": "medium",
+    "model_confidence": "medium",
+    "rationale": "Addresses termination of employment triggered by a reconstruction or amalgamation of a Group Company and waives claims arising from it.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Governing Law",
+    "start": 32015,
+    "end": 32249,
+    "quote": "This Agreement and any dispute or claim arising out of or in connection with it or its subject matter or formation (including non-contractual disputes or claims) shall be governed by and construed in accordance with the law of England",
+    "paragraph": 51,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Expressly states that English law governs the Agreement and related disputes.",
+    "anchored": "cited_paragraph"
+   }
+  ],
+  "dropped": [],
+  "calls": 1,
+  "cost_usd": 0.0035086,
+  "cached_calls": 0,
+  "errors": [],
+  "model": "haiku",
+  "prompt_version": "extract-v1"
+ },
+ "h013": {
+  "contract_id": "h013",
+  "findings": [
+   {
+    "category": "Exclusivity",
+    "start": 8530,
+    "end": 8810,
+    "quote": "During the term of this Agreement, except in the performance of its obligations or exercise of its rights under this Agreement, neither OntoChem nor any of its Affiliates will discover, research, develop, manufacture or commercialize any compound or product directed to any Target",
+    "paragraph": 19,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "OntoChem and its Affiliates are barred from working on compounds directed to the Targets during the term, which is an exclusive commitment.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Non-Compete",
+    "start": 8530,
+    "end": 8810,
+    "quote": "During the term of this Agreement, except in the performance of its obligations or exercise of its rights under this Agreement, neither OntoChem nor any of its Affiliates will discover, research, develop, manufacture or commercialize any compound or product directed to any Target",
+    "paragraph": 19,
+    "confidence": "low",
+    "model_confidence": "low",
+    "rationale": "Restricts OntoChem from operating in the Target field, which is borderline as a non-compete since it is framed as exclusivity.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Audit Rights",
+    "start": 9594,
+    "end": 9672,
+    "quote": "Each Party will provide the other Party with the right to inspect such records",
+    "paragraph": 20,
+    "confidence": "medium",
+    "model_confidence": "medium",
+    "rationale": "Grants each Party a right to inspect the other's records of Research Program activities and Inventions.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Audit Rights",
+    "start": 14065,
+    "end": 14212,
+    "quote": "These records will be available for inspection during regular business hours upon reasonable notice by Anixa, or its duly authorized representative",
+    "paragraph": 31,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Gives Anixa the right to inspect OntoChem's financial books and accounting records.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Termination For Convenience",
+    "start": 14939,
+    "end": 15054,
+    "quote": "This Agreement may be terminated by Anixa, without cause, upon at least thirty (30) days written notice to OntoChem",
+    "paragraph": 33,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Anixa may terminate without cause on 30 days' written notice.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Cap On Liability",
+    "start": 32290,
+    "end": 32423,
+    "quote": "Financial reimbursements claimed according to such indemnification shall not exceed payments received by OntoChem under this contract",
+    "paragraph": 59,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Caps OntoChem's indemnification reimbursements at the payments it received under the contract.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Governing Law",
+    "start": 36123,
+    "end": 36317,
+    "quote": "This Agreement and the rights and obligations of the Parties hereunder will be governed by the laws of the State of Delaware without regard to the conflict of laws provisions of any jurisdiction",
+    "paragraph": 68,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Expressly selects Delaware law to govern the Agreement.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Anti-Assignment",
+    "start": 38892,
+    "end": 39054,
+    "quote": "Neither Party may assign or otherwise transfer this Agreement (or any of its rights or obligations hereunder) without the prior written consent of the other Party",
+    "paragraph": 73,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Requires prior written consent of the other Party for any assignment or transfer, subject to a merger/asset-sale carve-out.",
+    "anchored": "cited_paragraph"
+   }
+  ],
+  "dropped": [],
+  "calls": 1,
+  "cost_usd": 0.0042174,
+  "cached_calls": 0,
+  "errors": [],
+  "model": "haiku",
+  "prompt_version": "extract-v1"
+ },
+ "h014": {
+  "contract_id": "h014",
+  "findings": [
+   {
+    "category": "Cap On Liability",
+    "start": 3751,
+    "end": 4040,
+    "quote": "Notwithstanding the foregoing or any other provision of this Agreement to the contrary, the Agent acknowledges and agrees that the Investor's obligation to make Required Capital Contributions hereunder shall be limited to an aggregate amount of $5,000,000 during the term of this Agreement",
+    "paragraph": 8,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Caps the Investor's aggregate contribution obligation at $5,000,000.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Cap On Liability",
+    "start": 6467,
+    "end": 6613,
+    "quote": "(b) such lesser amount will be the full, agreed and liquidated damages resulting from the occurrence of any Maintenance Event of Default hereunder",
+    "paragraph": 13,
+    "confidence": "medium",
+    "model_confidence": "medium",
+    "rationale": "Fixes the damages recoverable on default at the lesser of the unpaid contributions and outstanding Obligations, which functions as a limit on recovery.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Governing Law",
+    "start": 20244,
+    "end": 20444,
+    "quote": "15. GOVERNING LAW. THE VALIDITY, CONSTRUCTION AND ENFORCEABILITY OF THIS AGREEMENT SHALL BE GOVERNED BY THE LAWS OF THE STATE OF MINNESOTA, WITHOUT GIVING EFFECT TO CONFLICT OF LAWS PRINCIPLES THEREOF",
+    "paragraph": 35,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Expressly selects Minnesota law and excludes conflict-of-laws principles.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Audit Rights",
+    "start": 25271,
+    "end": 25450,
+    "quote": "The Investor agrees to deliver to the Agent, from time to time, promptly following Agent's request therefor, a sworn affidavit or other evidence reasonably acceptable to the Agent",
+    "paragraph": 47,
+    "confidence": "low",
+    "model_confidence": "low",
+    "rationale": "Borderline: the Agent may demand sworn evidence of committed capital, which is a verification right but not a formal audit of books or records.",
+    "anchored": "cited_paragraph"
+   }
+  ],
+  "dropped": [],
+  "calls": 1,
+  "cost_usd": 0.0035084,
+  "cached_calls": 0,
+  "errors": [],
+  "model": "haiku",
+  "prompt_version": "extract-v1"
+ },
+ "h015": {
+  "contract_id": "h015",
+  "findings": [
+   {
+    "category": "Exclusivity",
+    "start": 2941,
+    "end": 3151,
+    "quote": "During the term of this Agreement, DISTRIBUTOR shall have          the exclusive right for selling the Products to Beijing Sino-US Jinche          Yingang Auto Technological Services Limited (the \"Auto Center\")",
+    "paragraph": 15,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Grants DISTRIBUTOR exclusive rights to sell Products to a named customer.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Exclusivity",
+    "start": 3153,
+    "end": 3443,
+    "quote": "PPG          Shanghai or any of its direct or indirect affiliates shall not sell any          of its products directly to the Auto Center or to any of the Auto          Center's affiliates in China or throughout the world, unless PPG          Shanghai obtains Distributor's written approval",
+    "paragraph": 15,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Bars PPG Shanghai and its affiliates from direct sales to the Auto Center absent DISTRIBUTOR's written approval.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Cap On Liability",
+    "start": 18202,
+    "end": 18520,
+    "quote": "DISTRIBUTOR's exclusive remedy          and PPG SHANGHAI's sole responsibility is, at PPG SHANGHAI's option,          limited to the replacement of such nonconforming Product at PPG          SHANGHAI's expense or the refund of the purchase price attributable to          a specific delivery as to which a claim is made",
+    "paragraph": 64,
+    "confidence": "medium",
+    "model_confidence": "medium",
+    "rationale": "Limits the remedy for nonconforming products to replacement or refund, which functions as a warranty liability cap.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Cap On Liability",
+    "start": 25828,
+    "end": 25894,
+    "quote": "In no event shall PPG SHANGHAI be liable for consequential damages",
+    "paragraph": 78,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Excludes PPG SHANGHAI's liability for consequential damages.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Governing Law",
+    "start": 33857,
+    "end": 34017,
+    "quote": "The validity, construction, and performance of this Agreement shall be governed by and interpreted in accordance with the laws of the People's Republic of China",
+    "paragraph": 95,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Expressly selects PRC law to govern validity, construction, and performance.",
+    "anchored": "cited_paragraph"
+   }
+  ],
+  "dropped": [],
+  "calls": 1,
+  "cost_usd": 0.0043287,
+  "cached_calls": 0,
+  "errors": [],
+  "model": "haiku",
+  "prompt_version": "extract-v1"
+ },
+ "h016": {
+  "contract_id": "h016",
+  "findings": [
+   {
+    "category": "Exclusivity",
+    "start": 1162,
+    "end": 1309,
+    "quote": "Erchonia grants Distributor the exclusive, non- transferable right and license to promote, distribute and sell the Products identified in Exhibit A",
+    "paragraph": 2,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Grants the Distributor exclusive rights to promote, distribute and sell the Products in the Territory.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Audit Rights",
+    "start": 3586,
+    "end": 3676,
+    "quote": "All such information shall be available for inspection by Erchonia, upon reasonable notice",
+    "paragraph": 7,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Lets Erchonia inspect the Distributor's sales records on reasonable notice.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Non-Compete",
+    "start": 5697,
+    "end": 6001,
+    "quote": "During the term of this agreement, Distributor shall not market, sell advertise or promote the sale or use of any product or device which is competitive with or substantially similar to the Products, without the prior express written consent of Erchonia, nor shall they assist any third party in doing so",
+    "paragraph": 17,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Bars the Distributor from promoting or selling competing products during the term.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Renewal Term",
+    "start": 8396,
+    "end": 8562,
+    "quote": "This agreement shall automatically renew for a period of three (3) years and upon the parties mutual agreement on new minimum performance goals for the renewal period",
+    "paragraph": 24,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Provides automatic renewal for a three-year term.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Audit Rights",
+    "start": 14231,
+    "end": 14346,
+    "quote": "and to inspect all of Distributors websites, social media accounts and any online information posted by Distributor",
+    "paragraph": 42,
+    "confidence": "medium",
+    "model_confidence": "medium",
+    "rationale": "Lets Erchonia inspect the Distributor's websites and online materials containing the Trademarks, which is inspection-style oversight rather than a records audit.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Cap On Liability",
+    "start": 15376,
+    "end": 15719,
+    "quote": "IN NO EVENT SHALL Erchonia BE LIABLE FOR ANY LOSS OF PROFIT OR ANY OTHER COMMERCIAL DAMAGE, INCLUDING BUT NOT LIMITED TO SPECIAL, INCIDENTAL, CONSEQUENTIAL OR OTHER INDIRECT DAMAGES UNDER ANY CAUSE OF ACTION ARISING OUT OF OR RELATING TO THIS AGREEMENT, INCLUDING, WITHOUT LIMITATION, CLAIMS ARISING FROM MALFUNCTION OR DEFECTS IN THE PRODUCTS",
+    "paragraph": 46,
+    "confidence": "low",
+    "model_confidence": "low",
+    "rationale": "Limits Erchonia's liability by excluding certain damage types, but sets no dollar cap or claim time limit.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Anti-Assignment",
+    "start": 17724,
+    "end": 17922,
+    "quote": "Distributor may not assign to any person any duties or obligations arising under this Agreement without Erchonia's prior written consent (which consent may be withheld in Erchonia's sole discretion)",
+    "paragraph": 51,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Requires Erchonia's prior written consent before the Distributor can assign its duties or obligations.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Governing Law",
+    "start": 19581,
+    "end": 19727,
+    "quote": "This Agreement shall be governed in all respects by the laws of the United States and the State of Florida, except for conflict of laws provisions",
+    "paragraph": 55,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Expressly selects U.S. federal and Florida state law as governing law.",
+    "anchored": "cited_paragraph"
+   }
+  ],
+  "dropped": [],
+  "calls": 1,
+  "cost_usd": 0.0035462000000000002,
+  "cached_calls": 0,
+  "errors": [],
+  "model": "haiku",
+  "prompt_version": "extract-v1"
+ },
+ "h017": {
+  "contract_id": "h017",
+  "findings": [
+   {
+    "category": "Renewal Term",
+    "start": 5863,
+    "end": 6019,
+    "quote": "will be automatically renewed for one (1) additional twelve month period unless either party shall notify the other in writing of its intention not to renew",
+    "paragraph": 5,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "The agreement auto-renews for one additional twelve-month period unless a party gives notice of non-renewal.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Termination For Convenience",
+    "start": 6106,
+    "end": 6196,
+    "quote": "This Agreement may also be terminated by either party upon ninety (90) days written notice",
+    "paragraph": 6,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Either party may terminate on 90 days' written notice without stating a cause.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Governing Law",
+    "start": 6454,
+    "end": 6575,
+    "quote": "This Agreement is entered into in the State of Texas and shall be interpreted according to the laws of the State of Texas",
+    "paragraph": 7,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Expressly selects Texas law to interpret the agreement.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Anti-Assignment",
+    "start": 7583,
+    "end": 7690,
+    "quote": "This Agreement shall not be assignable by either party without the prior written consent of the other party",
+    "paragraph": 8,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Requires the other party's prior written consent before either party can assign.",
+    "anchored": "cited_paragraph"
+   }
+  ],
+  "dropped": [],
+  "calls": 1,
+  "cost_usd": 0.0014200000000000003,
+  "cached_calls": 0,
+  "errors": [],
+  "model": "haiku",
+  "prompt_version": "extract-v1"
+ },
+ "h018": {
+  "contract_id": "h018",
+  "findings": [
+   {
+    "category": "Governing Law",
+    "start": 3156,
+    "end": 3269,
+    "quote": "This Amendment shall be governed by and construed in accordance with the laws of the Commonwealth of Pennsylvania",
+    "paragraph": 6,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Expressly states that Pennsylvania law governs the interpretation of the Amendment.",
+    "anchored": "cited_paragraph"
+   }
+  ],
+  "dropped": [],
+  "calls": 1,
+  "cost_usd": 0.0007506,
+  "cached_calls": 0,
+  "errors": [],
+  "model": "haiku",
+  "prompt_version": "extract-v1"
+ },
+ "h019": {
+  "contract_id": "h019",
+  "findings": [
+   {
+    "category": "Termination For Convenience",
+    "start": 7823,
+    "end": 7973,
+    "quote": "(ii) Without Cause. The Company may terminate Consultant's engagement at any time by giving Consultant 60 days prior written Notice of the termination",
+    "paragraph": 9,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "The Company may terminate without cause on 60 days' written notice.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Termination For Convenience",
+    "start": 8715,
+    "end": 8883,
+    "quote": "The Consultant may voluntarily terminate the Consultant's engagement with the Company at any time by giving the Company 120 days prior written Notice of the termination",
+    "paragraph": 10,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "The Consultant may terminate without good reason on 120 days' written notice.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Change Of Control",
+    "start": 10975,
+    "end": 11060,
+    "quote": "(whether for cause, disability, death, without cause, or by way of change of control)",
+    "paragraph": 12,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Makes termination on a change of control a separate triggering event for the Company's payment obligations.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Change Of Control",
+    "start": 12457,
+    "end": 12533,
+    "quote": "other than for death or Disability or in connection with a change of control",
+    "paragraph": 14,
+    "confidence": "medium",
+    "model_confidence": "medium",
+    "rationale": "Carves change-of-control terminations out of the without-cause termination payment provision, so they are treated differently.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Anti-Assignment",
+    "start": 16476,
+    "end": 16654,
+    "quote": "the respective rights and obligations of the Consultant and the Company under this Agreement will not be assignable by either party without the written consent of the other party",
+    "paragraph": 19,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Assignment of the agreement by either party requires the other party's written consent.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Change Of Control",
+    "start": 17277,
+    "end": 17391,
+    "quote": "this Agreement will remain in force and be binding on any such successor, surviving or acquiring company or entity",
+    "paragraph": 19,
+    "confidence": "medium",
+    "model_confidence": "medium",
+    "rationale": "Provides that the agreement survives a merger, acquisition, or similar transaction involving the Company.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Governing Law",
+    "start": 18603,
+    "end": 18820,
+    "quote": "This Agreement will be construed and interpreted in accordance with the laws of the State of New York without reference to its conflicts of laws principles or the conflicts of laws principles of any other jurisdiction",
+    "paragraph": 21,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Expressly selects New York law to govern the Consultant Agreement.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Anti-Assignment",
+    "start": 29959,
+    "end": 30082,
+    "quote": "may not be transferred or assigned in whole or in part without compliance with applicable federal and state securities laws",
+    "paragraph": 34,
+    "confidence": "low",
+    "model_confidence": "low",
+    "rationale": "Restricts transfer of the warrant and shares, though the restriction is securities-law compliance rather than counterparty consent.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Governing Law",
+    "start": 32072,
+    "end": 32240,
+    "quote": "This Warrant shall be governed by and construed in accordance with the laws of the State of New York, without giving effect to its principles regarding conflicts of law",
+    "paragraph": 36,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Expressly selects New York law to govern the attached warrant.",
+    "anchored": "cited_paragraph"
+   }
+  ],
+  "dropped": [],
+  "calls": 1,
+  "cost_usd": 0.0041535,
+  "cached_calls": 0,
+  "errors": [],
+  "model": "haiku",
+  "prompt_version": "extract-v1"
+ },
+ "h020": {
+  "contract_id": "h020",
+  "findings": [
+   {
+    "category": "Exclusivity",
+    "start": 3219,
+    "end": 3298,
+    "quote": "Distributor shall be the only distributor appointed by NETGEAR in the Territory",
+    "paragraph": 13,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "During the initial one-year term, Distributor is granted exclusive distributor status in the Territory.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Audit Rights",
+    "start": 24339,
+    "end": 24537,
+    "quote": "the Distributor will grant the right for a NETGEAR representative to visit the Distributor's place of business during normal business hours at a mutually agreed upon time to examine such information",
+    "paragraph": 66,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "NETGEAR may request business information and send a representative to examine it at Distributor's premises, up to twice a year.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Renewal Term",
+    "start": 30966,
+    "end": 31062,
+    "quote": "will automatically renew for successive one (1) year periods unless terminated as provided below",
+    "paragraph": 81,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Agreement automatically renews for successive one-year periods unless terminated.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Termination For Convenience",
+    "start": 31087,
+    "end": 31216,
+    "quote": "This Agreement may be canceled at any time without cause, by either party upon ninety (90) days written notice to the other party",
+    "paragraph": 82,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Either party may cancel without cause on ninety days' written notice.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Cap On Liability",
+    "start": 35002,
+    "end": 35263,
+    "quote": "EXCEPT FOR DAMAGES ARISING UNDER SECTIONS 14.A AND 16.A, IN NO EVENT WILL NETGEAR's OR BAY NETWORKS' TOTAL LIABILITY FOR ANY DAMAGES IN ANY ACTION BASED ON OR ARISING OUT OF OR IN CONNECTION WITH THE AGREEMENT EXCEED THE [*] TO NETGEAR PURSUANT TO THE AGREEMENT",
+    "paragraph": 90,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Caps NETGEAR's total liability at an amount redacted as [*], with exceptions.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Uncapped Liability",
+    "start": 35002,
+    "end": 35057,
+    "quote": "EXCEPT FOR DAMAGES ARISING UNDER SECTIONS 14.A AND 16.A",
+    "paragraph": 90,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Damages arising under the IP infringement and bodily injury indemnities are excluded from NETGEAR's liability cap.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Cap On Liability",
+    "start": 35265,
+    "end": 35528,
+    "quote": "EXCEPT FOR DAMAGES ARISING FROM BREACH OF SECTIONS 6.C AND 12,13 OR 17, IN NO EVENT WELL DISTRIBUTOR's TOTAL LIABILITY FOR ANY DAMAGES IN ANY ACTION BASED ON OR ARISING OUT OF OR IN CONNECTION WITH THE AGREEMENT EXCEED THE [*] TO NETGEAR PURSUANT TO THE AGREEMENT",
+    "paragraph": 90,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Caps Distributor's total liability at an amount redacted as [*], with exceptions.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Uncapped Liability",
+    "start": 35265,
+    "end": 35335,
+    "quote": "EXCEPT FOR DAMAGES ARISING FROM BREACH OF SECTIONS 6.C AND 12,13 OR 17",
+    "paragraph": 90,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Damages from breach of the listed sections are excluded from Distributor's liability cap.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Audit Rights",
+    "start": 37693,
+    "end": 37876,
+    "quote": "NETGEAR or its representative, at NETGEAR's cost may review these records during normal business hours for the sole purpose of determining Distributor's compliance with this Agreement",
+    "paragraph": 97,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "NETGEAR may review Distributor's compliance records during business hours.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Anti-Assignment",
+    "start": 38484,
+    "end": 38652,
+    "quote": "This Agreement may not be assigned by either party without prior written permission from the other party, which permission shall not be unreasonably withheld or delayed",
+    "paragraph": 100,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Assignment requires the other party's prior written permission, which cannot be unreasonably withheld or delayed.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Governing Law",
+    "start": 39083,
+    "end": 39187,
+    "quote": "is governed by the laws of the State of California except that body of law dealing with conflicts of law",
+    "paragraph": 101,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Expressly selects California law to govern the agreement.",
+    "anchored": "cited_paragraph"
+   }
+  ],
+  "dropped": [],
+  "calls": 1,
+  "cost_usd": 0.005201600000000001,
+  "cached_calls": 0,
+  "errors": [],
+  "model": "haiku",
+  "prompt_version": "extract-v1"
+ },
+ "h021": {
+  "contract_id": "h021",
+  "findings": [
+   {
+    "category": "Anti-Assignment",
+    "start": 4252,
+    "end": 4402,
+    "quote": "JHU hereby grants to the Company a non-exclusive, non-transferable license to make, have made, import, offer for sale and sell the LICENSED PRODUCT(S)",
+    "paragraph": 7,
+    "confidence": "low",
+    "model_confidence": "low",
+    "rationale": "The license is described as non-transferable, which indirectly restricts transfer of the Company's rights.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Audit Rights",
+    "start": 7968,
+    "end": 8173,
+    "quote": "The Company shall permit the inspection and copying of such records, files and books of account by JHU or its agents during regular business hours upon ten (10) business days' written notice to the Company",
+    "paragraph": 12,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Paragraph 4.6 gives JHU inspection and copying rights over Company books and records on notice.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Termination For Convenience",
+    "start": 11942,
+    "end": 12093,
+    "quote": "Company may terminate this Agreement and the license granted herein, for any reason, upon giving JHU sixty (60) days written notice under Paragraph 8.1",
+    "paragraph": 18,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Paragraph 6.2 lets the Company terminate for any reason on sixty days' written notice.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Audit Rights",
+    "start": 14321,
+    "end": 14408,
+    "quote": "JHU shall have the right to audit any and all Company records related to this Agreement",
+    "paragraph": 22,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Paragraph 9.1 gives JHU an express right to audit Company records.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Anti-Assignment",
+    "start": 14529,
+    "end": 14752,
+    "quote": "shall not be assignable to another party, except that the Company shall have the right to assign this Agreement to another party in the case of the sale or transfer by the Company of all, or substantially all, of its assets",
+    "paragraph": 22,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Paragraph 9.2 bars assignment by JHU and permits Company assignment only on a sale of substantially all relevant assets.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Cap On Liability",
+    "start": 17352,
+    "end": 17597,
+    "quote": "NOTWITHSTANDING ANY OTHER PROVISION OF THIS AGREEMENT, JHU ADDITIONALLY DISCLAIMS ALL OBLIGATIONS AND LIABILITIES ON THE PART OF JHU AND INVENTORS, FOR DAMAGES, INCLUDING, BUT NOT LIMITED TO, DIRECT, INDIRECT, SPECIAL, AND CONSEQUENTIAL DAMAGES,",
+    "paragraph": 26,
+    "confidence": "low",
+    "model_confidence": "low",
+    "rationale": "JHU disclaims damages liability broadly, which functions as a limitation on its liability but is not a monetary cap or time limit.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Uncapped Liability",
+    "start": 19963,
+    "end": 20186,
+    "quote": "The obligation of the Company to defend and indemnify as set out in this Paragraph 9.7 shall survive the termination of this Agreement and shall not be limited by any other limitation of liability elsewhere in the Agreement",
+    "paragraph": 30,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Paragraph 9.7's indemnity is expressly excluded from any other limitation of liability in the Agreement.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Governing Law",
+    "start": 22414,
+    "end": 22726,
+    "quote": "This Agreement shall be construed, and legal relations between the parties hereto shall be determined, in accordance with the laws of the State of Maryland applicable to contracts solely executed and wholly to be performed within the State of Maryland without giving effect to the principles of conflicts of laws",
+    "paragraph": 33,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Paragraph 9.12 expressly selects Maryland law to govern the Agreement.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Change Of Control",
+    "start": 28495,
+    "end": 28698,
+    "quote": "COMPANY will pay JHU a fee equal one percent (1%) of the Aggregate Consideration received by the COMPANY, or the total amount received by stockholders of COMPANY, upon the occurrence of a Liquidity Event",
+    "paragraph": 42,
+    "confidence": "low",
+    "model_confidence": "low",
+    "rationale": "A fee is triggered by a Liquidity Event such as a merger or stock sale, which is only indirectly a change-of-control right.",
+    "anchored": "cited_paragraph"
+   }
+  ],
+  "dropped": [],
+  "calls": 1,
+  "cost_usd": 0.0053988000000000005,
+  "cached_calls": 0,
+  "errors": [],
+  "model": "haiku",
+  "prompt_version": "extract-v1"
+ },
+ "h022": {
+  "contract_id": "h022",
+  "findings": [],
+  "dropped": [],
+  "calls": 1,
+  "cost_usd": 0.0008142000000000001,
+  "cached_calls": 0,
+  "errors": [],
+  "model": "haiku",
+  "prompt_version": "extract-v1"
+ },
+ "h023": {
+  "contract_id": "h023",
+  "findings": [
+   {
+    "category": "Audit Rights",
+    "start": 4755,
+    "end": 4923,
+    "quote": "have the right to inspect the records of the Company's General Manager reasonably related to the calculation of such payments during the Company's normal business hours",
+    "paragraph": 16,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "HDI may inspect the Company's records related to payment calculations on 30 days' notice.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Renewal Term",
+    "start": 5327,
+    "end": 5448,
+    "quote": "This Agreement shall be automatically renewed for an additional one year period on each anniversary of the Effective Date",
+    "paragraph": 17,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Provides automatic renewal for one-year periods, subject to termination notice.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Termination For Convenience",
+    "start": 5450,
+    "end": 5540,
+    "quote": "unless terminated by either Party hereto upon ninety (90) days written notice to the other",
+    "paragraph": 17,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Either party may terminate on 90 days' written notice without stated cause.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Non-Compete",
+    "start": 8276,
+    "end": 8394,
+    "quote": "the Company shall not participate in any project similar to the Site on the Internet with respect to Deerskin Products",
+    "paragraph": 27,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Restricts the Company from running a competing similar internet project for Deerskin Products during the term.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Exclusivity",
+    "start": 8603,
+    "end": 8777,
+    "quote": "HDI shall have the exclusive right to use of the \"Deerskin\" brand for a self-contained web site for the offering of Deerskin Products directly to the consumer on the Internet",
+    "paragraph": 27,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Grants HDI exclusive rights to use the Deerskin brand for a direct-to-consumer internet site.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Non-Compete",
+    "start": 9561,
+    "end": 9700,
+    "quote": "HDI shall not participate in any project similar to the Site on the Internet from which products substantially similar to Deerskin Products",
+    "paragraph": 32,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Restricts HDI from competing projects during the term and for two years after expiration.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Governing Law",
+    "start": 17293,
+    "end": 17540,
+    "quote": "This Agreement shall be governed and construed and enforced in accordance with the laws of the State of New York applicable to contracts made and to be performed exclusively in that State without giving effect to the principles of conflict of laws",
+    "paragraph": 49,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Expressly selects New York law to govern the Agreement.",
+    "anchored": "cited_paragraph"
+   }
+  ],
+  "dropped": [],
+  "calls": 1,
+  "cost_usd": 0.0027980999999999995,
+  "cached_calls": 0,
+  "errors": [],
+  "model": "haiku",
+  "prompt_version": "extract-v1"
+ },
+ "h024": {
+  "contract_id": "h024",
+  "findings": [
+   {
+    "category": "Exclusivity",
+    "start": 1192,
+    "end": 1289,
+    "quote": "Tickets shall be MP3.com's exclusive partner/source for sports, entertainment, and travel tickets",
+    "paragraph": 3,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Makes Tickets the exclusive ticket partner and source for MP3.com during the term.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Termination For Convenience",
+    "start": 2793,
+    "end": 2974,
+    "quote": "Tickets may terminate this Agreement for any reason upon thirty (30) days' notice to MP3. com at any time prior to the expiration of sixty (60) days subsequent to the Effective Date",
+    "paragraph": 6,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Allows Tickets to terminate for any reason on thirty days' notice during a defined early window.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Renewal Term",
+    "start": 3096,
+    "end": 3257,
+    "quote": "Tickets shall have the right to renew the Agreement for another year with Sponsor Fees that do not exceed a [***] percent increase over the existing Sponsor Fees",
+    "paragraph": 6,
+    "confidence": "medium",
+    "model_confidence": "medium",
+    "rationale": "Gives Tickets a unilateral option to renew for one additional year, though it is not automatic.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Audit Rights",
+    "start": 3726,
+    "end": 3819,
+    "quote": "provided however, that Tickets shall have the right to audit MP3.com's records in this regard",
+    "paragraph": 7,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Expressly grants Tickets the right to audit MP3.com's records relating to Impression counts.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Cap On Liability",
+    "start": 6038,
+    "end": 6183,
+    "quote": "Except for claims arising under section 6, in no event will either party be liable for any special, indirect, incidental or consequential damages",
+    "paragraph": 11,
+    "confidence": "low",
+    "model_confidence": "low",
+    "rationale": "Limits certain damages categories, but this is a consequential-damages exclusion rather than a monetary cap.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Uncapped Liability",
+    "start": 6038,
+    "end": 6183,
+    "quote": "Except for claims arising under section 6, in no event will either party be liable for any special, indirect, incidental or consequential damages",
+    "paragraph": 11,
+    "confidence": "medium",
+    "model_confidence": "medium",
+    "rationale": "The damages exclusion expressly does not apply to claims under section 6, which covers representations, warranties and indemnities.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Governing Law",
+    "start": 6204,
+    "end": 6364,
+    "quote": "This Agreement shall be governed by and construed in accordance with the laws of the State of California without reference to conflict of law principles thereof",
+    "paragraph": 12,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Expressly selects California law as the governing law.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Anti-Assignment",
+    "start": 6943,
+    "end": 7095,
+    "quote": "This Agreement may not be assigned by Tickets without MP3.com's written consent, which shall be promptly granted or denied and not unreasonably withheld",
+    "paragraph": 12,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Requires MP3.com's written consent before Tickets may assign the agreement.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Change Of Control",
+    "start": 7109,
+    "end": 7235,
+    "quote": "Tickets may assign this Agreement without MP3.com's consent if another entity acquires substantially all the assets of Tickets",
+    "paragraph": 12,
+    "confidence": "medium",
+    "model_confidence": "medium",
+    "rationale": "An acquisition of substantially all of Tickets' assets removes the consent requirement for assignment.",
+    "anchored": "cited_paragraph"
+   }
+  ],
+  "dropped": [],
+  "calls": 1,
+  "cost_usd": 0.0025097,
+  "cached_calls": 0,
+  "errors": [],
+  "model": "haiku",
+  "prompt_version": "extract-v1"
+ },
+ "h025": {
+  "contract_id": "h025",
+  "findings": [
+   {
+    "category": "Termination For Convenience",
+    "start": 1582,
+    "end": 1660,
+    "quote": "(iii) election to terminate and notice thereof given by Programmer to Licensee",
+    "paragraph": 5,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Programmer may end the Term by its own election and notice, without any stated cause.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Anti-Assignment",
+    "start": 12073,
+    "end": 12226,
+    "quote": "Programmer may not assign this Agreement without the prior written consent of Licensee, which shall not be unreasonably withheld, conditioned, or delayed",
+    "paragraph": 25,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Requires Licensee's prior written consent before Programmer may assign the agreement.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Governing Law",
+    "start": 12788,
+    "end": 12922,
+    "quote": "This Agreement will be construed in accordance with the laws of the State of Indiana without regard to principles of conflicts of laws",
+    "paragraph": 26,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Expressly selects Indiana law to govern construction of the agreement.",
+    "anchored": "cited_paragraph"
+   }
+  ],
+  "dropped": [],
+  "calls": 1,
+  "cost_usd": 0.0022427000000000002,
+  "cached_calls": 0,
+  "errors": [],
+  "model": "haiku",
+  "prompt_version": "extract-v1"
+ },
+ "h026": {
+  "contract_id": "h026",
+  "findings": [
+   {
+    "category": "Renewal Term",
+    "start": 933,
+    "end": 1006,
+    "quote": "Contract is renewable for 1 year extension by amendment to this agreement",
+    "paragraph": 4,
+    "confidence": "low",
+    "model_confidence": "low",
+    "rationale": "Provides a one-year renewal length, but renewal requires a written amendment rather than occurring automatically.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Termination For Convenience",
+    "start": 1008,
+    "end": 1096,
+    "quote": "Either Party may terminate this agreement for non-cause with a sixty (60) written notice",
+    "paragraph": 4,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Either party may terminate without cause on sixty days' written notice.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Exclusivity",
+    "start": 4226,
+    "end": 4312,
+    "quote": "the Reseller shall have the exclusive right to commission for any Registered Referrals",
+    "paragraph": 9,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Grants the Reseller exclusive commission rights on Registered Referrals.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Non-Compete",
+    "start": 4319,
+    "end": 4598,
+    "quote": "the Company shall not market, promote, sell, or distribute Company Products or solicit or procure orders for the Company Products, or for any product(s) or service(s) similar to the Company Products, in the Territory other than through the Reseller and pursuant to this Agreement",
+    "paragraph": 9,
+    "confidence": "medium",
+    "model_confidence": "medium",
+    "rationale": "Restricts the Company from selling similar products in the Territory except through the Reseller, a geographic restriction on competing.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Uncapped Liability",
+    "start": 10706,
+    "end": 10771,
+    "quote": "EXCEPT FOR IN THE EVENT OF WILLFUL MISCONDUCT OR GROSS NEGLIGENCE",
+    "paragraph": 18,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Carves willful misconduct and gross negligence out of the liability limitation, so those are excluded from it.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Cap On Liability",
+    "start": 10773,
+    "end": 11008,
+    "quote": "THE RESELLER AND ITS AFFILIATES SHALL NOT BE LIABLE TO THE COMPANY, AND SHALL HAVE NO OBLIGATION TO INDEMNIFY OR HOLD HARMLESS THE COMPANY, WITH RESPECT TO OR IN CONNECTION WITH ANY LOSS RESULTING FROM OR CAUSED BY THE COMPANY PRODUCTS",
+    "paragraph": 18,
+    "confidence": "medium",
+    "model_confidence": "medium",
+    "rationale": "Limits the Reseller's liability to the Company, effectively a full exclusion rather than a dollar or fee-based cap.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Governing Law",
+    "start": 12974,
+    "end": 13128,
+    "quote": "This Agreement shall be governed by and construed under the laws of the Commonwealth of Virginia without regard to the conflicts of law provisions thereof",
+    "paragraph": 21,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "States expressly that Virginia law governs and construes the Agreement.",
+    "anchored": "cited_paragraph"
+   }
+  ],
+  "dropped": [],
+  "calls": 1,
+  "cost_usd": 0.0031355,
+  "cached_calls": 0,
+  "errors": [],
+  "model": "haiku",
+  "prompt_version": "extract-v1"
+ },
+ "h027": {
+  "contract_id": "h027",
+  "findings": [
+   {
+    "category": "Renewal Term",
+    "start": 2008,
+    "end": 2197,
+    "quote": "IMNTV will extend the Agreement on the same terms and conditions for additional one-year terms, providing Distributor and IMNTV agree, predicated on satisfactory performance by both parties",
+    "paragraph": 11,
+    "confidence": "medium",
+    "model_confidence": "medium",
+    "rationale": "Provides for one-year extensions, but renewal depends on mutual agreement and satisfactory performance rather than occurring automatically.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Cap On Liability",
+    "start": 29080,
+    "end": 29197,
+    "quote": "IN NO EVENT WILL IMNTV'S LIABILITY TO DISTRIBUTOR UNDER THIS AGREEMENT EXCEED THE AMOUNT ACTUALLY DUE TO IMNTV HEREIN",
+    "paragraph": 79,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Caps IMNTV's liability to Distributor at the amount actually due to IMNTV under the Agreement.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Anti-Assignment",
+    "start": 30331,
+    "end": 30606,
+    "quote": "9.2 Non-Assignment. This Agreement is binding upon each party's assigns, transferees and successors; provided that no party may assign or otherwise transfer, by operation of law or otherwise, this Agreement in whole or in part, without the other party's prior written consent",
+    "paragraph": 83,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Requires the other party's prior written consent before either party assigns or transfers the Agreement.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Change Of Control",
+    "start": 30817,
+    "end": 30954,
+    "quote": "(ii) the assignor's successor in an acquisition of all or substantially all of the assets, equity or beneficial interests of the assignor",
+    "paragraph": 84,
+    "confidence": "low",
+    "model_confidence": "low",
+    "rationale": "Permits assignment without consent to an acquirer of the assignor, which is an assignment carve-out triggered by an acquisition rather than a stated change-of-control right.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Governing Law",
+    "start": 34574,
+    "end": 34687,
+    "quote": "This Agreement will be governed by the laws of the State of Florida without regard to conflicts of law provisions",
+    "paragraph": 89,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Expressly selects Florida law and excludes conflict-of-laws rules.",
+    "anchored": "cited_paragraph"
+   }
+  ],
+  "dropped": [],
+  "calls": 1,
+  "cost_usd": 0.0044857000000000005,
+  "cached_calls": 0,
+  "errors": [],
+  "model": "haiku",
+  "prompt_version": "extract-v1"
+ },
+ "h028": {
+  "contract_id": "h028",
+  "findings": [
+   {
+    "category": "Termination For Convenience",
+    "start": 1059,
+    "end": 1252,
+    "quote": "This Agreement shall remain in full force and effect until revoked by any party hereto in a signed writing provided to each other party hereto, and then only with respect to such revoking party",
+    "paragraph": 2,
+    "confidence": "low",
+    "model_confidence": "low",
+    "rationale": "Any party may end its participation by a signed written revocation, with no stated cause, which is borderline for a termination-for-convenience right.",
+    "anchored": "cited_paragraph"
+   }
+  ],
+  "dropped": [],
+  "calls": 1,
+  "cost_usd": 0.0009864000000000001,
+  "cached_calls": 0,
+  "errors": [],
+  "model": "haiku",
+  "prompt_version": "extract-v1"
+ },
+ "h029": {
+  "contract_id": "h029",
+  "findings": [
+   {
+    "category": "Exclusivity",
+    "start": 1533,
+    "end": 1689,
+    "quote": "SIERRA  hereby   appoints   ENVISION  as  its  exclusive          distributor  for the  Product  in any blend  with  Krill Oil within the          Territory",
+    "paragraph": 6,
+    "confidence": "medium",
+    "model_confidence": "high",
+    "rationale": "Appoints ENVISION as exclusive distributor of the Product in the Territory.",
+    "anchored": "elsewhere"
+   },
+   {
+    "category": "Renewal Term",
+    "start": 4056,
+    "end": 4095,
+    "quote": "automatic  annual  renewals  thereafter",
+    "paragraph": 12,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Provides for automatic one-year renewals after the initial two-year term, subject to 60 days' non-renewal notice.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Exclusivity",
+    "start": 5452,
+    "end": 5508,
+    "quote": "will  exclusively  purchase  the  Product  from   SIERRA",
+    "paragraph": 16,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Requires ENVISION to purchase the Product exclusively from SIERRA during the term.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Exclusivity",
+    "start": 5978,
+    "end": 6093,
+    "quote": "SIERRA  hereby  grants  ENVISION an          exclusive,  royalty-free  sub-license of  the Product's future patents",
+    "paragraph": 18,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Grants ENVISION an exclusive sub-license under the Product's future patents.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Non-Compete",
+    "start": 10729,
+    "end": 10915,
+    "quote": "is further  prohibited  from utilizing the          Proprietary  Information  directly  nor  indirectly  to  engage  in any          business activity which is competitive with the other",
+    "paragraph": 25,
+    "confidence": "medium",
+    "model_confidence": "medium",
+    "rationale": "Restricts each party from engaging in competitive business activity using the other's Proprietary Information, though it is framed as a confidentiality limit rather than a standalone non-compete.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Governing Law",
+    "start": 12441,
+    "end": 12726,
+    "quote": "This Agreement is deemed to have been entered into  in the State          of Colorado,  and its  interpretation,  construction,  and the remedies          for its  enforcement  or breach  are to be applied  pursuant  to and in          accordance with the laws of the State of Colorado",
+    "paragraph": 30,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Expressly states that Colorado law governs interpretation and enforcement of the Agreement.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Anti-Assignment",
+    "start": 14128,
+    "end": 14227,
+    "quote": "Any other assignment          by the parties, requires the prior written consent of the other Party",
+    "paragraph": 35,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Assignment to anyone other than a wholly owned subsidiary or affiliate requires the other party's prior written consent.",
+    "anchored": "cited_paragraph"
+   }
+  ],
+  "dropped": [],
+  "calls": 1,
+  "cost_usd": 0.0029458,
+  "cached_calls": 0,
+  "errors": [],
+  "model": "haiku",
+  "prompt_version": "extract-v1"
+ },
+ "h030": {
+  "contract_id": "h030",
+  "findings": [
+   {
+    "category": "Renewal Term",
+    "start": 2672,
+    "end": 2970,
+    "quote": "Diplomat or Tadeo, if such party is not in default of the terms of this Agreement, may extend the term of this Agreement for an additional one year (\"Additional Period\"), provided the extending party gives the other party at least sixty (60) days advance written notice before the end of the Period",
+    "paragraph": 8,
+    "confidence": "low",
+    "model_confidence": "low",
+    "rationale": "Provides a one-year extension, but it requires an affirmative election by notice rather than renewing automatically.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Termination For Convenience",
+    "start": 4637,
+    "end": 4749,
+    "quote": "(vi) Upon Tadeo giving Diplomat at least sixty (60) days advance written notice of termination of this Agreement",
+    "paragraph": 14,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Tadeo may terminate on 60 days' written notice without any stated cause.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Termination For Convenience",
+    "start": 6189,
+    "end": 6301,
+    "quote": "(vi) Upon Diplomat giving Tadeo at least sixty (60) days advance written notice of termination of this Agreement",
+    "paragraph": 20,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Diplomat may terminate on 60 days' written notice without any stated cause.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Change Of Control",
+    "start": 6308,
+    "end": 6579,
+    "quote": "Tadeo will have the right (but not the obligation) to terminate this Agreement and the rights granted to Diplomat hereunder, upon 60 days written notice to Diplomat, following the acquisition of all or substantially all of the assets of Diplomat by any Permitted Assignee",
+    "paragraph": 21,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Gives Tadeo a termination right on 60 days' notice following an acquisition of Diplomat's assets or a 20% or greater ownership threshold change.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Audit Rights",
+    "start": 9526,
+    "end": 9630,
+    "quote": "Diplomat may, at its own expense, examine and copy those books and records as provided in this Section 4",
+    "paragraph": 27,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Gives Diplomat the right to examine and copy Tadeo's books and records.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Anti-Assignment",
+    "start": 16132,
+    "end": 16296,
+    "quote": "Neither party any assign this Agreement, or their respective rights and obligations hereunder, in whole or in part, without the other party's prior written consent;",
+    "paragraph": 37,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Requires the other party's prior written consent for assignment, subject to carve-outs for Tadeo affiliates and Permitted Assignees.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Governing Law",
+    "start": 17202,
+    "end": 17455,
+    "quote": "This Agreement shall be governed by and construed in accordance with the internal laws of the State of New York applicable to agreements made and to be performed entirely within such State, without regard to the conflicts of law principles of such State",
+    "paragraph": 39,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Expressly selects New York internal law as governing law.",
+    "anchored": "cited_paragraph"
+   }
+  ],
+  "dropped": [],
+  "calls": 1,
+  "cost_usd": 0.0037006,
+  "cached_calls": 0,
+  "errors": [],
+  "model": "haiku",
+  "prompt_version": "extract-v1"
+ },
+ "h031": {
+  "contract_id": "h031",
+  "findings": [
+   {
+    "category": "Renewal Term",
+    "start": 1611,
+    "end": 1675,
+    "quote": "The Agreement may be renewed, subject to mutual written approval",
+    "paragraph": 4,
+    "confidence": "low",
+    "model_confidence": "low",
+    "rationale": "Provides for renewal, but renewal requires mutual written approval rather than being automatic, and no renewal length is specified.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Exclusivity",
+    "start": 5683,
+    "end": 5751,
+    "quote": "These shares will be issued once an exclusivity agreement is reached",
+    "paragraph": 21,
+    "confidence": "low",
+    "model_confidence": "low",
+    "rationale": "Refers to a future exclusivity agreement as a condition for share issuance, but does not itself grant or impose exclusivity.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Non-Compete",
+    "start": 5906,
+    "end": 5937,
+    "quote": "Confidentiality and non-compete",
+    "paragraph": 23,
+    "confidence": "low",
+    "model_confidence": "low",
+    "rationale": "The section heading references non-compete, but the operative text only restricts use of confidential information and contains no restriction on competing.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Governing Law",
+    "start": 10470,
+    "end": 10538,
+    "quote": "This Agreement shall be governed by the laws of the State of Florida",
+    "paragraph": 33,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Expressly states that Florida law governs the Agreement.",
+    "anchored": "cited_paragraph"
+   }
+  ],
+  "dropped": [],
+  "calls": 1,
+  "cost_usd": 0.0021028,
+  "cached_calls": 0,
+  "errors": [],
+  "model": "haiku",
+  "prompt_version": "extract-v1"
+ },
+ "h032": {
+  "contract_id": "h032",
+  "findings": [
+   {
+    "category": "Exclusivity",
+    "start": 1504,
+    "end": 1657,
+    "quote": "Todos hereby grants the Reseller a non-sublicensable, non-transferable, exclusive right to distribute and sell the Products to Customers in the Territory",
+    "paragraph": 1,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Section 1.1 grants the Reseller an exclusive right to distribute and sell the Products in the Territory.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Exclusivity",
+    "start": 2692,
+    "end": 2864,
+    "quote": "Todos shall not market, distribute, or sell the Products, whether directly or indirectly, to customers inside of the Territory in any manner other than through the Reseller",
+    "paragraph": 2,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Section 1.3 bars Todos from selling in the Territory except through the Reseller, subject to Section 1.4.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Non-Compete",
+    "start": 9673,
+    "end": 9819,
+    "quote": "The Reseller shall not market, distribute, or sell any product that competes with Products, nor provide services to any direct competitor of Todos",
+    "paragraph": 13,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Section 4.12 bars the Reseller from selling competing products and from serving direct competitors of Todos.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Audit Rights",
+    "start": 13723,
+    "end": 13926,
+    "quote": "Todos shall have the right to have an inspection and audit of all the relevant accounting and sales books and records of Reseller conducted by an independent auditor reasonably acceptable to both parties",
+    "paragraph": 17,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Section 6.3 gives Todos the right to audit the Reseller's accounting and sales records through an independent auditor.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Audit Rights",
+    "start": 14385,
+    "end": 14568,
+    "quote": "Todos shall have the right to conduct periodic on-site inspections to ensure the quality control of the cancer screening processes and the Reseller's compliance with Todos's protocols",
+    "paragraph": 18,
+    "confidence": "medium",
+    "model_confidence": "medium",
+    "rationale": "Section 6.4 gives Todos periodic on-site inspection rights over the Reseller's compliance, which functions as a form of audit right.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Renewal Term",
+    "start": 22017,
+    "end": 22206,
+    "quote": "Upon completion of the Initial Term, provided that the Reseller has achieved the Annual Milestones, the term of the Agreement shall be automatically renewed for an additional five (5) years",
+    "paragraph": 29,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Section 11.1 automatically renews the term for five years if the Annual Milestones are met.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Cap On Liability",
+    "start": 23951,
+    "end": 24315,
+    "quote": "Except with regard to a breach of confidentiality, a party's indemnification obligations hereunder, or infringement of intellectual property rights, either party's total liability to the other party under this Agreement shall be limited to the amounts paid or payable by the Reseller to Todos during the twelve-month period preceding the interposition of the claim",
+    "paragraph": 32,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Section 12.2 caps each party's total liability at amounts paid or payable in the prior twelve months.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Uncapped Liability",
+    "start": 23951,
+    "end": 24315,
+    "quote": "Except with regard to a breach of confidentiality, a party's indemnification obligations hereunder, or infringement of intellectual property rights, either party's total liability to the other party under this Agreement shall be limited to the amounts paid or payable by the Reseller to Todos during the twelve-month period preceding the interposition of the claim",
+    "paragraph": 32,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "The same sentence carves breach of confidentiality, indemnification obligations, and IP infringement out of the liability cap.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Anti-Assignment",
+    "start": 29367,
+    "end": 29651,
+    "quote": "This Agreement and the rights granted hereunder shall not be assigned, encumbered by security interest or otherwise transferred by the Reseller without the prior written consent of Todos, except for the assignment or transfer of rights to a subsidiary company or an affiliated company",
+    "paragraph": 37,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Section 15.5 requires Todos's prior written consent for the Reseller to assign or transfer, with an exception for subsidiaries and affiliates.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Governing Law",
+    "start": 29673,
+    "end": 29809,
+    "quote": "This Agreement shall be governed by and construed in accordance with the laws of the State of Israel, and the courts of Tel-Aviv, Israel",
+    "paragraph": 38,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Section 15.6 expressly selects Israeli law and Tel-Aviv courts.",
+    "anchored": "cited_paragraph"
+   }
+  ],
+  "dropped": [],
+  "calls": 1,
+  "cost_usd": 0.0045956,
+  "cached_calls": 0,
+  "errors": [],
+  "model": "haiku",
+  "prompt_version": "extract-v1"
+ },
+ "h033": {
+  "contract_id": "h033",
+  "findings": [
+   {
+    "category": "Exclusivity",
+    "start": 795,
+    "end": 920,
+    "quote": "Company desires to appoint Distributor as its exclusive distributor of the Products to all Clients that Distributor introduce",
+    "paragraph": 0,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Appoints Distributor as the exclusive distributor of the Products to the clients it introduces.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Exclusivity",
+    "start": 1788,
+    "end": 1955,
+    "quote": "Company hereby appoints and grants Distributor the exclusive right to sell and distribute the Products to customers that Distributor introduce and confirmed by Company",
+    "paragraph": 1,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Grants Distributor an exclusive right to sell and distribute the Products to its introduced customers.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Non-Compete",
+    "start": 2087,
+    "end": 2369,
+    "quote": "Distributor shall limit its activities with respect to the Products to Customers located within the Territory and refrain from selling or otherwise transferring, directly or indirectly, the Products to any person outside the Territory, without the express written consent of Company",
+    "paragraph": 2,
+    "confidence": "low",
+    "model_confidence": "low",
+    "rationale": "Restricts Distributor's sales activity to a geographic Territory, which is a geographic operating restriction but not an express bar on competing.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Exclusivity",
+    "start": 2371,
+    "end": 2523,
+    "quote": "Company shall not sell or otherwise supply, directly or indirectly, the Products to any Distributor's Customer's, except by sale through the Distributor",
+    "paragraph": 2,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Bars Company from supplying Distributor's customers except through Distributor, an exclusive dealing commitment.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Renewal Term",
+    "start": 14924,
+    "end": 15141,
+    "quote": "Distributor shall have the option to renew this Agreement for an additional Three (3) year period by providing prior written notice to Company within Ninety (90) days of the end of the initial period of this Agreement",
+    "paragraph": 20,
+    "confidence": "medium",
+    "model_confidence": "medium",
+    "rationale": "Gives Distributor a renewal option for a stated three-year term, though renewal is not automatic.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Cap On Liability",
+    "start": 18177,
+    "end": 18357,
+    "quote": "IN NO EVENT SHALL EITHER PARTY BE LIABLE TO THE OTHER FOR ANY SPECIAL, INDIRECT, EXEMPLARY OR CONSEQUENTIAL DAMAGES ARISING OUT OF THIS AGREEMENT OR PURCHASE OR USE OF THE PRODUCTS",
+    "paragraph": 25,
+    "confidence": "low",
+    "model_confidence": "low",
+    "rationale": "This is a waiver of certain damage types rather than a monetary cap or claim time limit, so it is only a borderline fit for this category.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Governing Law",
+    "start": 20473,
+    "end": 20726,
+    "quote": "This Agreement is a contract under the laws of the State of Florida and for all purposes shall be governed by and construed in accordance with the substantive laws of the State of Florida, without regard to its principles of conflicts of laws provisions",
+    "paragraph": 28,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Expressly selects Florida substantive law to govern the Agreement.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Anti-Assignment",
+    "start": 22142,
+    "end": 22355,
+    "quote": "Neither Party shall assign, pledge or otherwise transfer any of its rights, interest or obligations hereunder, whether by operation of law or otherwise, without the prior express written consent of the other Party",
+    "paragraph": 31,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Requires prior express written consent of the other Party before any assignment or transfer.",
+    "anchored": "cited_paragraph"
+   }
+  ],
+  "dropped": [],
+  "calls": 1,
+  "cost_usd": 0.0039048,
+  "cached_calls": 0,
+  "errors": [],
+  "model": "haiku",
+  "prompt_version": "extract-v1"
+ },
+ "h034": {
+  "contract_id": "h034",
+  "findings": [
+   {
+    "category": "Exclusivity",
+    "start": 8452,
+    "end": 8646,
+    "quote": "Party A agrees not to enter into any form of cooperation with Qihoo 360, unless PartyA needs such cooperation with Qihoo 360 for business or technology and Party B has provided its prior consent",
+    "paragraph": 34,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Restricts Party A from cooperating with a third-party search provider absent Party B's prior consent.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Non-Compete",
+    "start": 8452,
+    "end": 8646,
+    "quote": "Party A agrees not to enter into any form of cooperation with Qihoo 360, unless PartyA needs such cooperation with Qihoo 360 for business or technology and Party B has provided its prior consent",
+    "paragraph": 34,
+    "confidence": "medium",
+    "model_confidence": "medium",
+    "rationale": "Bars Party A from cooperating with a competing search provider, which operates as a competitive restriction.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Anti-Assignment",
+    "start": 9441,
+    "end": 9604,
+    "quote": "Party A shall not assign to any third party the functions and contents used in the website column(s) that are made the subject matter of this cooperation agreement",
+    "paragraph": 38,
+    "confidence": "medium",
+    "model_confidence": "medium",
+    "rationale": "Restricts Party A from assigning specified functions and contents to third parties, though no consent or notice mechanism is stated.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Anti-Assignment",
+    "start": 13390,
+    "end": 13558,
+    "quote": "With respect to the cooperation hereof, Party B has the discretion to assign to its affiliates all or part of its obligations hereunder without breaching this agreement",
+    "paragraph": 47,
+    "confidence": "medium",
+    "model_confidence": "medium",
+    "rationale": "Permits Party B to assign obligations to affiliates without consent or notice.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Cap On Liability",
+    "start": 13968,
+    "end": 14093,
+    "quote": "Within the scope of exemption clause, Party B and its affiliates are not liable for any compensation or any other liabilities",
+    "paragraph": 48,
+    "confidence": "low",
+    "model_confidence": "low",
+    "rationale": "Limits Party B's liability through an exemption rather than a stated monetary cap, so it is only a borderline fit.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Exclusivity",
+    "start": 14693,
+    "end": 14820,
+    "quote": "(1) The address bar, search bar, homepage/blank page of Cheetah Browser shall use Baidu Search as default search engineservice;",
+    "paragraph": 52,
+    "confidence": "medium",
+    "model_confidence": "medium",
+    "rationale": "Requires Baidu Search as the default search service across key browser surfaces, a commitment that functions as exclusivity.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Termination For Convenience",
+    "start": 16151,
+    "end": 16242,
+    "quote": "If Party A objects to the Party B's revenue-sharing policy, it may terminate this Agreement",
+    "paragraph": 61,
+    "confidence": "low",
+    "model_confidence": "low",
+    "rationale": "Allows termination by notice, but the right is triggered by an objection to a policy change rather than being unconditional.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Governing Law",
+    "start": 21924,
+    "end": 22048,
+    "quote": "The execution, validity, construction, enforcement and the settlement of any disputes herefrom shall be governed by PRC Laws",
+    "paragraph": 81,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Expressly states that PRC law governs execution, validity, construction, enforcement and disputes.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Governing Law",
+    "start": 25686,
+    "end": 25751,
+    "quote": "Any other matters unmentioned hereof shall be subject to PRC Laws",
+    "paragraph": 96,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Applies PRC law as the default governing law for matters the agreement does not address.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Exclusivity",
+    "start": 30073,
+    "end": 30148,
+    "quote": "Breach the exclusivity agreement with Baidu to engage in competing business",
+    "paragraph": 113,
+    "confidence": "medium",
+    "model_confidence": "medium",
+    "rationale": "Refers to an existing exclusivity agreement with Baidu and prohibits competing business in breach of it.",
+    "anchored": "cited_paragraph"
+   }
+  ],
+  "dropped": [],
+  "calls": 1,
+  "cost_usd": 0.0050484,
+  "cached_calls": 0,
+  "errors": [],
+  "model": "haiku",
+  "prompt_version": "extract-v1"
+ },
+ "h035": {
+  "contract_id": "h035",
+  "findings": [
+   {
+    "category": "Audit Rights",
+    "start": 3709,
+    "end": 3959,
+    "quote": "all records, books, agreements, policies and procedures relating to the use      and/or  disclosure  of  Confidential  Information  that is  subject to this      Agreement,  to the other  Party  within ten (10) days of a Party's  written      request",
+    "paragraph": 10,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Each party must make its records available to the other on written request to verify compliance with the agreement.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Termination For Convenience",
+    "start": 6133,
+    "end": 6251,
+    "quote": "either  Party  informs the other Party      with thirty (30) day prior written notice of termination of this Agreement",
+    "paragraph": 17,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Either party may end the agreement without cause by giving thirty days' written notice.",
+    "anchored": "cited_paragraph"
+   }
+  ],
+  "dropped": [],
+  "calls": 1,
+  "cost_usd": 0.0019866,
+  "cached_calls": 0,
+  "errors": [],
+  "model": "haiku",
+  "prompt_version": "extract-v1"
+ },
+ "h036": {
+  "contract_id": "h036",
+  "findings": [
+   {
+    "category": "Termination For Convenience",
+    "start": 5987,
+    "end": 6138,
+    "quote": "This Agreement may be terminated at any time while the Employee is living by written notice thereof by either the Employer or the Employee to the other",
+    "paragraph": 25,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Either party may terminate at any time by written notice without needing cause.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Anti-Assignment",
+    "start": 10327,
+    "end": 10530,
+    "quote": "Either party may, subject to the limitations of Article IV, assign its interest and obligations under this Agreement, provided, however, that any assignment will be subject to the terms of this Agreement",
+    "paragraph": 34,
+    "confidence": "low",
+    "model_confidence": "low",
+    "rationale": "Governs assignment, but it permits assignment without requiring consent or notice, so it is only borderline as an anti-assignment clause.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Governing Law",
+    "start": 11061,
+    "end": 11133,
+    "quote": "This Agreement will be governed by the laws of the State of Pennsylvania",
+    "paragraph": 36,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Expressly selects Pennsylvania law to govern the Agreement.",
+    "anchored": "cited_paragraph"
+   }
+  ],
+  "dropped": [],
+  "calls": 1,
+  "cost_usd": 0.0017789000000000001,
+  "cached_calls": 0,
+  "errors": [],
+  "model": "haiku",
+  "prompt_version": "extract-v1"
+ },
+ "h037": {
+  "contract_id": "h037",
+  "findings": [
+   {
+    "category": "Exclusivity",
+    "start": 1535,
+    "end": 1702,
+    "quote": "COMWARE shall have the exclusive right to purchase, at the DISCOUNTS described below, and resell Products to potential customers during the Initial Distribution Period",
+    "paragraph": 4,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Grants COMWARE exclusive rights to purchase and resell the Products during the Initial Distribution Period.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Renewal Term",
+    "start": 4496,
+    "end": 4562,
+    "quote": "this Agreement will automatically renew for an additional 6 months",
+    "paragraph": 14,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Agreement automatically renews for a fixed 6-month Renewal Period if the purchase minimum is met.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Termination For Convenience",
+    "start": 8792,
+    "end": 8943,
+    "quote": "either ITS or COMWARE shall have the right to terminate this Agreement with      30 days written notice from the other party, for any reason whatsoever",
+    "paragraph": 25,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Either party may terminate on 30 days' notice for any reason, without cause.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Governing Law",
+    "start": 10021,
+    "end": 10108,
+    "quote": "This Agreement shall be interpreted and      governed by the laws of the State of Texas",
+    "paragraph": 28,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Expressly states that Texas law governs interpretation of the agreement.",
+    "anchored": "cited_paragraph"
+   }
+  ],
+  "dropped": [],
+  "calls": 1,
+  "cost_usd": 0.001732,
+  "cached_calls": 0,
+  "errors": [],
+  "model": "haiku",
+  "prompt_version": "extract-v1"
+ },
+ "h038": {
+  "contract_id": "h038",
+  "findings": [
+   {
+    "category": "Exclusivity",
+    "start": 8740,
+    "end": 8959,
+    "quote": "Where Oak Ridge has identified a specific market opportunity which has been qualified together with Leclanch\u00e9 pursuant to 5.3 above, the Parties shall undertake to work exclusively with each other on such opportunities;",
+    "paragraph": 36,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Requires both Parties to work exclusively with each other on qualified market opportunities.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Anti-Assignment",
+    "start": 11799,
+    "end": 11956,
+    "quote": "Neither Party may assign, delegate, or transfer this Agreement or any of its rights or duties hereunder, without the prior written consent of the other Party",
+    "paragraph": 44,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Requires the other party's prior written consent before any assignment or transfer of the Agreement.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Change Of Control",
+    "start": 18066,
+    "end": 18175,
+    "quote": "in case of insolvency or bankruptcy of either Party, or in case of a change of control of one of the Parties;",
+    "paragraph": 62,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Lists a change of control of a Party as a ground for termination of the Agreement.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Governing Law",
+    "start": 19314,
+    "end": 19392,
+    "quote": "This Agreement shall be governed by and construed in accordance with Swiss law",
+    "paragraph": 67,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Expressly selects Swiss law as the governing law.",
+    "anchored": "cited_paragraph"
+   }
+  ],
+  "dropped": [],
+  "calls": 1,
+  "cost_usd": 0.0023531999999999997,
+  "cached_calls": 0,
+  "errors": [],
+  "model": "haiku",
+  "prompt_version": "extract-v1"
+ },
+ "h039": {
+  "contract_id": "h039",
+  "findings": [
+   {
+    "category": "Termination For Convenience",
+    "start": 2339,
+    "end": 2436,
+    "quote": "Client has the unilateral right to cancel this agreement at any time within a 7-day notice period",
+    "paragraph": 3,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Client may cancel unilaterally on notice without needing cause.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Non-Compete",
+    "start": 8274,
+    "end": 8414,
+    "quote": "The Developer shall not develop, maintain or market a similar platform and will not compete with the Client directly or indirectly worldwide",
+    "paragraph": 11,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Developer is restricted from competing with Client worldwide, including by developing or marketing a similar platform.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Exclusivity",
+    "start": 15960,
+    "end": 16058,
+    "quote": "the Client is hereby granted an exclusive, worldwide, royalty-free, perpetual, irrevocable license",
+    "paragraph": 21,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Client is granted an exclusive worldwide license to the incorporated items.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Anti-Assignment",
+    "start": 21453,
+    "end": 21517,
+    "quote": "The Client may assign this Agreement freely, in whole or in part",
+    "paragraph": 28,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Client may assign the Agreement without consent or notice, which is an assignment term even though it favors the Client.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Anti-Assignment",
+    "start": 21519,
+    "end": 21654,
+    "quote": "The Developer may not, without the written consent of the Client, assign, subcontract, or delegate its obligations under this Agreement",
+    "paragraph": 29,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Developer needs the Client's written consent to assign or delegate its obligations.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Governing Law",
+    "start": 24175,
+    "end": 24243,
+    "quote": "This Agreement shall be governed by the laws of the state of Florida",
+    "paragraph": 32,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Section 21 expressly selects Florida law to govern the Agreement.",
+    "anchored": "cited_paragraph"
+   }
+  ],
+  "dropped": [],
+  "calls": 1,
+  "cost_usd": 0.0037422,
+  "cached_calls": 0,
+  "errors": [],
+  "model": "haiku",
+  "prompt_version": "extract-v1"
+ },
+ "h040": {
+  "contract_id": "h040",
+  "findings": [
+   {
+    "category": "Governing Law",
+    "start": 2857,
+    "end": 3090,
+    "quote": "This Agreement shall be subject to and governed by the laws of the State of Colorado, excluding any conflicts-of-law rule or principle that might refer the construction or interpretation of this Agreement to the laws of another state",
+    "paragraph": 11,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Expressly selects Colorado law to govern the Agreement.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Termination For Convenience",
+    "start": 3573,
+    "end": 3718,
+    "quote": "This Agreement may be terminated by (a) the written agreement of the Parties or (b) by either Party upon 5 days written notice to the other Party",
+    "paragraph": 13,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Either Party may terminate on 5 days' written notice without stating any cause.",
+    "anchored": "cited_paragraph"
+   },
+   {
+    "category": "Anti-Assignment",
+    "start": 4147,
+    "end": 4435,
+    "quote": "No Party shall have the right to assign its rights or obligations under this Agreement without the consent of the other Parties hereto; provided, however, that either party hereto may make a collateral assignment of this Agreement solely to secure working capital financing for such party",
+    "paragraph": 15,
+    "confidence": "high",
+    "model_confidence": "high",
+    "rationale": "Requires counterparties' consent for any assignment of rights or obligations, with a carve-out for collateral assignments to secure working capital financing.",
+    "anchored": "cited_paragraph"
+   }
+  ],
+  "dropped": [],
+  "calls": 1,
+  "cost_usd": 0.0011711,
+  "cached_calls": 0,
+  "errors": [],
+  "model": "haiku",
+  "prompt_version": "extract-v1"
+ }
+}
