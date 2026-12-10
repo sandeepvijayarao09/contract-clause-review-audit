@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "contract-clause-review-audit: cited LLM clause review with confidence labels, refusal and a hash-chained audit log, evaluated on CUAD"
+authors:
+  - family-names: Vijayarao
+    given-names: Sai Sandeep Kumar
+type: software
+license: MIT
+repository-code: "https://github.com/sandeepvijayarao09/contract-clause-review-audit"
+references:
+  - type: dataset
+    title: "CUAD: Contract Understanding Atticus Dataset v1"
+    authors:
+      - name: "The Atticus Project"
+    license: CC-BY-4.0
+    url: "https://www.atticusprojectai.org/cuad"
