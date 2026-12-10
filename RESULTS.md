@@ -28,7 +28,7 @@ uv run python -m clausereview.report results/eval-*.json
 | findings produced (Haiku v1) | 159 dev + 215 holdout, each with exact character offsets into the source |
 | citations failing verification | 0 dropped in every run; 0-2 re-anchored to another paragraph per run (see below) |
 | extraction cost / latency (Haiku) | $0.10-0.12 per 40 contracts (~$0.003 per contract), 57-70 s wall with 6 parallel calls |
-| audit log | sha256 hash chain; demo run: 206 events verified; tamper + delete detected in tests (SQLite and PostgreSQL) |
+| audit log | sha256 hash chain; demo run: 208 events verified (`scripts/demo.py`, which now also asks the Q&A questions); tamper + delete detected in tests (SQLite and PostgreSQL) |
 | exports | findings CSV, audit JSONL (each export is itself an audit event) |
 | tests | 35 passed (33 core incl. 13 for retrieval / gate / rewrite / judge / stats, + 2 on PostgreSQL 16 in Docker, incl. 40 concurrent reviewer decisions -> 1 valid chain) |
 | end-to-end demo | `scripts/demo.py` OK in 1.5-2.7 s (replay eval -> load DB -> live API -> decisions -> legal + plain Q&A with rewrite + gate -> exports -> verify) |
