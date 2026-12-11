@@ -1,0 +1,1 @@
+{"model": "haiku", "text": "{\"supported\": true, \"answer\": \"The Agreement is governed by the laws of the State of California, excluding California's conflict-of-laws rules.\", \"citations\": [{\"paragraph\": 101, \"quote\": \"is governed by the laws of the State of California except that body of law dealing with conflicts of law\"}]}", "cost_usd": 0.0006166, "latency_s": 4.4}

@@ -1,0 +1,1 @@
+{"model": "sonnet", "text": "{\"verdict\": \"partially_supported\", \"asserts\": \"mixed\", \"unsupported_claim\": \"The reference to \\\"Section 15.5\\\" is not in the quoted passage, which gives no section number.\"}", "cost_usd": 0.008802, "latency_s": 7.11}

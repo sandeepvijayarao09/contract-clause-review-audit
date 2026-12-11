@@ -1,0 +1,1 @@
+{"model": "sonnet", "text": "{\"verdict\":\"partially_supported\",\"asserts\":\"affirms\",\"unsupported_claim\":\"The paragraph numbers (113 and 115) do not appear in the quoted passages. The passages also do not say that the unfair-competition conduct is classed as a breach; the answer infers this.\"}", "cost_usd": 0.009536, "latency_s": 11.37}

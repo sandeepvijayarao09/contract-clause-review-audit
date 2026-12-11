@@ -1,0 +1,1 @@
+{"model": "sonnet", "text": "{\"verdict\":\"partially_supported\",\"asserts\":\"affirms\",\"unsupported_claim\":\"Late payments accruing 15% annual interest is not stated in either cited passage.\"}", "cost_usd": 0.008386000000000001, "latency_s": 10.85}

@@ -1,0 +1,1 @@
+{"model": "sonnet", "text": "{\"verdict\": \"partially_supported\", \"asserts\": \"denies\", \"unsupported_claim\": \"The term running from June 1, 1999 to June 1, 2000 is not in the quoted passage. The passage only says the term is extended for 1 year if 3000 pagers per month are distributed to Purchase customers.\"}", "cost_usd": 0.007594, "latency_s": 7.81}

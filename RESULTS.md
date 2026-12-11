@@ -177,6 +177,33 @@ Notes, failures and caveats:
 - One bug was found and fixed mid-run: the gate initially saw a dense score of 0 in BM25 mode and gated 43 of the
   87 legal-phrasing holdout questions; that run was discarded and re-run after the fix.
 
+## Live re-run, 2026-12-10 (drift check)
+
+The holdout extraction (prompts v1 and v2) and the holdout cited Q&A (final bm25+rw+gate config and the BM25
+baselines, both phrasings, Sonnet faithfulness judge) were re-run live with an empty response cache
+(`CLAUSEREVIEW_LLM_CACHE=data/llm_cache_rerun_2026-12-10`; same CLI aliases, which still resolve to
+`claude-haiku-5-5` and `claude-sonnet-5-5`; committed `results/gate.json` reused, nothing re-tuned). New files are
+`results/*-rerun.json`; the comparison with contract-clustered 95% bootstrap CIs is `results/rerun-2026-12-10.txt`
+(`scripts/compare_rerun.py`). Spend: $1.76.
+
+| metric (holdout) | committed | live re-run |
+|---|---|---|
+| extraction v2 detect P / R / F1 | 0.85 / 0.95 / 0.90 | 0.855 [0.81, 0.90] / 0.947 [0.91, 0.98] / 0.899 [0.86, 0.93] |
+| extraction v2 finding P / span R | 0.75 / 0.71 | 0.80 [0.73, 0.86] / 0.73 [0.66, 0.82] |
+| extraction v2 detection decisions changed | - | 10 of 400 |
+| final legal: answer accuracy | 33/37 = 0.89 [0.78, 0.97] | 33/37 = 0.89 [0.78, 0.97] (0 of 37 flipped) |
+| final plain: answer accuracy | 29/37 = 0.78 [0.65, 0.92] | 32/37 = 0.86 [0.76, 0.97] (5 of 37 flipped) |
+| citation accuracy, both phrasings | 62/63 = 0.98 | 65/67 = 0.97 |
+| absent clause refused (legal / plain) | 35/40 / 26/40 | 33/40 / 25/40 |
+| off-topic refused | 10/10, 10/10 | 10/10, 10/10 |
+| faithfulness vs paragraph (legal / plain) | 0.82 / 0.72 | 0.80 [0.67, 0.93] / 0.90 [0.81, 0.96] |
+| answers judged `unsupported` | 0 | 0 |
+| final vs BM25 baseline, paired (legal / plain) | +0.11 [0.03, 0.22] / +0.54 [0.35, 0.70] | +0.11 [0.03, 0.22] / +0.62 [0.46, 0.76] |
+
+Every committed headline number is inside the re-run's 95% interval; the conclusions (prompt v2 at ~0.85 P /
+0.95 R, rewrite+gate helping most on plain-language questions, no unsupported answers) are unchanged. The CLI
+cannot set temperature, so some run-to-run variation is expected.
+
 ## Total spend for every measured run
 
 $2.07 of Claude usage in total: extraction $1.89 (of which Sonnet $1.46), Q&A $0.18.

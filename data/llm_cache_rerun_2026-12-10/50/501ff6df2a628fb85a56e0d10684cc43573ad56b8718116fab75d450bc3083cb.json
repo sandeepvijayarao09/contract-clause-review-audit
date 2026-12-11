@@ -1,0 +1,1 @@
+{"model": "sonnet", "text": "{\"verdict\": \"partially_supported\", \"asserts\": \"affirms\", \"unsupported_claim\": \"The answer says the contract as a whole is governed by Pennsylvania law, but the passage only states that the Amendment is governed by Pennsylvania law. It does not say this for the underlying Services Agreement.\"}", "cost_usd": 0.007124, "latency_s": 4.67}

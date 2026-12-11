@@ -1,0 +1,1 @@
+{"model": "sonnet", "text": "{\"verdict\": \"partially_supported\", \"asserts\": \"affirms\", \"unsupported_claim\": \"That disputes go to arbitration before a single arbitrator first. The passages only mention that arbitration may fail, not that it is the first step or that a single arbitrator is used.\"}", "cost_usd": 0.006516, "latency_s": 6.79}

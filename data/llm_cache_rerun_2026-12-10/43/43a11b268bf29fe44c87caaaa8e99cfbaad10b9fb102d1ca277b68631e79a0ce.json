@@ -1,0 +1,1 @@
+{"model": "sonnet", "text": "{\"verdict\":\"partially_supported\",\"asserts\":\"denies\",\"unsupported_claim\":\"The reference to \\\"Paragraph 33\\\" is not in the passages. The Tadeo third-party services language appears on page 6 with no paragraph number. The substance of that point is supported.\"}", "cost_usd": 0.009726, "latency_s": 6.83}

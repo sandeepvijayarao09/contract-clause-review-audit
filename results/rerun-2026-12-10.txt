@@ -1,0 +1,25 @@
+== Extraction (holdout, 40 contracts): committed cache vs live re-run 2026-12-10
+claude-v2-holdout            detect_P=0.851 [0.796, 0.903]  detect_R=0.953 [0.919, 0.982]  detect_F1=0.899 [0.861, 0.934]  finding_P=0.752 [0.671, 0.826]  span_R=0.710 [0.629, 0.804]  weighted_cost=50  cost=$0.1157
+claude-v2-holdout-rerun      detect_P=0.855 [0.808, 0.899]  detect_R=0.947 [0.905, 0.981]  detect_F1=0.899 [0.863, 0.931]  finding_P=0.797 [0.729, 0.858]  span_R=0.734 [0.658, 0.824]  weighted_cost=52  cost=$0.1194
+  detection decisions changed: 10 of 400 (only old 6, only new 4)
+claude-holdout               detect_P=0.809 [0.749, 0.864]  detect_R=0.960 [0.919, 0.988]  detect_F1=0.878 [0.838, 0.914]  finding_P=0.730 [0.661, 0.796]  span_R=0.734 [0.661, 0.822]  weighted_cost=55  cost=$0.1182
+claude-holdout-rerun         detect_P=0.794 [0.731, 0.857]  detect_R=0.953 [0.918, 0.981]  detect_F1=0.867 [0.824, 0.904]  finding_P=0.737 [0.663, 0.807]  span_R=0.720 [0.637, 0.811]  weighted_cost=63  cost=$0.1177
+  detection decisions changed: 16 of 400 (only old 7, only new 9)
+
+== Cited Q&A (holdout): committed cache vs live re-run
+holdout-bm25-legal-rw-gate           answer_accuracy=33/37=0.892 [0.784, 0.973]  citation_accuracy=33/34=0.971 [0.912, 1.0]  refusal_rate_unsupported=45/50=0.900 [0.824, 0.979]  retrieval_hit=37/37=1.000 [1.0, 1.0]  absent_refused=35/40  offtopic_refused=10/10  gated=13  faithfulness=0.462 [0.297, 0.625] unsupported=0  faithfulness_paragraph=0.821 [0.676, 0.947] unsupported=0
+holdout-bm25-legal-rw-gate-rerun     answer_accuracy=33/37=0.892 [0.784, 0.973]  citation_accuracy=33/34=0.971 [0.912, 1.0]  refusal_rate_unsupported=43/50=0.860 [0.772, 0.942]  retrieval_hit=36/37=0.973 [0.919, 1.0]  absent_refused=33/40  offtopic_refused=10/10  gated=15  faithfulness=0.439 [0.286, 0.595] unsupported=0  faithfulness_paragraph=0.805 [0.667, 0.925] unsupported=0
+  answerable correct, new - old (paired, same questions): {'mean_diff': 0.0, 'ci95': (0.0, 0.0), 'share_resamples_not_better': 1.0}  flipped 0/37
+holdout-bm25-plain-rw-gate           answer_accuracy=29/37=0.784 [0.649, 0.919]  citation_accuracy=29/29=1.000 [1.0, 1.0]  refusal_rate_unsupported=36/50=0.720 [0.592, 0.843]  retrieval_hit=36/37=0.973 [0.919, 1.0]  absent_refused=26/40  offtopic_refused=10/10  gated=12  faithfulness=0.326 [0.182, 0.487] unsupported=0  faithfulness_paragraph=0.721 [0.581, 0.857] unsupported=0
+holdout-bm25-plain-rw-gate-rerun     answer_accuracy=32/37=0.865 [0.757, 0.973]  citation_accuracy=32/33=0.970 [0.909, 1.0]  refusal_rate_unsupported=35/50=0.700 [0.577, 0.816]  retrieval_hit=35/37=0.946 [0.865, 1.0]  absent_refused=25/40  offtopic_refused=10/10  gated=15  faithfulness=0.375 [0.25, 0.522] unsupported=0  faithfulness_paragraph=0.896 [0.811, 0.96] unsupported=0
+  answerable correct, new - old (paired, same questions): {'mean_diff': 0.081, 'ci95': (-0.027, 0.216), 'share_resamples_not_better': 0.126}  flipped 5/37
+holdout-bm25-legal                   answer_accuracy=29/37=0.784 [0.649, 0.919]  citation_accuracy=29/30=0.967 [0.9, 1.0]  refusal_rate_unsupported=44/50=0.880 [0.793, 0.96]  retrieval_hit=32/37=0.865 [0.757, 0.973]  absent_refused=34/40  offtopic_refused=10/10  gated=0  faithfulness=0.500 [0.342, 0.667] unsupported=0  faithfulness_paragraph=0.944 [0.865, 1.0] unsupported=0
+holdout-bm25-legal-rerun             answer_accuracy=29/37=0.784 [0.649, 0.919]  citation_accuracy=29/30=0.967 [0.9, 1.0]  refusal_rate_unsupported=44/50=0.880 [0.796, 0.96]  retrieval_hit=32/37=0.865 [0.757, 0.973]  absent_refused=34/40  offtopic_refused=10/10  gated=0
+  answerable correct, new - old (paired, same questions): {'mean_diff': 0.0, 'ci95': (0.0, 0.0), 'share_resamples_not_better': 1.0}  flipped 0/37
+holdout-bm25-plain                   answer_accuracy=9/37=0.243 [0.108, 0.378]  citation_accuracy=9/10=0.900 [0.7, 1.0]  refusal_rate_unsupported=44/50=0.880 [0.778, 0.962]  retrieval_hit=12/37=0.324 [0.189, 0.486]  absent_refused=34/40  offtopic_refused=10/10  gated=0  faithfulness=0.438 [0.2, 0.688] unsupported=0  faithfulness_paragraph=0.750 [0.5, 1.0] unsupported=0
+holdout-bm25-plain-rerun             answer_accuracy=9/37=0.243 [0.108, 0.378]  citation_accuracy=9/11=0.818 [0.545, 1.0]  refusal_rate_unsupported=44/50=0.880 [0.778, 0.962]  retrieval_hit=12/37=0.324 [0.189, 0.486]  absent_refused=34/40  offtopic_refused=10/10  gated=0
+  answerable correct, new - old (paired, same questions): {'mean_diff': 0.0, 'ci95': (0.0, 0.0), 'share_resamples_not_better': 1.0}  flipped 0/37
+
+== Paired final-vs-baseline differences, recomputed on the re-run
+holdout-bm25-legal-rerun -> holdout-bm25-legal-rw-gate-rerun {'mean_diff': 0.108, 'ci95': (0.027, 0.216), 'share_resamples_not_better': 0.011}
+holdout-bm25-plain-rerun -> holdout-bm25-plain-rw-gate-rerun {'mean_diff': 0.622, 'ci95': (0.459, 0.757), 'share_resamples_not_better': 0.0}

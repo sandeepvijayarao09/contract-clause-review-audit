@@ -19,6 +19,13 @@ from pathlib import Path
 from .data import DATA_DIR
 
 CACHE_DIR = DATA_DIR / "llm_cache"
+# Point CLAUSEREVIEW_LLM_CACHE at an empty directory to force fresh model calls (live re-run) while still
+# recording every response, so the re-run itself can be replayed.
+CACHE_ENV = "CLAUSEREVIEW_LLM_CACHE"
+
+
+def default_cache_dir() -> Path:
+    return Path(os.environ[CACHE_ENV]) if os.environ.get(CACHE_ENV) else CACHE_DIR
 
 
 @dataclass
@@ -91,7 +98,8 @@ class ScriptedProvider(Provider):
 
 
 class Cache(Provider):
-    def __init__(self, inner: Provider | None, cache_dir: Path = CACHE_DIR, model: str | None = None):
+    def __init__(self, inner: Provider | None, cache_dir: Path | None = None, model: str | None = None):
+        cache_dir = cache_dir or default_cache_dir()
         self.inner, self.dir = inner, Path(cache_dir)
         self.model = inner.model if inner else (model or "haiku")
 
@@ -114,7 +122,8 @@ class Cache(Provider):
         return c
 
 
-def make_provider(name: str, model: str | None = None, cache_dir: Path = CACHE_DIR) -> Provider:
+def make_provider(name: str, model: str | None = None, cache_dir: Path | None = None) -> Provider:
+    cache_dir = cache_dir or default_cache_dir()
     if name == "claude":
         return Cache(ClaudeCLIProvider(model or "haiku"), cache_dir)
     if name == "openai":
