@@ -1,0 +1,1 @@
+{"model": "sonnet", "text": "{\"verdict\": \"partially_supported\", \"asserts\": \"denies\", \"unsupported_claim\": \"The answer cites the non-exclusivity clause as \\\"Paragraph 14\\\", but the passage numbers it as Section 2. The substance of the clause is accurately described.\"}", "cost_usd": 0.007776, "latency_s": 5.87}
